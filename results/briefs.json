@@ -1,0 +1,2831 @@
+[
+  {
+    "company": "Rasahq",
+    "domain": "rasahq.in",
+    "tier": "A",
+    "score": 93,
+    "snapshot": "SaaS · 114 employees · Sydney, Australia",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Rasahq has closed a seed round of ₹12 crore backed by Peak Capital.\")",
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Rasahq has closed a seed round of ₹12 crore back\" - congrats.",
+    "contact_first": "Manish Agarwal (CEO & Co-founder) <magarwal@rasahq.in>",
+    "champion": "Manish Hughes (RevOps Lead) <mhughes@rasahq.in>",
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Salesforce",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Taracart",
+    "domain": "taracart.in",
+    "tier": "A",
+    "score": 90,
+    "snapshot": "Fintech · 129 employees · Singapore, Singapore",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "Manish Ng (Head of Growth) <mng@taracart.in>",
+    "champion": null,
+    "tech": [
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "Nidhipay",
+    "domain": "nidhipay.co",
+    "tier": "A",
+    "score": 90,
+    "snapshot": "Fintech · 118 employees · Berlin, Germany",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 1 sales role(s) (Sales Development Representative): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Abhinav Ghosh joins as VP Sales to scale the go-\" - congrats.",
+    "contact_first": "Siddharth Thakur (CTO) <siddharth.thakur@nidhipay.co>",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Intercom",
+      "Shopify",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Jivaflow",
+    "domain": "jivaflow.com",
+    "tier": "A",
+    "score": 90,
+    "snapshot": "HealthTech · 55 employees · Gurugram, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Jivaflow raised $3M in a Series B round led by Accel Ventures.\")",
+      "Hiring 1 sales role(s) (Sales Development Representative): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Jivaflow appointed Nikhil Foster as Chief Revenue Officer.\" - congrats.",
+    "contact_first": "Grace Chopra (VP Sales) <grace.chopra@jivaflow.com>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Stripe",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Vayuhealth",
+    "domain": "vayuhealth.com",
+    "tier": "A",
+    "score": 89,
+    "snapshot": "Fintech · 58 employees · Austin, United States",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Read how we helped a client expand into new markets.\" - congrats.",
+    "contact_first": "Marcus Saxena (CEO & Co-founder) <marcus@vayuhealth.com>",
+    "champion": "Pallavi Lim (Sales Manager) <pallavi@vayuhealth.com>",
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Salesforce",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Rasaai",
+    "domain": "rasaai.co",
+    "tier": "A",
+    "score": 89,
+    "snapshot": "Fintech · 82 employees · Austin, United States",
+    "why_now": [
+      "Hiring 1 sales role(s) (Sales Development Representative): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact New integration with Shopify is now live.\" - congrats.",
+    "contact_first": "Varun Agarwal (VP Sales) <varun.agarwal@rasaai.co>",
+    "champion": "Leo Agarwal (Sales Manager) <leo.agarwal@rasaai.co>",
+    "tech": [
+      "Shopify",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Pranapay",
+    "domain": "pranapay.in",
+    "tier": "A",
+    "score": 86,
+    "snapshot": "SaaS · 91 employees · Austin, United States",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Pranapay appointed Kriti Pillai as Chief Revenue Officer.\" - congrats.",
+    "contact_first": "Zara Lim (CEO & Co-founder) <zaralim@pranapay.in>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Intercom",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Hiralabs",
+    "domain": "hiralabs.io",
+    "tier": "A",
+    "score": 85,
+    "snapshot": "Logistics · 268 employees · Mumbai, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Hiralabs has closed a seed round of ₹8 crore backed by Peak Capital.\")",
+      "Hiring 2 sales role(s) (Business Development Manager, Customer Success Manager): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Rachel Ahmed joins as VP Sales to scale the go-t\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun.bhatia@hiralabs.io>",
+    "champion": "Pallavi Turner (Sales Manager) <pallavi.turner@hiralabs.io>",
+    "tech": [
+      "Intercom",
+      "Shopify",
+      "Stripe",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Setucart",
+    "domain": "setucart.io",
+    "tier": "A",
+    "score": 83,
+    "snapshot": "Fintech · 693 employees · Gurugram, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 2 sales role(s) (Customer Success Manager, Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"New integration with Shopify is now live.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@setucart.io",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Stripe",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Vayucart",
+    "domain": "vayucart.co",
+    "tier": "A",
+    "score": 82,
+    "snapshot": "Logistics · 148 employees · Gurugram, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Business Development Manager, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Read how we helped a client expand into new markets.\" - congrats.",
+    "contact_first": "Kriti Okafor (CEO & Co-founder) <kriti@vayucart.co>",
+    "champion": null,
+    "tech": [
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "Cognitpay",
+    "domain": "cognitpay.io",
+    "tier": "A",
+    "score": 80,
+    "snapshot": "Logistics · 124 employees · London, United Kingdom",
+    "why_now": [
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Sales Development Representative): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Cognitpay appointed Aditya Novak as Chief Revenu\" - congrats.",
+    "contact_first": "Ethan Jain (CEO & Co-founder) <ethan.jain@cognitpay.io>",
+    "champion": null,
+    "tech": [
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Hirahq",
+    "domain": "hirahq.co",
+    "tier": "A",
+    "score": 80,
+    "snapshot": "Fintech · 1543 employees · Mumbai, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Hirahq raised $25M in a Series C round led by Elevation Ventures.\")",
+      "Hiring 3 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Hirahq raised $25M in a Series C round led by Elevation Ventures.\" - congrats.",
+    "contact_first": "Nikhil Hughes (CEO & Co-founder) <nikhil@hirahq.co>",
+    "champion": "Jason Novak (Sales Manager) <jason@hirahq.co>",
+    "tech": [
+      "Razorpay"
+    ]
+  },
+  {
+    "company": "Lekhalabs",
+    "domain": "lekhalabs.io",
+    "tier": "A",
+    "score": 80,
+    "snapshot": "SaaS · 149 employees · Chennai, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Customer Success Manager, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Lekhalabs is hiring for Customer Success Manager.",
+    "contact_first": "Daniel Thakur (CEO & Co-founder) <dthakur@lekhalabs.io>",
+    "champion": "Aditya Ghosh (Sales Manager) <aghosh@lekhalabs.io>",
+    "tech": [
+      "Shopify",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Gatihealth",
+    "domain": "gatihealth.com",
+    "tier": "A",
+    "score": 80,
+    "snapshot": "SaaS · 327 employees · San Francisco, United States",
+    "why_now": [
+      "Hiring 2 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Gatihealth is hiring for Sales Development Representative.",
+    "contact_first": "Rachel Foster (Head of Growth) <rachel.foster@gatihealth.com>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Razorpay",
+      "Segment",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Tarahq",
+    "domain": "tarahq.in",
+    "tier": "A",
+    "score": 80,
+    "snapshot": "SaaS · 109 employees · Gurugram, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Business Development Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Tarahq is hiring for Business Development Manager.",
+    "contact_first": "Pallavi Okafor (CEO & Co-founder) <pallavi.okafor@tarahq.in>",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Salesforce",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Kalppay",
+    "domain": "kalppay.io",
+    "tier": "A",
+    "score": 80,
+    "snapshot": "E-commerce · 44 employees · Bengaluru, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Kalppay has closed a seed round of ₹3 crore backed by Blume Capital.\")",
+      "Hiring 2 sales role(s) (Customer Success Manager, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Kalppay appointed Rachel Agarwal as Chief Revenu\" - congrats.",
+    "contact_first": "Ritu Thakur (CEO & Co-founder) <thakur.ritu@kalppay.io>",
+    "champion": null,
+    "tech": [
+      "Segment"
+    ]
+  },
+  {
+    "company": "Gatiflow",
+    "domain": "gatiflow.co",
+    "tier": "A",
+    "score": 80,
+    "snapshot": "SaaS · 99 employees · Sydney, Australia",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Gatiflow raised $40M in a Series C round led by Elevation Ventures.\")",
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Gatiflow raised $40M in a Series C round led by Elevation Ventures.\" - congrats.",
+    "contact_first": "Ritu Walker (Chief Operating Officer) <ritu_walker@gatiflow.co>",
+    "champion": "Ritu Bhatia (Sales Manager) <ritu_bhatia@gatiflow.co>",
+    "tech": [
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Jivahq",
+    "domain": "jivahq.com",
+    "tier": "A",
+    "score": 79,
+    "snapshot": "E-commerce · 77 employees · Hyderabad, India",
+    "why_now": [
+      "Hiring 1 sales role(s) (Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Introducing Jivahq Insights, our new analytics module.\" - congrats.",
+    "contact_first": "Leo Ng (CEO & Co-founder) <leo_ng@jivahq.com>",
+    "champion": "Shreya Thakur (Sales Manager) <shreya_thakur@jivahq.com>",
+    "tech": [
+      "HubSpot",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Mitraflow",
+    "domain": "mitraflow.co",
+    "tier": "A",
+    "score": 78,
+    "snapshot": "SaaS · 108 employees · Berlin, Germany",
+    "why_now": [
+      "Hiring 3 sales role(s) (Account Executive - Mid Market, Customer Success Manager): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Read how we helped a client expand into new mark\" - congrats.",
+    "contact_first": "Hannah Dutta (VP Sales) <hdutta@mitraflow.co>",
+    "champion": "Aditya Okafor (RevOps Lead) <aokafor@mitraflow.co>",
+    "tech": [
+      "HubSpot",
+      "Salesforce",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Jivaai",
+    "domain": "jivaai.co",
+    "tier": "A",
+    "score": 78,
+    "snapshot": "EdTech · 323 employees · New York, United States",
+    "why_now": [
+      "Hiring 3 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"We launched in Singapore this quarter.\" - congrats.",
+    "contact_first": "Shreya Chopra (CEO & Co-founder) <shreya@jivaai.co>",
+    "champion": "Ethan Fernandes (Sales Manager) <eth@jivaai.co>",
+    "tech": [
+      "HubSpot",
+      "Razorpay",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Ojascart",
+    "domain": "ojascart.in",
+    "tier": "A",
+    "score": 77,
+    "snapshot": "E-commerce · 98 employees · Austin, United States",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Ojascart raised $12M in a Series B round led by Peak Ventures.\")",
+      "Hiring 2 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Ojascart raised $12M in a Series B round led by Peak Ventures.\" - congrats.",
+    "contact_first": "Shreya Lim (VP Sales) <s.lim@ojascart.in>",
+    "champion": "Pallavi Malhotra (Sales Manager) <p.malhotra@ojascart.in>",
+    "tech": [
+      "Razorpay",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Arkalearn",
+    "domain": "arkalearn.io",
+    "tier": "A",
+    "score": 77,
+    "snapshot": "E-commerce · 155 employees · Pune, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 3 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@arkalearn.io",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Yatrago",
+    "domain": "yatrago.co",
+    "tier": "A",
+    "score": 76,
+    "snapshot": "EdTech · 696 employees · San Francisco, United States",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 2 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "Pallavi Malhotra (CEO & Co-founder) <p.malhotra@yatrago.co>",
+    "champion": null,
+    "tech": [
+      "Segment"
+    ]
+  },
+  {
+    "company": "Quillcloud",
+    "domain": "quillcloud.in",
+    "tier": "A",
+    "score": 76,
+    "snapshot": "E-commerce · 1820 employees · Gurugram, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Quillcloud raised $12M in a Series C round led by Blume Ventures.\")",
+      "Hiring 2 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Daniel Novak joins as VP Sales to scale the go-to-market team.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@quillcloud.in",
+    "champion": null,
+    "tech": [
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Cognitly",
+    "domain": "cognitly.com",
+    "tier": "A",
+    "score": 75,
+    "snapshot": "E-commerce · 241 employees · Gurugram, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Cognitly is hiring for Customer Success Manager.",
+    "contact_first": "Chloe Ng (Head of Revenue) <chloen@cognitly.com>",
+    "champion": "Tanvi Brooks (RevOps Lead) <tanvib@cognitly.com>",
+    "tech": [
+      "Google Analytics",
+      "Razorpay",
+      "Salesforce",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Taraflow",
+    "domain": "taraflow.io",
+    "tier": "A",
+    "score": 75,
+    "snapshot": "E-commerce · 69 employees · New York, United States",
+    "why_now": [
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Taraflow is hiring for Account Executive - Mid Market.",
+    "contact_first": "Ritu Mehta (CTO) <ritu@taraflow.io>",
+    "champion": "Aditya Ng (RevOps Lead) <aditya@taraflow.io>",
+    "tech": [
+      "Segment",
+      "Stripe",
+      "WordPress",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Indusgo",
+    "domain": "indusgo.com",
+    "tier": "A",
+    "score": 75,
+    "snapshot": "Fintech · 192 employees · Hyderabad, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switchi\" - congrats.",
+    "contact_first": "Pallavi Okafor (Head of Revenue) <p.okafor@indusgo.com>",
+    "champion": null,
+    "tech": [
+      "Salesforce",
+      "Segment",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Vayulearn",
+    "domain": "vayulearn.com",
+    "tier": "A",
+    "score": 74,
+    "snapshot": "Fintech · 70 employees · Berlin, Germany",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Vayulearn has closed a seed round of ₹12 crore backed by Peak Capita\")",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Vayulearn has closed a seed round of ₹12 crore b\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjunbhatia@vayulearn.com>",
+    "champion": "Isha Malhotra (Sales Manager) <ishamalhotra@vayulearn.com>",
+    "tech": [
+      "HubSpot",
+      "Razorpay",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Hiralearn",
+    "domain": "hiralearn.co",
+    "tier": "A",
+    "score": 74,
+    "snapshot": "EdTech · 175 employees · New York, United States",
+    "why_now": [
+      "Hiring 1 sales role(s) (Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun@hiralearn.co>",
+    "champion": "Aditya Fernandes (Sales Manager) <aditya@hiralearn.co>",
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Indushealth",
+    "domain": "indushealth.io",
+    "tier": "A",
+    "score": 74,
+    "snapshot": "SaaS · 58 employees · New York, United States",
+    "why_now": [
+      "Hiring 2 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Introducing Indushealth Insights, our new analyt\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@indushealth.io",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Fyndhealth",
+    "domain": "fyndhealth.co",
+    "tier": "A",
+    "score": 73,
+    "snapshot": "Manufacturing · 121 employees · Mumbai, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Customer Success Manager, Business Development Manager): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Tanvi Okafor joins as VP Sales to scale the go-t\" - congrats.",
+    "contact_first": "Varun Walker (CEO & Co-founder) <vwalker@fyndhealth.co>",
+    "champion": "Zara Hughes (Sales Manager) <zhughes@fyndhealth.co>",
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Stripe",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Arkago",
+    "domain": "arkago.in",
+    "tier": "A",
+    "score": 73,
+    "snapshot": "SaaS · 67 employees · London, United Kingdom",
+    "why_now": [
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Read how we helped a client expand into new markets.\" - congrats.",
+    "contact_first": "Siddharth Novak (CEO & Co-founder) <sid@arkago.in>",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Segment",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Nidhicloud",
+    "domain": "nidhicloud.in",
+    "tier": "A",
+    "score": 73,
+    "snapshot": "SaaS · 661 employees · Pune, India",
+    "why_now": [
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"New integration with Shopify is now live.\" - congrats.",
+    "contact_first": "Manish Turner (CEO & Co-founder) <manish.turner@nidhicloud.in>",
+    "champion": "Isha Lim (RevOps Lead) <isha.lim@nidhicloud.in>",
+    "tech": [
+      "Intercom",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Rasacloud",
+    "domain": "rasacloud.io",
+    "tier": "A",
+    "score": 72,
+    "snapshot": "HealthTech · 465 employees · Singapore, Singapore",
+    "why_now": [
+      "Hiring 2 sales role(s) (Business Development Manager, Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Rasacloud is hiring for Business Development Manager.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun@rasacloud.io>",
+    "champion": "Jason Novak (Sales Manager) <jason@rasacloud.io>",
+    "tech": [
+      "Shopify",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Lekhacloud",
+    "domain": "lekhacloud.com",
+    "tier": "A",
+    "score": 72,
+    "snapshot": "Fintech · 112 employees · New York, United States",
+    "why_now": [
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Introducing Lekhacloud Insights, our new analytics module.\" - congrats.",
+    "contact_first": "Marcus Ng (CEO & Co-founder) <marcus_ng@lekhacloud.com>",
+    "champion": "Ethan Fernandes (Sales Manager) <ethan_fernandes@lekhacloud.com>",
+    "tech": [
+      "Segment",
+      "Shopify",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Quillpay",
+    "domain": "quillpay.com",
+    "tier": "A",
+    "score": 72,
+    "snapshot": "HealthTech · 163 employees · Austin, United States",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Customer Success Manager): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Quillpay appointed Varun Fernandes as Chief Reve\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun.bhatia@quillpay.com>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Ekamai",
+    "domain": "ekamai.com",
+    "tier": "A",
+    "score": 72,
+    "snapshot": "EdTech · 1011 employees · Gurugram, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 3 sales role(s) (Customer Success Manager, Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switchi\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <a.bhatia@ekamai.com>",
+    "champion": null,
+    "tech": [
+      "Razorpay"
+    ]
+  },
+  {
+    "company": "Cognitflow",
+    "domain": "cognitflow.io",
+    "tier": "A",
+    "score": 71,
+    "snapshot": "Manufacturing · 164 employees · Singapore, Singapore",
+    "why_now": [
+      "Hiring 2 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact New integration with Shopify is now live.\" - congrats.",
+    "contact_first": "Jason Foster (VP Sales) <jason.f@cognitflow.io>",
+    "champion": "Tanvi Jain (Sales Manager) <t.jain@cognitflow.io>",
+    "tech": [
+      "HubSpot",
+      "Intercom",
+      "Salesforce",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Quillworks",
+    "domain": "quillworks.co",
+    "tier": "A",
+    "score": 71,
+    "snapshot": "Manufacturing · 133 employees · Pune, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Quillworks raised $8M in a Series A round led by Peak Ventures.\")",
+      "Expanding to a new market: new territory means new pipeline to manage.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Grace Turner joins as VP Sales to scale the go-to-market team.\" - congrats.",
+    "contact_first": "Abhinav Ng (CEO & Co-founder) <abhinav.ng@quillworks.co>",
+    "champion": "Daniel Saxena (RevOps Lead) <daniel.saxena@quillworks.co>",
+    "tech": [
+      "HubSpot"
+    ]
+  },
+  {
+    "company": "Mitrahq",
+    "domain": "mitrahq.in",
+    "tier": "A",
+    "score": 71,
+    "snapshot": "HealthTech · 149 employees · Chennai, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Mitrahq has closed a seed round of ₹40 crore backed by Peak Capital.\")",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Mitrahq is expanding into the Middle East with a new office in Dubai.\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun.bhatia@mitrahq.in>",
+    "champion": "Chloe Jain (Sales Manager) <chloe.jain@mitrahq.in>",
+    "tech": [
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Tarapay",
+    "domain": "tarapay.in",
+    "tier": "A",
+    "score": 70,
+    "snapshot": "SaaS · 67 employees · Dubai, UAE",
+    "why_now": [
+      "Hiring 3 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Noticed Tarapay is hiring for Customer Success Manager.",
+    "contact_first": "Siddharth Chopra (CEO & Co-founder) <siddharth.chopra@tarapay.in>",
+    "champion": "Gaurav Brooks (Sales Manager) <gaurav.brooks@tarapay.in>",
+    "tech": [
+      "Razorpay"
+    ]
+  },
+  {
+    "company": "Pranago",
+    "domain": "pranago.co",
+    "tier": "A",
+    "score": 70,
+    "snapshot": "HealthTech · 82 employees · Hyderabad, India",
+    "why_now": [
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Introducing Pranago Insights, our new analytics \" - congrats.",
+    "contact_first": "Rohan Novak (Head of Revenue) <r.novak@pranago.co>",
+    "champion": "Tanvi Hughes (Sales Manager) <t.hughes@pranago.co>",
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Salesforce",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Zesthealth",
+    "domain": "zesthealth.co",
+    "tier": "A",
+    "score": 70,
+    "snapshot": "Logistics · 149 employees · Chennai, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Zesthealth has closed a seed round of ₹8 crore backed by Blume Capit\")",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Zesthealth has closed a seed round of ₹8 crore b\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@zesthealth.co",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Udaanly",
+    "domain": "udaanly.co",
+    "tier": "A",
+    "score": 70,
+    "snapshot": "EdTech · 209 employees · Singapore, Singapore",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Udaanly is hiring for Sales Development Representative.",
+    "contact_first": "Zara Hughes (Head of Revenue) <zara@udaanly.co>",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Intercom",
+      "Segment",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Taraworks",
+    "domain": "taraworks.io",
+    "tier": "B",
+    "score": 69,
+    "snapshot": "SaaS · 370 employees · Austin, United States",
+    "why_now": [
+      "Expanding to a new market: new territory means new pipeline to manage.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Kriti Kapoor joins as VP Sales to scale the go-t\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@taraworks.io",
+    "champion": null,
+    "tech": [
+      "Stripe",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Mitrahealth",
+    "domain": "mitrahealth.co",
+    "tier": "B",
+    "score": 69,
+    "snapshot": "Fintech · 329 employees · Chennai, India",
+    "why_now": [
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Aditya Turner joins as VP Sales to scale the go-to-market team.\" - congrats.",
+    "contact_first": "Aditya Hughes (VP Sales) <aditya.hughes@mitrahealth.co>",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Ekampay",
+    "domain": "ekampay.io",
+    "tier": "B",
+    "score": 69,
+    "snapshot": "E-commerce · 496 employees · Pune, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Introducing Ekampay Insights, our new analytics module.\" - congrats.",
+    "contact_first": "Jason Brooks (CEO & Co-founder) <jbrooks@ekampay.io>",
+    "champion": null,
+    "tech": [
+      "Segment",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Udaanhq",
+    "domain": "udaanhq.com",
+    "tier": "B",
+    "score": 69,
+    "snapshot": "HealthTech · 284 employees · London, United Kingdom",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <bhatia.arjun@udaanhq.com>",
+    "champion": "Isha Varma (Sales Manager) <varma.isha@udaanhq.com>",
+    "tech": [
+      "HubSpot",
+      "Razorpay",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Yatrapay",
+    "domain": "yatrapay.in",
+    "tier": "B",
+    "score": 69,
+    "snapshot": "E-commerce · 67 employees · San Francisco, United States",
+    "why_now": [
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "Varun Ahmed (CEO & Co-founder) <varun@yatrapay.in>",
+    "champion": "Isha Jain (Sales Manager) <isha@yatrapay.in>",
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Razorpay",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Rasalearn",
+    "domain": "rasalearn.co",
+    "tier": "B",
+    "score": 69,
+    "snapshot": "E-commerce · 526 employees · New York, United States",
+    "why_now": [
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Customer Success Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Introducing Rasalearn Insights, our new analytic\" - congrats.",
+    "contact_first": "Aditya Brooks (CEO & Co-founder) <aditya@rasalearn.co>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Segment",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Ekamgo",
+    "domain": "ekamgo.io",
+    "tier": "B",
+    "score": 68,
+    "snapshot": "HealthTech · 74 employees · Bengaluru, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Leo Walker joins as VP Sales to scale the go-to-market team.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@ekamgo.io",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Segment",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Lekhaai",
+    "domain": "lekhaai.co",
+    "tier": "B",
+    "score": 68,
+    "snapshot": "Manufacturing · 118 employees · Mumbai, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Customer Success Manager, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Lekhaai is expanding into the Middle East with a new office in Dubai.\" - congrats.",
+    "contact_first": "Jason Bhatia (CEO & Co-founder) <jason.bhatia@lekhaai.co>",
+    "champion": "Ethan Hughes (RevOps Lead) <ethan.hughes@lekhaai.co>",
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Salesforce",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Indusworks",
+    "domain": "indusworks.in",
+    "tier": "B",
+    "score": 68,
+    "snapshot": "SaaS · 138 employees · Singapore, Singapore",
+    "why_now": [
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact We launched in Singapore this quarter.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@indusworks.in",
+    "champion": null,
+    "tech": [
+      "Razorpay"
+    ]
+  },
+  {
+    "company": "Bodhicart",
+    "domain": "bodhicart.co",
+    "tier": "B",
+    "score": 68,
+    "snapshot": "Fintech · 431 employees · Hyderabad, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Account Executive - Mid Market, Customer Success Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Noticed Bodhicart is hiring for Account Executive - Mid Market.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun.bhatia@bodhicart.co>",
+    "champion": null,
+    "tech": [
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Bodhicloud",
+    "domain": "bodhicloud.co",
+    "tier": "B",
+    "score": 68,
+    "snapshot": "Fintech · 706 employees · London, United Kingdom",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Bodhicloud announced a partnership with Tally fo\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@bodhicloud.co",
+    "champion": null,
+    "tech": [
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Taralabs",
+    "domain": "taralabs.co",
+    "tier": "B",
+    "score": 67,
+    "snapshot": "SaaS · 111 employees · Pune, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@taralabs.co",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Intercom",
+      "Razorpay",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Nidhihealth",
+    "domain": "nidhihealth.io",
+    "tier": "B",
+    "score": 67,
+    "snapshot": "E-commerce · 175 employees · Sydney, Australia",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 3 sales role(s) (Account Executive - Mid Market, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switchi\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@nidhihealth.io",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Salesforce",
+      "Segment",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Zestlearn",
+    "domain": "zestlearn.in",
+    "tier": "B",
+    "score": 66,
+    "snapshot": "EdTech · 62 employees · Berlin, Germany",
+    "why_now": [
+      "Hiring 2 sales role(s) (Business Development Manager, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Pallavi Jain joins as VP Sales to scale the go-t\" - congrats.",
+    "contact_first": "Rohan Lim (CEO & Co-founder) <rohan.lim@zestlearn.in>",
+    "champion": null,
+    "tech": [
+      "Salesforce",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Nidhiworks",
+    "domain": "nidhiworks.in",
+    "tier": "B",
+    "score": 66,
+    "snapshot": "HealthTech · 57 employees · Bengaluru, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Introducing Nidhiworks Insights, our new analyti\" - congrats.",
+    "contact_first": "Kriti Okafor (CTO) <kokafor@nidhiworks.in>",
+    "champion": null,
+    "tech": [
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Yatraly",
+    "domain": "yatraly.com",
+    "tier": "B",
+    "score": 66,
+    "snapshot": "EdTech · 48 employees · Pune, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Business Development Manager, Customer Success Manager): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"We launched in Singapore this quarter.\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <abhatia@yatraly.com>",
+    "champion": "Ritu Ng (RevOps Lead) <rng@yatraly.com>",
+    "tech": [
+      "Razorpay",
+      "Shopify",
+      "Stripe",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Hirapay",
+    "domain": "hirapay.co",
+    "tier": "B",
+    "score": 66,
+    "snapshot": "E-commerce · 36 employees · Dubai, UAE",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Marcus Mehta joins as VP Sales to scale the go-t\" - congrats.",
+    "contact_first": "Varun Varma (Chief Operating Officer) <varun.varma@hirapay.co>",
+    "champion": null,
+    "tech": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Mitrapay",
+    "domain": "mitrapay.in",
+    "tier": "B",
+    "score": 66,
+    "snapshot": "Manufacturing · 140 employees · Bengaluru, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Kriti Okafor joins as VP Sales to scale the go-t\" - congrats.",
+    "contact_first": "Abhinav Turner (CTO) <aturner@mitrapay.in>",
+    "champion": "Siddharth Dutta (Sales Manager) <sdutta@mitrapay.in>",
+    "tech": [
+      "Intercom",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Dhruvai",
+    "domain": "dhruvai.io",
+    "tier": "B",
+    "score": 65,
+    "snapshot": "E-commerce · 67 employees · Austin, United States",
+    "why_now": [
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Dhruvai is hiring for Account Executive - Mid Market.",
+    "contact_first": "No decision maker with an email; start with hello@dhruvai.io",
+    "champion": null,
+    "tech": [
+      "Salesforce",
+      "Shopify",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Bodhiai",
+    "domain": "bodhiai.com",
+    "tier": "B",
+    "score": 65,
+    "snapshot": "SaaS · 123 employees · Hyderabad, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "I work with SaaS teams of about 123 people in India.",
+    "contact_first": "Daniel Agarwal (CTO) <dagarwal@bodhiai.com>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Salesforce",
+      "Stripe",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Mitracart",
+    "domain": "mitracart.io",
+    "tier": "B",
+    "score": 63,
+    "snapshot": "Manufacturing · 277 employees · Hyderabad, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Pallavi Turner joins as VP Sales to scale the go-to-market team.\" - congrats.",
+    "contact_first": "Aditya Thakur (CEO & Co-founder) <aditya@mitracart.io>",
+    "champion": null,
+    "tech": [
+      "Salesforce",
+      "Segment",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Bodhipay",
+    "domain": "bodhipay.com",
+    "tier": "B",
+    "score": 63,
+    "snapshot": "HealthTech · 43 employees · Singapore, Singapore",
+    "why_now": [
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Sales Development Representative): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Varun Bhatia joins as VP Sales to scale the go-to-market team.\" - congrats.",
+    "contact_first": "Abhinav Okafor (CEO & Co-founder) <aokafor@bodhipay.com>",
+    "champion": "Aisha Pillai (RevOps Lead) <apillai@bodhipay.com>",
+    "tech": [
+      "Salesforce",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Cognithealth",
+    "domain": "cognithealth.in",
+    "tier": "B",
+    "score": 63,
+    "snapshot": "HealthTech · 221 employees · London, United Kingdom",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switchi\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@cognithealth.in",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Segment",
+      "WordPress",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Cognitai",
+    "domain": "cognitai.com",
+    "tier": "B",
+    "score": 63,
+    "snapshot": "Logistics · 211 employees · Austin, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Introducing Cognitai Insights, our new analytics\" - congrats.",
+    "contact_first": "Nikhil Mehta (CEO & Co-founder) <nikhil.mehta@cognitai.com>",
+    "champion": "Kriti Okafor (Sales Manager) <kriti.okafor@cognitai.com>",
+    "tech": [
+      "HubSpot",
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Lekhahq",
+    "domain": "lekhahq.com",
+    "tier": "B",
+    "score": 63,
+    "snapshot": "Fintech · 968 employees · San Francisco, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "I work with Fintech teams of about 968 people in United States.",
+    "contact_first": "Shreya Hughes (CTO) <shreya@lekhahq.com>",
+    "champion": null,
+    "tech": [
+      "Stripe",
+      "WordPress",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Kalpcloud",
+    "domain": "kalpcloud.io",
+    "tier": "B",
+    "score": 63,
+    "snapshot": "Real Estate · 411 employees · Singapore, Singapore",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Kalpcloud has closed a seed round of ₹25 crore backed by Accel Capital.\")",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Kalpcloud appointed Varun Turner as Chief Revenu\" - congrats.",
+    "contact_first": "Shreya Lim (VP Sales) <s.lim@kalpcloud.io>",
+    "champion": "Hannah Ahmed (Sales Manager) <h.ahmed@kalpcloud.io>",
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Pranacloud",
+    "domain": "pranacloud.com",
+    "tier": "B",
+    "score": 62,
+    "snapshot": "Media · 125 employees · Singapore, Singapore",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")",
+      "Hiring 1 sales role(s) (Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "Ritu Walker (CEO & Co-founder) <walker.ritu@pranacloud.com>",
+    "champion": null,
+    "tech": [
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Yatraworks",
+    "domain": "yatraworks.com",
+    "tier": "B",
+    "score": 62,
+    "snapshot": "Manufacturing · 333 employees · San Francisco, United States",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Yatraworks has closed a seed round of ₹12 crore backed by Accel Capital.\")",
+      "Hiring 2 sales role(s) (Business Development Manager, Customer Success Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Yatraworks has closed a seed round of ₹12 crore backed by Accel Capital.\" - congrats.",
+    "contact_first": "Gaurav Foster (CEO & Co-founder) <gauravfoster@yatraworks.com>",
+    "champion": "Hannah Ghosh (RevOps Lead) <hannahghosh@yatraworks.com>",
+    "tech": [
+      "Google Analytics",
+      "Razorpay",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Vayulabs",
+    "domain": "vayulabs.com",
+    "tier": "B",
+    "score": 61,
+    "snapshot": "Logistics · 74 employees · London, United Kingdom",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Our customer BrightCart raised $5M after switchi\" - congrats.",
+    "contact_first": "Marcus Foster (CEO & Co-founder) <marcusfoster@vayulabs.com>",
+    "champion": "Shreya Brooks (RevOps Lead) <shreyabrooks@vayulabs.com>",
+    "tech": [
+      "Razorpay"
+    ]
+  },
+  {
+    "company": "Indusly",
+    "domain": "indusly.io",
+    "tier": "B",
+    "score": 60,
+    "snapshot": "E-commerce · 24 employees · Hyderabad, India",
+    "why_now": [
+      "Hiring 1 sales role(s) (Customer Success Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Indusly is hiring for Customer Success Manager.",
+    "contact_first": "Aisha Chopra (VP Sales) <achopra@indusly.io>",
+    "champion": "Manish Jain (RevOps Lead) <mjain@indusly.io>",
+    "tech": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Jivahealth",
+    "domain": "jivahealth.in",
+    "tier": "B",
+    "score": 60,
+    "snapshot": "Real Estate · 76 employees · San Francisco, United States",
+    "why_now": [
+      "Hiring 2 sales role(s) (Business Development Manager, Customer Success Manager): the team is scaling and process will strain.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Jivahealth appointed Pallavi Mehta as Chief Reve\" - congrats.",
+    "contact_first": "Marcus Saxena (CTO) <marcuss@jivahealth.in>",
+    "champion": "Abhinav Thakur (Sales Manager) <abhinavt@jivahealth.in>",
+    "tech": [
+      "Google Analytics"
+    ]
+  },
+  {
+    "company": "Zestcloud",
+    "domain": "zestcloud.com",
+    "tier": "B",
+    "score": 60,
+    "snapshot": "EdTech · 72 employees · Austin, United States",
+    "why_now": [
+      "Hiring 1 sales role(s) (Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Noticed Zestcloud is hiring for Business Development Manager.",
+    "contact_first": "Tanvi Jain (CTO) <tanvi.jain@zestcloud.com>",
+    "champion": null,
+    "tech": [
+      "Segment"
+    ]
+  },
+  {
+    "company": "Ekamcart",
+    "domain": "ekamcart.in",
+    "tier": "B",
+    "score": 60,
+    "snapshot": "Media · 470 employees · San Francisco, United States",
+    "why_now": [
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Ekamcart is hiring for Account Executive - Mid Market.",
+    "contact_first": "Leo Chopra (CEO & Co-founder) <leo.chopra@ekamcart.in>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Salesforce",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Fyndlabs",
+    "domain": "fyndlabs.in",
+    "tier": "B",
+    "score": 60,
+    "snapshot": "Real Estate · 259 employees · Bengaluru, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Fyndlabs is hiring for Account Executive - Mid Market.",
+    "contact_first": "Grace Lim (CEO & Co-founder) <grace.lim@fyndlabs.in>",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Razorpay",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Arkacloud",
+    "domain": "arkacloud.in",
+    "tier": "B",
+    "score": 59,
+    "snapshot": "EdTech · 99 employees · London, United Kingdom",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "Gaurav Ahmed (CEO & Co-founder) <gauravahmed@arkacloud.in>",
+    "champion": "Ritu Jain (RevOps Lead) <ritujain@arkacloud.in>",
+    "tech": [
+      "Razorpay",
+      "Salesforce",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Zesthq",
+    "domain": "zesthq.com",
+    "tier": "B",
+    "score": 58,
+    "snapshot": "EdTech · 199 employees · Hyderabad, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Zesthq announced a partnership with Tally for automated invoicing.\" - congrats.",
+    "contact_first": "Aditya Walker (CEO & Co-founder) <aditya.walker@zesthq.com>",
+    "champion": "Ritu Agarwal (Sales Manager) <ritu.agarwal@zesthq.com>",
+    "tech": [
+      "HubSpot",
+      "Intercom",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Setucloud",
+    "domain": "setucloud.com",
+    "tier": "B",
+    "score": 58,
+    "snapshot": "Real Estate · 273 employees · Sydney, Australia",
+    "why_now": [
+      "Hiring 3 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"We launched in Singapore this quarter.\" - congrats.",
+    "contact_first": "Tanvi Hughes (CTO) <hughes.tanvi@setucloud.com>",
+    "champion": "Gaurav Novak (Sales Manager) <novak.gaurav@setucloud.com>",
+    "tech": [
+      "Razorpay",
+      "Salesforce",
+      "Segment",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Udaango",
+    "domain": "udaango.in",
+    "tier": "B",
+    "score": 58,
+    "snapshot": "Manufacturing · 243 employees · Sydney, Australia",
+    "why_now": [
+      "Hiring 2 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact We launched in Singapore this quarter.\" - congrats.",
+    "contact_first": "Varun Bhatia (Head of Revenue) <v.bhatia@udaango.in>",
+    "champion": "Pallavi Chopra (Sales Manager) <p.chopra@udaango.in>",
+    "tech": [
+      "Razorpay",
+      "WordPress",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Bodhilearn",
+    "domain": "bodhilearn.co",
+    "tier": "B",
+    "score": 57,
+    "snapshot": "EdTech · 197 employees · Chennai, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@bodhilearn.co",
+    "champion": null,
+    "tech": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Yatraflow",
+    "domain": "yatraflow.com",
+    "tier": "B",
+    "score": 57,
+    "snapshot": "SaaS · 136 employees · Dubai, UAE",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Yatraflow has closed a seed round of ₹40 crore backed by Peak Capital.\")"
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Yatraflow has closed a seed round of ₹40 crore backed by Peak Capital.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@yatraflow.com",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Nidhily",
+    "domain": "nidhily.com",
+    "tier": "B",
+    "score": 57,
+    "snapshot": "Real Estate · 264 employees · New York, United States",
+    "why_now": [
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "Rohan Foster (Head of Growth) <rohan.foster@nidhily.com>",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Salesforce",
+      "Shopify",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Nidhilabs",
+    "domain": "nidhilabs.in",
+    "tier": "B",
+    "score": 57,
+    "snapshot": "EdTech · 97 employees · Mumbai, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@nidhilabs.in",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Razorpay",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Tarago",
+    "domain": "tarago.in",
+    "tier": "B",
+    "score": 56,
+    "snapshot": "Fintech · 74 employees · Berlin, Germany",
+    "why_now": [
+      "Hiring 2 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Tarago is expanding into the Middle East with a new office in Dubai.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@tarago.in",
+    "champion": null,
+    "tech": [
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Gatilearn",
+    "domain": "gatilearn.io",
+    "tier": "B",
+    "score": 55,
+    "snapshot": "SaaS · 167 employees · Chennai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with SaaS teams of about 167 people in India.",
+    "contact_first": "Shreya Brooks (CTO) <sbrooks@gatilearn.io>",
+    "champion": "Abhinav Hughes (RevOps Lead) <ahughes@gatilearn.io>",
+    "tech": [
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Udaancloud",
+    "domain": "udaancloud.co",
+    "tier": "B",
+    "score": 55,
+    "snapshot": "SaaS · 150 employees · Austin, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with SaaS teams of about 150 people in United States.",
+    "contact_first": "Isha Brooks (CTO) <isha@udaancloud.co>",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Razorpay",
+      "Segment",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Ekamly",
+    "domain": "ekamly.com",
+    "tier": "B",
+    "score": 55,
+    "snapshot": "SaaS · 154 employees · Austin, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with SaaS teams of about 154 people in United States.",
+    "contact_first": "Abhinav Saxena (VP Sales) <saxena.abhinav@ekamly.com>",
+    "champion": null,
+    "tech": [
+      "Segment"
+    ]
+  },
+  {
+    "company": "Pranahealth",
+    "domain": "pranahealth.co",
+    "tier": "B",
+    "score": 55,
+    "snapshot": "HealthTech · 225 employees · Chennai, India",
+    "why_now": [
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Read how we helped a client expand into new markets.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@pranahealth.co",
+    "champion": null,
+    "tech": [
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Dhruvflow",
+    "domain": "dhruvflow.in",
+    "tier": "B",
+    "score": 55,
+    "snapshot": "SaaS · 58 employees · Chennai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with SaaS teams of about 58 people in India.",
+    "contact_first": "Aditya Turner (Chief Operating Officer) <aditya.turner@dhruvflow.in>",
+    "champion": "Ritu Varma (RevOps Lead) <ritu.varma@dhruvflow.in>",
+    "tech": [
+      "Google Analytics"
+    ]
+  },
+  {
+    "company": "Yatralearn",
+    "domain": "yatralearn.com",
+    "tier": "B",
+    "score": 54,
+    "snapshot": "E-commerce · 18 employees · Chennai, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Account Executive - Mid Market, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@yatralearn.com",
+    "champion": null,
+    "tech": [
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Kalplabs",
+    "domain": "kalplabs.in",
+    "tier": "B",
+    "score": 54,
+    "snapshot": "SaaS · 46 employees · Pune, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "Isha Ahmed (CEO & Co-founder) <iahmed@kalplabs.in>",
+    "champion": "Marcus Foster (Sales Manager) <marcus2@kalplabs.in>",
+    "tech": [
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Dhruvhq",
+    "domain": "dhruvhq.io",
+    "tier": "B",
+    "score": 53,
+    "snapshot": "EdTech · 463 employees · Mumbai, India",
+    "why_now": [
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Read how we helped a client expand into new markets.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@dhruvhq.io",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Salesforce",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Yatraai",
+    "domain": "yatraai.in",
+    "tier": "B",
+    "score": 53,
+    "snapshot": "Real Estate · 83 employees · New York, United States",
+    "why_now": [
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Yatraai is expanding into the Middle East with a new office in Dubai.\" - congrats.",
+    "contact_first": "Varun Mehta (CEO & Co-founder) <vmehta@yatraai.in>",
+    "champion": "Abhinav Walker (Sales Manager) <awalker@yatraai.in>",
+    "tech": [
+      "Razorpay",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Nidhilearn",
+    "domain": "nidhilearn.io",
+    "tier": "B",
+    "score": 53,
+    "snapshot": "Fintech · 283 employees · Chennai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with Fintech teams of about 283 people in India.",
+    "contact_first": "Jason Ng (CEO & Co-founder) <jason@nidhilearn.io>",
+    "champion": null,
+    "tech": [
+      "Razorpay"
+    ]
+  },
+  {
+    "company": "Rasaworks",
+    "domain": "rasaworks.io",
+    "tier": "B",
+    "score": 53,
+    "snapshot": "Fintech · 95 employees · Pune, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with Fintech teams of about 95 people in India.",
+    "contact_first": "Tanvi Hughes (CTO) <tanvi.hughes@rasaworks.io>",
+    "champion": "Pallavi Brooks (RevOps Lead) <pallavi.brooks@rasaworks.io>",
+    "tech": [
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Fyndworks",
+    "domain": "fyndworks.in",
+    "tier": "B",
+    "score": 52,
+    "snapshot": "HealthTech · 364 employees · Mumbai, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Sales Development Representative, Business Development Manager): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Noticed Fyndworks is hiring for Sales Development Representative.",
+    "contact_first": "No decision maker with an email; start with hello@fyndworks.in",
+    "champion": null,
+    "tech": [
+      "Razorpay",
+      "Shopify",
+      "Stripe",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Vayuai",
+    "domain": "vayuai.com",
+    "tier": "B",
+    "score": 52,
+    "snapshot": "Real Estate · 21 employees · London, United Kingdom",
+    "why_now": [
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain.",
+      "Expanding to a new market: new territory means new pipeline to manage.",
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"New integration with Shopify is now live.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@vayuai.com",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Salesforce",
+      "Shopify",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Cognithq",
+    "domain": "cognithq.com",
+    "tier": "B",
+    "score": 51,
+    "snapshot": "Real Estate · 720 employees · New York, United States",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Cognithq has closed a seed round of ₹12 crore backed by Elevation Capital.\")"
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@cognithq.com",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Stripe",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Setuly",
+    "domain": "setuly.co",
+    "tier": "B",
+    "score": 50,
+    "snapshot": "Logistics · 44 employees · Mumbai, India",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Setuly raised $12M in a Series C round led by Blume Ventures.\")"
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Setuly raised $12M in a Series C round led by Blume Ventures.\" - congrats.",
+    "contact_first": "Pallavi Walker (CEO & Co-founder) <pallavi@setuly.co>",
+    "champion": "Nikhil Lim (Sales Manager) <nikhil@setuly.co>",
+    "tech": [
+      "Segment",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Induspay",
+    "domain": "induspay.co",
+    "tier": "B",
+    "score": 50,
+    "snapshot": "E-commerce · 80 employees · London, United Kingdom",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "I work with E-commerce teams of about 80 people in United Kingdom.",
+    "contact_first": "No decision maker with an email; start with hello@induspay.co",
+    "champion": null,
+    "tech": [
+      "Razorpay",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Ojaslabs",
+    "domain": "ojaslabs.co",
+    "tier": "B",
+    "score": 50,
+    "snapshot": "Real Estate · 137 employees · Berlin, Germany",
+    "why_now": [
+      "Hiring 1 sales role(s) (Customer Success Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Ojaslabs is hiring for Customer Success Manager.",
+    "contact_first": "Rohan Thakur (CEO & Co-founder) <rohanthakur@ojaslabs.co>",
+    "champion": null,
+    "tech": [
+      "Salesforce",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Quillhealth",
+    "domain": "quillhealth.com",
+    "tier": "B",
+    "score": 50,
+    "snapshot": "E-commerce · 188 employees · Austin, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with E-commerce teams of about 188 people in United States.",
+    "contact_first": "Pallavi Novak (CTO) <pal@quillhealth.com>",
+    "champion": "Siddharth Pillai (Sales Manager) <siddharth@quillhealth.com>",
+    "tech": [
+      "Intercom",
+      "Shopify",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Nidhiai",
+    "domain": "nidhiai.io",
+    "tier": "B",
+    "score": 50,
+    "snapshot": "Media · 196 employees · Pune, India",
+    "why_now": [
+      "Hiring 2 sales role(s) (Business Development Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Noticed Nidhiai is hiring for Business Development Manager.",
+    "contact_first": "Aditya Ng (CEO & Co-founder) <aditya@nidhiai.io>",
+    "champion": "Ethan Thakur (Sales Manager) <ethan@nidhiai.io>",
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Razorpay",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Ojaslearn",
+    "domain": "ojaslearn.in",
+    "tier": "B",
+    "score": 50,
+    "snapshot": "Media · 61 employees · Berlin, Germany",
+    "why_now": [
+      "Hiring 2 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Ojaslearn is hiring for Customer Success Manager.",
+    "contact_first": "Hannah Ng (VP Sales) <hannah.ng@ojaslearn.in>",
+    "champion": null,
+    "tech": [
+      "Razorpay",
+      "Segment",
+      "Stripe",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Induslabs",
+    "domain": "induslabs.com",
+    "tier": "C",
+    "score": 49,
+    "snapshot": "SaaS · 105 employees · Sydney, Australia",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Today we launched our new mobile app for field teams.\" - congrats.",
+    "contact_first": "Aditya Ng (CTO) <ang@induslabs.com>",
+    "champion": null,
+    "tech": [
+      "Google Analytics"
+    ]
+  },
+  {
+    "company": "Yatracloud",
+    "domain": "yatracloud.co",
+    "tier": "C",
+    "score": 49,
+    "snapshot": "SaaS · 32 employees · Gurugram, India",
+    "why_now": [
+      "Hiring 1 sales role(s) (Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Introducing Yatracloud Insights, our new analytics module.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@yatracloud.co",
+    "champion": null,
+    "tech": [
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Zestly",
+    "domain": "zestly.com",
+    "tier": "C",
+    "score": 49,
+    "snapshot": "Logistics · 1865 employees · Singapore, Singapore",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "I work with Logistics teams of about 1865 people in Singapore.",
+    "contact_first": "No decision maker with an email; start with hello@zestly.com",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Salesforce",
+      "Segment",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Yatralabs",
+    "domain": "yatralabs.co",
+    "tier": "C",
+    "score": 49,
+    "snapshot": "SaaS · 60 employees · Sydney, Australia",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Introducing Yatralabs Insights, our new analytics module.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@yatralabs.co",
+    "champion": null,
+    "tech": [
+      "Salesforce",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Ekamlabs",
+    "domain": "ekamlabs.in",
+    "tier": "C",
+    "score": 48,
+    "snapshot": "Logistics · 24 employees · Gurugram, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Introducing Ekamlabs Insights, our new analytics\" - congrats.",
+    "contact_first": "Grace Pillai (VP Sales) <gracepillai@ekamlabs.in>",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Razorpay",
+      "Salesforce",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Cognitcart",
+    "domain": "cognitcart.co",
+    "tier": "C",
+    "score": 48,
+    "snapshot": "Media · 409 employees · London, United Kingdom",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"New integration with Shopify is now live.\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun.bhatia@cognitcart.co>",
+    "champion": "Varun Saxena (Sales Manager) <varun.saxena@cognitcart.co>",
+    "tech": [
+      "Intercom",
+      "Segment",
+      "Shopify",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Zestworks",
+    "domain": "zestworks.co",
+    "tier": "C",
+    "score": 47,
+    "snapshot": "Logistics · 42 employees · Hyderabad, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Zestworks announced a partnership with Tally for automated invoicing.\" - congrats.",
+    "contact_first": "Varun Walker (Head of Revenue) <varun.walker@zestworks.co>",
+    "champion": null,
+    "tech": [
+      "Salesforce",
+      "Stripe",
+      "WordPress",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Gatiai",
+    "domain": "gatiai.in",
+    "tier": "C",
+    "score": 46,
+    "snapshot": "Fintech · 28 employees · Sydney, Australia",
+    "why_now": [
+      "Hiring 3 sales role(s) (Business Development Manager, Customer Success Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Gatiai announced a partnership with Tally for automated invoicing.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@gatiai.in",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Pranalabs",
+    "domain": "pranalabs.in",
+    "tier": "C",
+    "score": 46,
+    "snapshot": "Logistics · 21 employees · Pune, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Customer Success Manager, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Introducing Pranalabs Insights, our new analytics module.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@pranalabs.in",
+    "champion": null,
+    "tech": [
+      "Google Analytics"
+    ]
+  },
+  {
+    "company": "Jivaly",
+    "domain": "jivaly.co",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "Media · 35 employees · Mumbai, India",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Jivaly is hiring for Sales Development Representative.",
+    "contact_first": "Shreya Fernandes (Head of Growth) <shreya.fernandes@jivaly.co>",
+    "champion": null,
+    "tech": [
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Lekhaflow",
+    "domain": "lekhaflow.com",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "Real Estate · 56 employees · Mumbai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "I work with Real Estate teams of about 56 people in India.",
+    "contact_first": "Varun Kapoor (CEO & Co-founder) <vkapoor@lekhaflow.com>",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Salesforce",
+      "Shopify",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Vayugo",
+    "domain": "vayugo.com",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "Real Estate · 160 employees · Chennai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "I work with Real Estate teams of about 160 people in India.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun@vayugo.com>",
+    "champion": "Gaurav Fernandes (RevOps Lead) <gaurav@vayugo.com>",
+    "tech": [
+      "HubSpot",
+      "Segment",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Cognitlearn",
+    "domain": "cognitlearn.co",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "Manufacturing · 106 employees · Dubai, UAE",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "I work with Manufacturing teams of about 106 people in UAE.",
+    "contact_first": "Varun Turner (CTO) <varunturner@cognitlearn.co>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Razorpay",
+      "Salesforce",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Tarahealth",
+    "domain": "tarahealth.in",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "Media · 477 employees · London, United Kingdom",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "I work with Media teams of about 477 people in United Kingdom.",
+    "contact_first": "Leo Varma (CEO & Co-founder) <leov@tarahealth.in>",
+    "champion": "Daniel Chopra (Sales Manager) <danielc@tarahealth.in>",
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Shopify",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Gatipay",
+    "domain": "gatipay.com",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "EdTech · 47 employees · Dubai, UAE",
+    "why_now": [
+      "Hiring 2 sales role(s) (Sales Development Representative, Account Executive - Mid Market): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Noticed Gatipay is hiring for Sales Development Representative.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun.bhatia@gatipay.com>",
+    "champion": null,
+    "tech": [
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Yatrahealth",
+    "domain": "yatrahealth.com",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "Media · 168 employees · Pune, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "I work with Media teams of about 168 people in India.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <abhatia@yatrahealth.com>",
+    "champion": null,
+    "tech": [
+      "Segment",
+      "Stripe",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Taralearn",
+    "domain": "taralearn.in",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "EdTech · 110 employees · Singapore, Singapore",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with EdTech teams of about 110 people in Singapore.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <abhatia@taralearn.in>",
+    "champion": "Aisha Ahmed (Sales Manager) <aahmed@taralearn.in>",
+    "tech": [
+      "Intercom",
+      "Segment",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Hiracloud",
+    "domain": "hiracloud.com",
+    "tier": "C",
+    "score": 45,
+    "snapshot": "EdTech · 68 employees · New York, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with EdTech teams of about 68 people in United States.",
+    "contact_first": "Neha Bhatia (CEO & Co-founder) <neha@hiracloud.com>",
+    "champion": "Shreya Okafor (Sales Manager) <shreya@hiracloud.com>",
+    "tech": [
+      "Razorpay",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Ojasworks",
+    "domain": "ojasworks.in",
+    "tier": "C",
+    "score": 43,
+    "snapshot": "Manufacturing · 276 employees · Pune, India",
+    "why_now": [
+      "Expanding to a new market: new territory means new pipeline to manage."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Read how we helped a client expand into new markets.\" - congrats.",
+    "contact_first": "Nikhil Jain (CEO & Co-founder) <nikhil@ojasworks.in>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Taracloud",
+    "domain": "taracloud.in",
+    "tier": "C",
+    "score": 43,
+    "snapshot": "Fintech · 87 employees · Hyderabad, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with Fintech teams of about 87 people in India.",
+    "contact_first": "No decision maker with an email; start with hello@taracloud.in",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Razorpay"
+    ]
+  },
+  {
+    "company": "Gatiworks",
+    "domain": "gatiworks.com",
+    "tier": "C",
+    "score": 42,
+    "snapshot": "Manufacturing · 774 employees · Berlin, Germany",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Introducing Gatiworks Insights, our new analytics module.\" - congrats.",
+    "contact_first": "Chloe Bhatia (Head of Revenue) <chloe.bhatia@gatiworks.com>",
+    "champion": "Aisha Malhotra (Sales Manager) <aisha.malhotra@gatiworks.com>",
+    "tech": [
+      "HubSpot",
+      "Razorpay",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Ekamhq",
+    "domain": "ekamhq.com",
+    "tier": "C",
+    "score": 41,
+    "snapshot": "Real Estate · 195 employees · Chennai, India",
+    "why_now": [
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Ekamhq appointed Shreya Okafor as Chief Revenue Officer.\" - congrats.",
+    "contact_first": "Siddharth Dutta (CEO & Co-founder) <sdutta@ekamhq.com>",
+    "champion": "Grace Turner (RevOps Lead) <gturner@ekamhq.com>",
+    "tech": [
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Ojashealth",
+    "domain": "ojashealth.com",
+    "tier": "C",
+    "score": 40,
+    "snapshot": "SaaS · 33 employees · Hyderabad, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "I work with SaaS teams of about 33 people in India.",
+    "contact_first": "No decision maker with an email; start with hello@ojashealth.com",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Intercom",
+      "Segment",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Fyndly",
+    "domain": "fyndly.co",
+    "tier": "C",
+    "score": 40,
+    "snapshot": "SaaS · 23 employees · New York, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "I work with SaaS teams of about 23 people in United States.",
+    "contact_first": "No decision maker with an email; start with hello@fyndly.co",
+    "champion": null,
+    "tech": [
+      "HubSpot",
+      "Salesforce",
+      "Segment",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Ojaspay",
+    "domain": "ojaspay.in",
+    "tier": "C",
+    "score": 40,
+    "snapshot": "E-commerce · 56 employees · Berlin, Germany",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with E-commerce teams of about 56 people in Germany.",
+    "contact_first": "Grace Fernandes (CEO & Co-founder) <grace.fernandes@ojaspay.in>",
+    "champion": null,
+    "tech": [
+      "Segment"
+    ]
+  },
+  {
+    "company": "Gatigo",
+    "domain": "gatigo.in",
+    "tier": "C",
+    "score": 40,
+    "snapshot": "Manufacturing · 78 employees · Sydney, Australia",
+    "why_now": [
+      "Hiring 3 sales role(s) (Account Executive - Mid Market, Sales Development Representative): the team is scaling and process will strain."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Noticed Gatigo is hiring for Account Executive - Mid Market.",
+    "contact_first": "Zara Pillai (CEO & Co-founder) <zpillai@gatigo.in>",
+    "champion": "Ritu Lim (Sales Manager) <rlim@gatigo.in>",
+    "tech": [
+      "Google Analytics",
+      "Stripe",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Induscart",
+    "domain": "induscart.in",
+    "tier": "C",
+    "score": 39,
+    "snapshot": "Real Estate · 93 employees · Austin, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"News Home About Team Careers News Contact Introducing Induscart Insights, our new analytic\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@induscart.in",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Segment",
+      "Shopify"
+    ]
+  },
+  {
+    "company": "Fyndgo",
+    "domain": "fyndgo.com",
+    "tier": "C",
+    "score": 39,
+    "snapshot": "Logistics · 23 employees · San Francisco, United States",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"New integration with Shopify is now live.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@fyndgo.com",
+    "champion": null,
+    "tech": [
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Gaticart",
+    "domain": "gaticart.in",
+    "tier": "C",
+    "score": 38,
+    "snapshot": "EdTech · 284 employees · Berlin, Germany",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Gaticart announced a partnership with Tally for automated invoicing.\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <bhatia.arjun@gaticart.in>",
+    "champion": "Tanvi Malhotra (Sales Manager) <malhotra.tanvi@gaticart.in>",
+    "tech": [
+      "Razorpay",
+      "Shopify",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Kalpflow",
+    "domain": "kalpflow.in",
+    "tier": "C",
+    "score": 38,
+    "snapshot": "Fintech · 49 employees · Chennai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run HubSpot: lead with how we plug into it, not replace it.",
+    "opener": "I work with Fintech teams of about 49 people in India.",
+    "contact_first": "No decision maker with an email; start with hello@kalpflow.in",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "HubSpot",
+      "Razorpay",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Lekhago",
+    "domain": "lekhago.io",
+    "tier": "C",
+    "score": 37,
+    "snapshot": "HealthTech · 13 employees · Berlin, Germany",
+    "why_now": [
+      "Hiring 3 sales role(s) (Sales Development Representative, Customer Success Manager): the team is scaling and process will strain."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "Noticed Lekhago is hiring for Sales Development Representative.",
+    "contact_first": "No decision maker with an email; start with hello@lekhago.io",
+    "champion": null,
+    "tech": [
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Kalpworks",
+    "domain": "kalpworks.co",
+    "tier": "C",
+    "score": 35,
+    "snapshot": "Real Estate · 173 employees · Austin, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with Real Estate teams of about 173 people in United States.",
+    "contact_first": "Nikhil Pillai (Head of Revenue) <npillai@kalpworks.co>",
+    "champion": "Grace Dutta (Sales Manager) <gdutta@kalpworks.co>",
+    "tech": [
+      "Intercom",
+      "Segment"
+    ]
+  },
+  {
+    "company": "Quillhq",
+    "domain": "quillhq.com",
+    "tier": "C",
+    "score": 35,
+    "snapshot": "EdTech · 200 employees · London, United Kingdom",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with EdTech teams of about 200 people in United Kingdom.",
+    "contact_first": "No decision maker with an email; start with hello@quillhq.com",
+    "champion": null,
+    "tech": [
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Pranaai",
+    "domain": "pranaai.com",
+    "tier": "C",
+    "score": 35,
+    "snapshot": "Real Estate · 69 employees · Gurugram, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with Real Estate teams of about 69 people in India.",
+    "contact_first": "Manish Kapoor (CEO & Co-founder) <manish.kapoor@pranaai.com>",
+    "champion": null,
+    "tech": [
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Setuai",
+    "domain": "setuai.in",
+    "tier": "C",
+    "score": 35,
+    "snapshot": "Manufacturing · 143 employees · Chennai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with Manufacturing teams of about 143 people in India.",
+    "contact_first": "Ritu Bhatia (CEO & Co-founder) <ritub@setuai.in>",
+    "champion": "Leo Varma (Sales Manager) <leov@setuai.in>",
+    "tech": [
+      "Intercom",
+      "Razorpay",
+      "Segment",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Setulearn",
+    "domain": "setulearn.com",
+    "tier": "C",
+    "score": 32,
+    "snapshot": "HealthTech · 48 employees · Austin, United States",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "I work with HealthTech teams of about 48 people in United States.",
+    "contact_first": "No decision maker with an email; start with hello@setulearn.com",
+    "champion": null,
+    "tech": [
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Fyndhq",
+    "domain": "fyndhq.io",
+    "tier": "C",
+    "score": 30,
+    "snapshot": "Media · 45 employees · Pune, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "They run Zoho CRM: lead with how we plug into it, not replace it.",
+    "opener": "I work with Media teams of about 45 people in India.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjun@fyndhq.io>",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Intercom",
+      "Razorpay",
+      "Zoho CRM"
+    ]
+  },
+  {
+    "company": "Arkapay",
+    "domain": "arkapay.in",
+    "tier": "C",
+    "score": 29,
+    "snapshot": "Real Estate · 120 employees · Chennai, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Introducing Arkapay Insights, our new analytics module.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@arkapay.in",
+    "champion": null,
+    "tech": [
+      "Google Analytics",
+      "Intercom"
+    ]
+  },
+  {
+    "company": "Fyndpay",
+    "domain": "fyndpay.io",
+    "tier": "C",
+    "score": 27,
+    "snapshot": "Media · 66 employees · Sydney, Australia",
+    "why_now": [
+      "Recently raised money: budget for growth tooling is likely open. (\"Our customer BrightCart raised $5M after switching to us.\")"
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Our customer BrightCart raised $5M after switching to us.\" - congrats.",
+    "contact_first": "No decision maker with an email; start with hello@fyndpay.io",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Segment",
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Nidhicart",
+    "domain": "nidhicart.io",
+    "tier": "C",
+    "score": 26,
+    "snapshot": "Manufacturing · 18 employees · Sydney, Australia",
+    "why_now": [
+      "New leader in place: new leaders review the tool stack in their first 90 days."
+    ],
+    "angle": "They run Salesforce: lead with how we plug into it, not replace it.",
+    "opener": "Saw the news - \"Grace Ng joins as VP Sales to scale the go-to-market team.\" - congrats.",
+    "contact_first": "Grace Turner (CTO) <grace@nidhicart.io>",
+    "champion": null,
+    "tech": [
+      "Intercom",
+      "Razorpay",
+      "Salesforce"
+    ]
+  },
+  {
+    "company": "Udaanworks",
+    "domain": "udaanworks.in",
+    "tier": "C",
+    "score": 23,
+    "snapshot": "EdTech · 27 employees · Sydney, Australia",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Udaanworks announced a partnership with Tally for automated invoicing.\" - congrats.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <arjunbhatia@udaanworks.in>",
+    "champion": null,
+    "tech": [
+      "Stripe"
+    ]
+  },
+  {
+    "company": "Bodhiflow",
+    "domain": "bodhiflow.in",
+    "tier": "C",
+    "score": 23,
+    "snapshot": "Real Estate · 44 employees · Pune, India",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "Saw the news - \"Bodhiflow announced a partnership with Tally for automated invoicing.\" - congrats.",
+    "contact_first": "Neha Fernandes (Head of Growth) <neha@bodhiflow.in>",
+    "champion": "Aisha Malhotra (Sales Manager) <aisha@bodhiflow.in>",
+    "tech": [
+      "Segment",
+      "WordPress"
+    ]
+  },
+  {
+    "company": "Udaanai",
+    "domain": "udaanai.com",
+    "tier": "C",
+    "score": 10,
+    "snapshot": "Manufacturing · 12 employees · Berlin, Germany",
+    "why_now": [
+      "No strong trigger found: good fit on profile, lower urgency."
+    ],
+    "angle": "No CRM detected on the site: lead with getting the pipeline out of spreadsheets.",
+    "opener": "I work with Manufacturing teams of about 12 people in Germany.",
+    "contact_first": "Arjun Bhatia (CEO & Co-founder) <abhatia@udaanai.com>",
+    "champion": null,
+    "tech": [
+      "WordPress"
+    ]
+  }
+]

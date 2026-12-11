@@ -1,0 +1,43 @@
+{
+  "industries": {
+    "SaaS": 20,
+    "Fintech": 18,
+    "E-commerce": 15,
+    "Logistics": 14,
+    "HealthTech": 12,
+    "EdTech": 10
+  },
+  "employee_range": [
+    50,
+    2000
+  ],
+  "regions": [
+    "India",
+    "United States",
+    "United Kingdom",
+    "Singapore",
+    "UAE"
+  ],
+  "crm_tech": [
+    "HubSpot",
+    "Salesforce",
+    "Zoho CRM",
+    "Freshworks"
+  ],
+  "weights": {
+    "size": 15,
+    "region": 10,
+    "crm_tech": 10,
+    "sales_hiring": 15,
+    "funding": 12,
+    "expansion": 8,
+    "leadership hire": 6,
+    "product launch": 4,
+    "partnership": 3,
+    "reachable_dm": 10
+  },
+  "tiers": {
+    "A": 70,
+    "B": 50
+  }
+}

@@ -1,0 +1,654 @@
+company,domain,tier,name,title,buying_role,email,email_source,confidence,linkedin
+Rasahq,rasahq.in,A,Manish Agarwal,CEO & Co-founder,decision maker,magarwal@rasahq.in,found on site,1.0,
+Rasahq,rasahq.in,A,Ethan Foster,CTO,decision maker,efoster@rasahq.in,found on site,1.0,
+Rasahq,rasahq.in,A,Manish Hughes,RevOps Lead,champion,mhughes@rasahq.in,found on site,1.0,
+Rasahq,rasahq.in,A,Abhinav Mehta,Sales Manager,champion,amehta@rasahq.in,derived (pattern),0.88,
+Rasahq,rasahq.in,A,Chloe Agarwal,Engineering Manager,influencer,cagarwal@rasahq.in,derived (pattern),0.88,
+Taracart,taracart.in,A,Manish Ng,Head of Growth,decision maker,mng@taracart.in,found on site,1.0,https://www.linkedin.com/in/manish-ng
+Taracart,taracart.in,A,Nikhil Pillai,CEO & Co-founder,decision maker,npillai@taracart.in,derived (pattern),0.5,https://www.linkedin.com/in/nikhil-pillai
+Taracart,taracart.in,A,Leo Jain,VP Sales,decision maker,ljain@taracart.in,derived (pattern),0.5,https://www.linkedin.com/in/leo-jain
+Taracart,taracart.in,A,Daniel Bhatia,Marketing Manager,influencer,dbhatia@taracart.in,derived (pattern),0.5,https://www.linkedin.com/in/daniel-bhatia
+Nidhipay,nidhipay.co,A,Siddharth Thakur,CTO,decision maker,siddharth.thakur@nidhipay.co,found on site,1.0,
+Nidhipay,nidhipay.co,A,Rohan Foster,CEO & Co-founder,decision maker,rohan.foster@nidhipay.co,derived (pattern),0.5,
+Nidhipay,nidhipay.co,A,Neha Chopra,VP Sales,decision maker,neha.chopra@nidhipay.co,derived (pattern),0.5,
+Nidhipay,nidhipay.co,A,Varun Lim,Finance Manager,influencer,varun.lim@nidhipay.co,derived (pattern),0.5,
+Nidhipay,nidhipay.co,A,Abhinav Pillai,Engineering Manager,influencer,abhinav.pillai@nidhipay.co,derived (pattern),0.5,
+Jivaflow,jivaflow.com,A,Grace Chopra,VP Sales,decision maker,grace.chopra@jivaflow.com,found on site,1.0,https://www.linkedin.com/in/grace-chopra
+Jivaflow,jivaflow.com,A,Tanvi Agarwal,CEO & Co-founder,decision maker,tanvi.agarwal@jivaflow.com,derived (pattern),0.5,https://www.linkedin.com/in/tanvi-agarwal
+Jivaflow,jivaflow.com,A,Hannah Pillai,CTO,decision maker,hannah.pillai@jivaflow.com,derived (pattern),0.5,https://www.linkedin.com/in/hannah-pillai
+Jivaflow,jivaflow.com,A,Shreya Kapoor,Head of Revenue,decision maker,shreya.kapoor@jivaflow.com,derived (pattern),0.5,https://www.linkedin.com/in/shreya-kapoor
+Jivaflow,jivaflow.com,A,Hannah Kapoor,Chief Operating Officer,decision maker,hannah.kapoor@jivaflow.com,derived (pattern),0.5,https://www.linkedin.com/in/hannah-kapoor
+Jivaflow,jivaflow.com,A,Ethan Varma,Head of Growth,decision maker,ethan.varma@jivaflow.com,derived (pattern),0.5,https://www.linkedin.com/in/ethan-varma
+Jivaflow,jivaflow.com,A,Ritu Fernandes,Head of Product,influencer,ritu.fernandes@jivaflow.com,derived (pattern),0.5,https://www.linkedin.com/in/ritu-fernandes
+Vayuhealth,vayuhealth.com,A,Marcus Saxena,CEO & Co-founder,decision maker,marcus@vayuhealth.com,derived (pattern),0.5,https://www.linkedin.com/in/marcus-saxena
+Vayuhealth,vayuhealth.com,A,Jason Ahmed,CTO,decision maker,jason@vayuhealth.com,derived (pattern),0.5,https://www.linkedin.com/in/jason-ahmed
+Vayuhealth,vayuhealth.com,A,Pallavi Lim,Sales Manager,champion,pallavi@vayuhealth.com,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-lim
+Vayuhealth,vayuhealth.com,A,Ethan Pillai,Head of Product,influencer,ethan@vayuhealth.com,found on site,1.0,https://www.linkedin.com/in/ethan-pillai
+Vayuhealth,vayuhealth.com,A,Aditya Bhatia,Finance Manager,influencer,aditya@vayuhealth.com,derived (pattern),0.5,https://www.linkedin.com/in/aditya-bhatia
+Rasaai,rasaai.co,A,Varun Agarwal,VP Sales,decision maker,varun.agarwal@rasaai.co,found on site,1.0,https://www.linkedin.com/in/varun-agarwal
+Rasaai,rasaai.co,A,Marcus Pillai,CEO & Co-founder,decision maker,marcus.pillai@rasaai.co,derived (pattern),0.75,https://www.linkedin.com/in/marcus-pillai
+Rasaai,rasaai.co,A,Leo Agarwal,Sales Manager,champion,leo.agarwal@rasaai.co,found on site,1.0,https://www.linkedin.com/in/leo-agarwal
+Rasaai,rasaai.co,A,Gaurav Varma,Engineering Manager,influencer,gaurav.varma@rasaai.co,derived (pattern),0.75,https://www.linkedin.com/in/gaurav-varma
+Pranapay,pranapay.in,A,Zara Lim,CEO & Co-founder,decision maker,zaralim@pranapay.in,found on site,1.0,
+Pranapay,pranapay.in,A,Aditya Brooks,VP Sales,decision maker,adityabrooks@pranapay.in,found on site,1.0,
+Pranapay,pranapay.in,A,Tanvi Fernandes,Finance Manager,influencer,tanvifernandes@pranapay.in,derived (pattern),0.75,
+Hiralabs,hiralabs.io,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@hiralabs.io,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Hiralabs,hiralabs.io,A,Pallavi Turner,Sales Manager,champion,pallavi.turner@hiralabs.io,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-turner
+Hiralabs,hiralabs.io,A,Hannah Hughes,RevOps Lead,champion,hannah.hughes@hiralabs.io,derived (pattern),0.5,https://www.linkedin.com/in/hannah-hughes
+Hiralabs,hiralabs.io,A,Chloe Fernandes,Marketing Manager,influencer,chloe.fernandes@hiralabs.io,derived (pattern),0.5,https://www.linkedin.com/in/chloe-fernandes
+Setucart,setucart.io,A,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Setucart,setucart.io,A,Aisha Novak,CTO,decision maker,,,0.0,https://www.linkedin.com/in/aisha-novak
+Setucart,setucart.io,A,Abhinav Brooks,VP Sales,decision maker,,,0.0,https://www.linkedin.com/in/abhinav-brooks
+Setucart,setucart.io,A,Rachel Kapoor,Marketing Manager,influencer,,,0.0,https://www.linkedin.com/in/rachel-kapoor
+Setucart,setucart.io,A,Rohan Malhotra,Finance Manager,influencer,,,0.0,https://www.linkedin.com/in/rohan-malhotra
+Vayucart,vayucart.co,A,Kriti Okafor,CEO & Co-founder,decision maker,kriti@vayucart.co,found on site,1.0,https://www.linkedin.com/in/kriti-okafor
+Vayucart,vayucart.co,A,Rachel Ng,Head of Revenue,decision maker,rachel@vayucart.co,derived (pattern),0.5,https://www.linkedin.com/in/rachel-ng
+Vayucart,vayucart.co,A,Shreya Thakur,Marketing Manager,influencer,shreya@vayucart.co,derived (pattern),0.5,https://www.linkedin.com/in/shreya-thakur
+Vayucart,vayucart.co,A,Zara Pillai,Finance Manager,influencer,zara@vayucart.co,derived (pattern),0.5,https://www.linkedin.com/in/zara-pillai
+Cognitpay,cognitpay.io,A,Ethan Jain,CEO & Co-founder,decision maker,ethan.jain@cognitpay.io,found on site,1.0,
+Cognitpay,cognitpay.io,A,Siddharth Mehta,Chief Operating Officer,decision maker,siddharth.mehta@cognitpay.io,found on site,1.0,
+Cognitpay,cognitpay.io,A,Neha Foster,VP Sales,decision maker,neha.foster@cognitpay.io,derived (pattern),0.75,
+Cognitpay,cognitpay.io,A,Pallavi Saxena,Head of Product,influencer,pallavi.saxena@cognitpay.io,derived (pattern),0.75,
+Cognitpay,cognitpay.io,A,Ethan Malhotra,Finance Manager,influencer,ethan.malhotra@cognitpay.io,derived (pattern),0.75,
+Hirahq,hirahq.co,A,Nikhil Hughes,CEO & Co-founder,decision maker,nikhil@hirahq.co,found on site,1.0,https://www.linkedin.com/in/nikhil-hughes
+Hirahq,hirahq.co,A,Aditya Hughes,CTO,decision maker,aditya@hirahq.co,found on site,1.0,https://www.linkedin.com/in/aditya-hughes
+Hirahq,hirahq.co,A,Grace Ghosh,Head of Revenue,decision maker,grace@hirahq.co,derived (pattern),0.88,https://www.linkedin.com/in/grace-ghosh
+Hirahq,hirahq.co,A,Jason Novak,Sales Manager,champion,jason@hirahq.co,found on site,1.0,https://www.linkedin.com/in/jason-novak
+Lekhalabs,lekhalabs.io,A,Daniel Thakur,CEO & Co-founder,decision maker,dthakur@lekhalabs.io,found on site,1.0,
+Lekhalabs,lekhalabs.io,A,Shreya Chopra,CTO,decision maker,schopra@lekhalabs.io,found on site,1.0,
+Lekhalabs,lekhalabs.io,A,Jason Thakur,Head of Growth,decision maker,jthakur@lekhalabs.io,derived (pattern),0.75,
+Lekhalabs,lekhalabs.io,A,Aditya Ghosh,Sales Manager,champion,aghosh@lekhalabs.io,derived (pattern),0.75,
+Lekhalabs,lekhalabs.io,A,Manish Foster,Marketing Manager,influencer,mfoster@lekhalabs.io,derived (pattern),0.75,
+Gatihealth,gatihealth.com,A,Rachel Foster,Head of Growth,decision maker,rachel.foster@gatihealth.com,found on site,1.0,
+Gatihealth,gatihealth.com,A,Tanvi Ahmed,CEO & Co-founder,decision maker,tanvi.ahmed@gatihealth.com,derived (pattern),0.75,
+Gatihealth,gatihealth.com,A,Chloe Fernandes,Head of Revenue,decision maker,chloe.fernandes@gatihealth.com,derived (pattern),0.75,
+Gatihealth,gatihealth.com,A,Shreya Jain,Head of Product,influencer,shreya.jain@gatihealth.com,found on site,1.0,
+Gatihealth,gatihealth.com,A,Rohan Foster,Finance Manager,influencer,rohan.foster@gatihealth.com,derived (pattern),0.75,
+Tarahq,tarahq.in,A,Pallavi Okafor,CEO & Co-founder,decision maker,pallavi.okafor@tarahq.in,found on site,1.0,
+Tarahq,tarahq.in,A,Aditya Dutta,VP Sales,decision maker,aditya.dutta@tarahq.in,found on site,1.0,
+Tarahq,tarahq.in,A,Isha Malhotra,Head of Growth,decision maker,isha.malhotra@tarahq.in,derived (pattern),0.88,
+Tarahq,tarahq.in,A,Hannah Fernandes,Finance Manager,influencer,hannah.fernandes@tarahq.in,found on site,1.0,
+Kalppay,kalppay.io,A,Ritu Thakur,CEO & Co-founder,decision maker,thakur.ritu@kalppay.io,found on site,1.0,https://www.linkedin.com/in/ritu-thakur
+Kalppay,kalppay.io,A,Aisha Dutta,VP Sales,decision maker,aisha5@kalppay.io,found on site,1.0,https://www.linkedin.com/in/aisha-dutta
+Kalppay,kalppay.io,A,Kriti Fernandes,Head of Growth,decision maker,fernandes.kriti@kalppay.io,derived (pattern),0.75,https://www.linkedin.com/in/kriti-fernandes
+Kalppay,kalppay.io,A,Daniel Chopra,Marketing Manager,influencer,chopra.daniel@kalppay.io,found on site,1.0,https://www.linkedin.com/in/daniel-chopra
+Gatiflow,gatiflow.co,A,Ritu Walker,Chief Operating Officer,decision maker,ritu_walker@gatiflow.co,found on site,1.0,https://www.linkedin.com/in/ritu-walker
+Gatiflow,gatiflow.co,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjun_bhatia@gatiflow.co,derived (pattern),0.5,https://www.linkedin.com/in/arjun-bhatia
+Gatiflow,gatiflow.co,A,Gaurav Dutta,VP Sales,decision maker,gaurav_dutta@gatiflow.co,derived (pattern),0.5,https://www.linkedin.com/in/gaurav-dutta
+Gatiflow,gatiflow.co,A,Aisha Pillai,Head of Revenue,decision maker,aisha_pillai@gatiflow.co,derived (pattern),0.5,https://www.linkedin.com/in/aisha-pillai
+Gatiflow,gatiflow.co,A,Ritu Bhatia,Sales Manager,champion,ritu_bhatia@gatiflow.co,derived (pattern),0.5,https://www.linkedin.com/in/ritu-bhatia
+Gatiflow,gatiflow.co,A,Abhinav Ng,RevOps Lead,champion,abhinav_ng@gatiflow.co,derived (pattern),0.5,https://www.linkedin.com/in/abhinav-ng
+Gatiflow,gatiflow.co,A,Ethan Thakur,Engineering Manager,influencer,ethan_thakur@gatiflow.co,derived (pattern),0.5,https://www.linkedin.com/in/ethan-thakur
+Jivahq,jivahq.com,A,Leo Ng,CEO & Co-founder,decision maker,leo_ng@jivahq.com,found on site,1.0,https://www.linkedin.com/in/leo-ng
+Jivahq,jivahq.com,A,Jason Hughes,VP Sales,decision maker,jason_hughes@jivahq.com,found on site,1.0,https://www.linkedin.com/in/jason-hughes
+Jivahq,jivahq.com,A,Grace Kapoor,CTO,decision maker,grace_kapoor@jivahq.com,derived (pattern),0.75,https://www.linkedin.com/in/grace-kapoor
+Jivahq,jivahq.com,A,Shreya Thakur,Sales Manager,champion,shreya_thakur@jivahq.com,derived (pattern),0.75,https://www.linkedin.com/in/shreya-thakur
+Jivahq,jivahq.com,A,Zara Kapoor,Finance Manager,influencer,zara_kapoor@jivahq.com,derived (pattern),0.75,https://www.linkedin.com/in/zara-kapoor
+Mitraflow,mitraflow.co,A,Hannah Dutta,VP Sales,decision maker,hdutta@mitraflow.co,found on site,1.0,https://www.linkedin.com/in/hannah-dutta
+Mitraflow,mitraflow.co,A,Neha Agarwal,CEO & Co-founder,decision maker,nagarwal@mitraflow.co,derived (pattern),0.5,https://www.linkedin.com/in/neha-agarwal
+Mitraflow,mitraflow.co,A,Aditya Okafor,RevOps Lead,champion,aokafor@mitraflow.co,derived (pattern),0.5,https://www.linkedin.com/in/aditya-okafor
+Jivaai,jivaai.co,A,Shreya Chopra,CEO & Co-founder,decision maker,shreya@jivaai.co,found on site,1.0,
+Jivaai,jivaai.co,A,Ethan Fernandes,Sales Manager,champion,eth@jivaai.co,found on site,1.0,
+Jivaai,jivaai.co,A,Daniel Varma,Marketing Manager,influencer,daniel@jivaai.co,derived (pattern),0.5,
+Ojascart,ojascart.in,A,Shreya Lim,VP Sales,decision maker,s.lim@ojascart.in,found on site,1.0,https://www.linkedin.com/in/shreya-lim
+Ojascart,ojascart.in,A,Arjun Bhatia,CEO & Co-founder,decision maker,a.bhatia@ojascart.in,derived (pattern),0.5,https://www.linkedin.com/in/arjun-bhatia
+Ojascart,ojascart.in,A,Daniel Jain,CTO,decision maker,d.jain@ojascart.in,derived (pattern),0.5,https://www.linkedin.com/in/daniel-jain
+Ojascart,ojascart.in,A,Pallavi Malhotra,Sales Manager,champion,p.malhotra@ojascart.in,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-malhotra
+Ojascart,ojascart.in,A,Marcus Foster,Marketing Manager,influencer,m.foster@ojascart.in,derived (pattern),0.5,https://www.linkedin.com/in/marcus-foster
+Ojascart,ojascart.in,A,Marcus Ghosh,Head of Product,influencer,m.ghosh@ojascart.in,derived (pattern),0.5,https://www.linkedin.com/in/marcus-ghosh
+Ojascart,ojascart.in,A,Ritu Lim,Engineering Manager,influencer,r.lim@ojascart.in,derived (pattern),0.5,https://www.linkedin.com/in/ritu-lim
+Yatrago,yatrago.co,A,Pallavi Malhotra,CEO & Co-founder,decision maker,p.malhotra@yatrago.co,found on site,1.0,
+Yatrago,yatrago.co,A,Tanvi Thakur,CTO,decision maker,t.thakur@yatrago.co,found on site,1.0,
+Yatrago,yatrago.co,A,Leo Walker,Engineering Manager,influencer,l.walker@yatrago.co,found on site,1.0,
+Yatrago,yatrago.co,A,Marcus Ng,Marketing Manager,influencer,m.ng@yatrago.co,derived (pattern),0.88,
+Yatrago,yatrago.co,A,Ritu Walker,Finance Manager,influencer,r.walker@yatrago.co,derived (pattern),0.88,
+Quillcloud,quillcloud.in,A,Daniel Hughes,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/daniel-hughes
+Quillcloud,quillcloud.in,A,Zara Pillai,CTO,decision maker,,,0.0,https://www.linkedin.com/in/zara-pillai
+Quillcloud,quillcloud.in,A,Aisha Agarwal,Head of Revenue,decision maker,,,0.0,https://www.linkedin.com/in/aisha-agarwal
+Quillcloud,quillcloud.in,A,Daniel Pillai,Head of Growth,decision maker,,,0.0,https://www.linkedin.com/in/daniel-pillai
+Quillcloud,quillcloud.in,A,Ritu Turner,Sales Manager,champion,,,0.0,https://www.linkedin.com/in/ritu-turner
+Quillcloud,quillcloud.in,A,Chloe Mehta,RevOps Lead,champion,,,0.0,https://www.linkedin.com/in/chloe-mehta
+Cognitly,cognitly.com,A,Chloe Ng,Head of Revenue,decision maker,chloen@cognitly.com,found on site,1.0,
+Cognitly,cognitly.com,A,Isha Hughes,CEO & Co-founder,decision maker,ishah@cognitly.com,derived (pattern),0.5,
+Cognitly,cognitly.com,A,Ethan Okafor,CTO,decision maker,ethano@cognitly.com,derived (pattern),0.5,
+Cognitly,cognitly.com,A,Daniel Saxena,Head of Growth,decision maker,daniels@cognitly.com,derived (pattern),0.5,
+Cognitly,cognitly.com,A,Tanvi Brooks,RevOps Lead,champion,tanvib@cognitly.com,derived (pattern),0.5,
+Taraflow,taraflow.io,A,Ritu Mehta,CTO,decision maker,ritu@taraflow.io,found on site,1.0,https://www.linkedin.com/in/ritu-mehta
+Taraflow,taraflow.io,A,Grace Chopra,CEO & Co-founder,decision maker,grace@taraflow.io,derived (pattern),0.75,https://www.linkedin.com/in/grace-chopra
+Taraflow,taraflow.io,A,Aditya Ng,RevOps Lead,champion,aditya@taraflow.io,found on site,1.0,https://www.linkedin.com/in/aditya-ng
+Taraflow,taraflow.io,A,Chloe Ng,Finance Manager,influencer,chloe@taraflow.io,derived (pattern),0.75,https://www.linkedin.com/in/chloe-ng
+Indusgo,indusgo.com,A,Pallavi Okafor,Head of Revenue,decision maker,p.okafor@indusgo.com,found on site,1.0,
+Indusgo,indusgo.com,A,Marcus Hughes,Head of Growth,decision maker,mar@indusgo.com,found on site,1.0,
+Indusgo,indusgo.com,A,Arjun Bhatia,CEO & Co-founder,decision maker,a.bhatia@indusgo.com,derived (pattern),0.5,
+Indusgo,indusgo.com,A,Chloe Walker,CTO,decision maker,c.walker@indusgo.com,derived (pattern),0.5,
+Indusgo,indusgo.com,A,Tanvi Chopra,VP Sales,decision maker,t.chopra@indusgo.com,derived (pattern),0.5,
+Indusgo,indusgo.com,A,Varun Pillai,Head of Product,influencer,varun4@indusgo.com,found on site,1.0,
+Indusgo,indusgo.com,A,Hannah Fernandes,Finance Manager,influencer,h.fernandes@indusgo.com,derived (pattern),0.5,
+Indusgo,indusgo.com,A,Tanvi Agarwal,Engineering Manager,influencer,t.agarwal@indusgo.com,derived (pattern),0.5,
+Vayulearn,vayulearn.com,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjunbhatia@vayulearn.com,derived (pattern),0.5,https://www.linkedin.com/in/arjun-bhatia
+Vayulearn,vayulearn.com,A,Abhinav Dutta,VP Sales,decision maker,abhinavdutta@vayulearn.com,derived (pattern),0.5,https://www.linkedin.com/in/abhinav-dutta
+Vayulearn,vayulearn.com,A,Siddharth Walker,Head of Growth,decision maker,siddharthwalker@vayulearn.com,derived (pattern),0.5,https://www.linkedin.com/in/siddharth-walker
+Vayulearn,vayulearn.com,A,Isha Malhotra,Sales Manager,champion,ishamalhotra@vayulearn.com,found on site,1.0,https://www.linkedin.com/in/isha-malhotra
+Vayulearn,vayulearn.com,A,Nikhil Okafor,Head of Product,influencer,nikhilokafor@vayulearn.com,derived (pattern),0.5,https://www.linkedin.com/in/nikhil-okafor
+Hiralearn,hiralearn.co,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjun@hiralearn.co,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Hiralearn,hiralearn.co,A,Aditya Fernandes,Sales Manager,champion,aditya@hiralearn.co,derived (pattern),0.5,https://www.linkedin.com/in/aditya-fernandes
+Hiralearn,hiralearn.co,A,Leo Malhotra,Marketing Manager,influencer,leo@hiralearn.co,derived (pattern),0.5,https://www.linkedin.com/in/leo-malhotra
+Indushealth,indushealth.io,A,Grace Thakur,CEO & Co-founder,decision maker,,,0.0,
+Indushealth,indushealth.io,A,Jason Turner,CTO,decision maker,,,0.0,
+Indushealth,indushealth.io,A,Siddharth Fernandes,Head of Revenue,decision maker,,,0.0,
+Indushealth,indushealth.io,A,Nikhil Agarwal,Sales Manager,champion,,,0.0,
+Indushealth,indushealth.io,A,Aisha Dutta,Marketing Manager,influencer,,,0.0,
+Indushealth,indushealth.io,A,Tanvi Ng,Head of Product,influencer,,,0.0,
+Fyndhealth,fyndhealth.co,A,Varun Walker,CEO & Co-founder,decision maker,vwalker@fyndhealth.co,found on site,1.0,https://www.linkedin.com/in/varun-walker
+Fyndhealth,fyndhealth.co,A,Varun Pillai,VP Sales,decision maker,vpillai@fyndhealth.co,found on site,1.0,https://www.linkedin.com/in/varun-pillai
+Fyndhealth,fyndhealth.co,A,Manish Okafor,Head of Growth,decision maker,mokafor@fyndhealth.co,derived (pattern),0.75,https://www.linkedin.com/in/manish-okafor
+Fyndhealth,fyndhealth.co,A,Zara Hughes,Sales Manager,champion,zhughes@fyndhealth.co,derived (pattern),0.75,https://www.linkedin.com/in/zara-hughes
+Arkago,arkago.in,A,Siddharth Novak,CEO & Co-founder,decision maker,sid@arkago.in,found on site,1.0,https://www.linkedin.com/in/siddharth-novak
+Arkago,arkago.in,A,Abhinav Foster,Head of Product,influencer,abhinav.f@arkago.in,found on site,1.0,https://www.linkedin.com/in/abhinav-foster
+Nidhicloud,nidhicloud.in,A,Manish Turner,CEO & Co-founder,decision maker,manish.turner@nidhicloud.in,found on site,1.0,https://www.linkedin.com/in/manish-turner
+Nidhicloud,nidhicloud.in,A,Manish Novak,Chief Operating Officer,decision maker,manish.novak@nidhicloud.in,derived (pattern),0.5,https://www.linkedin.com/in/manish-novak
+Nidhicloud,nidhicloud.in,A,Isha Lim,RevOps Lead,champion,isha.lim@nidhicloud.in,derived (pattern),0.5,https://www.linkedin.com/in/isha-lim
+Nidhicloud,nidhicloud.in,A,Chloe Lim,Head of Product,influencer,chloe.lim@nidhicloud.in,derived (pattern),0.5,https://www.linkedin.com/in/chloe-lim
+Nidhicloud,nidhicloud.in,A,Ritu Dutta,Finance Manager,influencer,ritu.dutta@nidhicloud.in,derived (pattern),0.5,https://www.linkedin.com/in/ritu-dutta
+Rasacloud,rasacloud.io,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjun@rasacloud.io,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Rasacloud,rasacloud.io,A,Shreya Malhotra,CTO,decision maker,shreya@rasacloud.io,derived (pattern),0.75,https://www.linkedin.com/in/shreya-malhotra
+Rasacloud,rasacloud.io,A,Pallavi Turner,VP Sales,decision maker,pallavi@rasacloud.io,derived (pattern),0.75,https://www.linkedin.com/in/pallavi-turner
+Rasacloud,rasacloud.io,A,Marcus Kapoor,Chief Operating Officer,decision maker,marcus@rasacloud.io,derived (pattern),0.75,https://www.linkedin.com/in/marcus-kapoor
+Rasacloud,rasacloud.io,A,Jason Novak,Sales Manager,champion,jason@rasacloud.io,derived (pattern),0.75,https://www.linkedin.com/in/jason-novak
+Rasacloud,rasacloud.io,A,Gaurav Thakur,Engineering Manager,influencer,gaurav@rasacloud.io,found on site,1.0,https://www.linkedin.com/in/gaurav-thakur
+Rasacloud,rasacloud.io,A,Neha Ahmed,Marketing Manager,influencer,neha@rasacloud.io,derived (pattern),0.75,https://www.linkedin.com/in/neha-ahmed
+Lekhacloud,lekhacloud.com,A,Marcus Ng,CEO & Co-founder,decision maker,marcus_ng@lekhacloud.com,derived (pattern),0.5,
+Lekhacloud,lekhacloud.com,A,Pallavi Kapoor,CTO,decision maker,pallavi_kapoor@lekhacloud.com,derived (pattern),0.5,
+Lekhacloud,lekhacloud.com,A,Isha Ahmed,Head of Growth,decision maker,isha_ahmed@lekhacloud.com,derived (pattern),0.5,
+Lekhacloud,lekhacloud.com,A,Ethan Fernandes,Sales Manager,champion,ethan_fernandes@lekhacloud.com,found on site,1.0,
+Lekhacloud,lekhacloud.com,A,Nikhil Ghosh,Marketing Manager,influencer,nikhil_ghosh@lekhacloud.com,derived (pattern),0.5,
+Lekhacloud,lekhacloud.com,A,Varun Turner,Head of Product,influencer,varun_turner@lekhacloud.com,derived (pattern),0.5,
+Lekhacloud,lekhacloud.com,A,Neha Thakur,Finance Manager,influencer,neha_thakur@lekhacloud.com,derived (pattern),0.5,
+Quillpay,quillpay.com,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@quillpay.com,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Quillpay,quillpay.com,A,Gaurav Ghosh,VP Sales,decision maker,gaurav.ghosh@quillpay.com,found on site,1.0,https://www.linkedin.com/in/gaurav-ghosh
+Ekamai,ekamai.com,A,Arjun Bhatia,CEO & Co-founder,decision maker,a.bhatia@ekamai.com,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Ekamai,ekamai.com,A,Grace Thakur,Head of Growth,decision maker,g.thakur@ekamai.com,found on site,1.0,https://www.linkedin.com/in/grace-thakur
+Ekamai,ekamai.com,A,Grace Kapoor,CTO,decision maker,g.kapoor@ekamai.com,derived (pattern),0.88,https://www.linkedin.com/in/grace-kapoor
+Ekamai,ekamai.com,A,Rohan Pillai,Finance Manager,influencer,r.pillai@ekamai.com,found on site,1.0,https://www.linkedin.com/in/rohan-pillai
+Ekamai,ekamai.com,A,Nikhil Walker,Engineering Manager,influencer,n.walker@ekamai.com,derived (pattern),0.88,https://www.linkedin.com/in/nikhil-walker
+Cognitflow,cognitflow.io,A,Jason Foster,VP Sales,decision maker,jason.f@cognitflow.io,found on site,1.0,https://www.linkedin.com/in/jason-foster
+Cognitflow,cognitflow.io,A,Shreya Lim,CEO & Co-founder,decision maker,s.lim@cognitflow.io,derived (pattern),0.5,https://www.linkedin.com/in/shreya-lim
+Cognitflow,cognitflow.io,A,Tanvi Jain,Sales Manager,champion,t.jain@cognitflow.io,derived (pattern),0.5,https://www.linkedin.com/in/tanvi-jain
+Cognitflow,cognitflow.io,A,Siddharth Varma,Engineering Manager,influencer,s.varma@cognitflow.io,found on site,1.0,https://www.linkedin.com/in/siddharth-varma
+Cognitflow,cognitflow.io,A,Varun Foster,Marketing Manager,influencer,v.foster@cognitflow.io,derived (pattern),0.5,https://www.linkedin.com/in/varun-foster
+Quillworks,quillworks.co,A,Abhinav Ng,CEO & Co-founder,decision maker,abhinav.ng@quillworks.co,found on site,1.0,
+Quillworks,quillworks.co,A,Rohan Brooks,VP Sales,decision maker,rohan.brooks@quillworks.co,derived (pattern),0.75,
+Quillworks,quillworks.co,A,Daniel Saxena,RevOps Lead,champion,daniel.saxena@quillworks.co,found on site,1.0,
+Mitrahq,mitrahq.in,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@mitrahq.in,found on site,1.0,
+Mitrahq,mitrahq.in,A,Chloe Jain,Sales Manager,champion,chloe.jain@mitrahq.in,derived (pattern),0.88,
+Mitrahq,mitrahq.in,A,Rachel Foster,Marketing Manager,influencer,rachel.foster@mitrahq.in,found on site,1.0,
+Mitrahq,mitrahq.in,A,Kriti Fernandes,Engineering Manager,influencer,kriti.fernandes@mitrahq.in,found on site,1.0,
+Tarapay,tarapay.in,A,Siddharth Chopra,CEO & Co-founder,decision maker,siddharth.chopra@tarapay.in,found on site,1.0,https://www.linkedin.com/in/siddharth-chopra
+Tarapay,tarapay.in,A,Grace Ng,Head of Growth,decision maker,grace.ng@tarapay.in,found on site,1.0,https://www.linkedin.com/in/grace-ng
+Tarapay,tarapay.in,A,Gaurav Brooks,Sales Manager,champion,gaurav.brooks@tarapay.in,derived (pattern),0.75,https://www.linkedin.com/in/gaurav-brooks
+Tarapay,tarapay.in,A,Rachel Dutta,Finance Manager,influencer,rachel.dutta@tarapay.in,derived (pattern),0.75,https://www.linkedin.com/in/rachel-dutta
+Tarapay,tarapay.in,A,Leo Agarwal,Engineering Manager,influencer,leo.agarwal@tarapay.in,derived (pattern),0.75,https://www.linkedin.com/in/leo-agarwal
+Pranago,pranago.co,A,Rohan Novak,Head of Revenue,decision maker,r.novak@pranago.co,found on site,1.0,
+Pranago,pranago.co,A,Rohan Dutta,CEO & Co-founder,decision maker,r.dutta@pranago.co,derived (pattern),0.75,
+Pranago,pranago.co,A,Nikhil Malhotra,CTO,decision maker,n.malhotra@pranago.co,derived (pattern),0.75,
+Pranago,pranago.co,A,Tanvi Hughes,Sales Manager,champion,t.hughes@pranago.co,derived (pattern),0.75,
+Pranago,pranago.co,A,Aditya Fernandes,Engineering Manager,influencer,a.fernandes@pranago.co,found on site,1.0,
+Zesthealth,zesthealth.co,A,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Zesthealth,zesthealth.co,A,Siddharth Foster,CTO,decision maker,,,0.0,https://www.linkedin.com/in/siddharth-foster
+Zesthealth,zesthealth.co,A,Marcus Thakur,Head of Revenue,decision maker,,,0.0,https://www.linkedin.com/in/marcus-thakur
+Udaanly,udaanly.co,A,Zara Hughes,Head of Revenue,decision maker,zara@udaanly.co,found on site,1.0,https://www.linkedin.com/in/zara-hughes
+Udaanly,udaanly.co,A,Arjun Bhatia,CEO & Co-founder,decision maker,arjun@udaanly.co,derived (pattern),0.5,https://www.linkedin.com/in/arjun-bhatia
+Udaanly,udaanly.co,A,Kriti Foster,Finance Manager,influencer,kriti7@udaanly.co,found on site,1.0,https://www.linkedin.com/in/kriti-foster
+Udaanly,udaanly.co,A,Nikhil Foster,Marketing Manager,influencer,nikhil@udaanly.co,derived (pattern),0.5,https://www.linkedin.com/in/nikhil-foster
+Mitrahealth,mitrahealth.co,B,Aditya Hughes,VP Sales,decision maker,aditya.hughes@mitrahealth.co,found on site,1.0,https://www.linkedin.com/in/aditya-hughes
+Mitrahealth,mitrahealth.co,B,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@mitrahealth.co,derived (pattern),0.75,https://www.linkedin.com/in/arjun-bhatia
+Mitrahealth,mitrahealth.co,B,Aisha Hughes,Head of Revenue,decision maker,aisha.hughes@mitrahealth.co,derived (pattern),0.75,https://www.linkedin.com/in/aisha-hughes
+Mitrahealth,mitrahealth.co,B,Manish Lim,Marketing Manager,influencer,manish.lim@mitrahealth.co,found on site,1.0,https://www.linkedin.com/in/manish-lim
+Mitrahealth,mitrahealth.co,B,Abhinav Mehta,Head of Product,influencer,abhinav.mehta@mitrahealth.co,derived (pattern),0.75,https://www.linkedin.com/in/abhinav-mehta
+Mitrahealth,mitrahealth.co,B,Chloe Ghosh,Finance Manager,influencer,chloe.ghosh@mitrahealth.co,derived (pattern),0.75,https://www.linkedin.com/in/chloe-ghosh
+Ekampay,ekampay.io,B,Jason Brooks,CEO & Co-founder,decision maker,jbrooks@ekampay.io,found on site,1.0,https://www.linkedin.com/in/jason-brooks
+Ekampay,ekampay.io,B,Ritu Varma,VP Sales,decision maker,rvarma@ekampay.io,derived (pattern),0.5,https://www.linkedin.com/in/ritu-varma
+Ekampay,ekampay.io,B,Isha Saxena,Head of Revenue,decision maker,isaxena@ekampay.io,derived (pattern),0.5,https://www.linkedin.com/in/isha-saxena
+Ekampay,ekampay.io,B,Neha Foster,Finance Manager,influencer,nfoster@ekampay.io,derived (pattern),0.5,https://www.linkedin.com/in/neha-foster
+Udaanhq,udaanhq.com,B,Arjun Bhatia,CEO & Co-founder,decision maker,bhatia.arjun@udaanhq.com,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Udaanhq,udaanhq.com,B,Jason Jain,Chief Operating Officer,decision maker,jain.jason@udaanhq.com,found on site,1.0,https://www.linkedin.com/in/jason-jain
+Udaanhq,udaanhq.com,B,Isha Varma,Sales Manager,champion,varma.isha@udaanhq.com,found on site,1.0,https://www.linkedin.com/in/isha-varma
+Yatrapay,yatrapay.in,B,Varun Ahmed,CEO & Co-founder,decision maker,varun@yatrapay.in,found on site,1.0,https://www.linkedin.com/in/varun-ahmed
+Yatrapay,yatrapay.in,B,Marcus Varma,VP Sales,decision maker,marcus@yatrapay.in,derived (pattern),0.5,https://www.linkedin.com/in/marcus-varma
+Yatrapay,yatrapay.in,B,Isha Jain,Sales Manager,champion,isha@yatrapay.in,derived (pattern),0.5,https://www.linkedin.com/in/isha-jain
+Yatrapay,yatrapay.in,B,Rohan Ng,Head of Product,influencer,rohan@yatrapay.in,derived (pattern),0.5,https://www.linkedin.com/in/rohan-ng
+Yatrapay,yatrapay.in,B,Manish Novak,Engineering Manager,influencer,manish@yatrapay.in,derived (pattern),0.5,https://www.linkedin.com/in/manish-novak
+Rasalearn,rasalearn.co,B,Aditya Brooks,CEO & Co-founder,decision maker,aditya@rasalearn.co,found on site,1.0,
+Rasalearn,rasalearn.co,B,Hannah Ghosh,Head of Revenue,decision maker,hannah@rasalearn.co,found on site,1.0,
+Rasalearn,rasalearn.co,B,Ethan Foster,CTO,decision maker,ethan@rasalearn.co,derived (pattern),0.88,
+Rasalearn,rasalearn.co,B,Isha Varma,VP Sales,decision maker,isha@rasalearn.co,derived (pattern),0.88,
+Rasalearn,rasalearn.co,B,Jason Okafor,Chief Operating Officer,decision maker,jason@rasalearn.co,derived (pattern),0.88,
+Rasalearn,rasalearn.co,B,Aisha Agarwal,Head of Growth,decision maker,aisha@rasalearn.co,derived (pattern),0.88,
+Rasalearn,rasalearn.co,B,Gaurav Novak,Engineering Manager,influencer,gaurav@rasalearn.co,found on site,1.0,
+Rasalearn,rasalearn.co,B,Daniel Jain,Finance Manager,influencer,daniel@rasalearn.co,derived (pattern),0.88,
+Ekamgo,ekamgo.io,B,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Ekamgo,ekamgo.io,B,Zara Novak,CTO,decision maker,,,0.0,https://www.linkedin.com/in/zara-novak
+Ekamgo,ekamgo.io,B,Rohan Hughes,Head of Growth,decision maker,,,0.0,https://www.linkedin.com/in/rohan-hughes
+Ekamgo,ekamgo.io,B,Abhinav Foster,Finance Manager,influencer,,,0.0,https://www.linkedin.com/in/abhinav-foster
+Lekhaai,lekhaai.co,B,Jason Bhatia,CEO & Co-founder,decision maker,jason.bhatia@lekhaai.co,found on site,1.0,
+Lekhaai,lekhaai.co,B,Ethan Hughes,RevOps Lead,champion,ethan.hughes@lekhaai.co,derived (pattern),0.75,
+Lekhaai,lekhaai.co,B,Marcus Novak,Marketing Manager,influencer,marcus.novak@lekhaai.co,found on site,1.0,
+Indusworks,indusworks.in,B,Gaurav Brooks,CEO & Co-founder,decision maker,,,0.0,
+Indusworks,indusworks.in,B,Aditya Pillai,VP Sales,decision maker,,,0.0,
+Indusworks,indusworks.in,B,Tanvi Pillai,Sales Manager,champion,,,0.0,
+Indusworks,indusworks.in,B,Rachel Kapoor,RevOps Lead,champion,,,0.0,
+Bodhicart,bodhicart.co,B,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@bodhicart.co,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Bodhicart,bodhicart.co,B,Pallavi Bhatia,Head of Revenue,decision maker,pallavi.bhatia@bodhicart.co,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-bhatia
+Bodhicart,bodhicart.co,B,Varun Lim,Chief Operating Officer,decision maker,varun.lim@bodhicart.co,derived (pattern),0.5,https://www.linkedin.com/in/varun-lim
+Bodhicart,bodhicart.co,B,Hannah Walker,Marketing Manager,influencer,hannah.walker@bodhicart.co,derived (pattern),0.5,https://www.linkedin.com/in/hannah-walker
+Nidhihealth,nidhihealth.io,B,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Nidhihealth,nidhihealth.io,B,Daniel Malhotra,CTO,decision maker,,,0.0,https://www.linkedin.com/in/daniel-malhotra
+Nidhihealth,nidhihealth.io,B,Neha Mehta,VP Sales,decision maker,,,0.0,https://www.linkedin.com/in/neha-mehta
+Nidhihealth,nidhihealth.io,B,Siddharth Hughes,Head of Revenue,decision maker,,,0.0,https://www.linkedin.com/in/siddharth-hughes
+Nidhihealth,nidhihealth.io,B,Varun Ng,Chief Operating Officer,decision maker,,,0.0,https://www.linkedin.com/in/varun-ng
+Nidhihealth,nidhihealth.io,B,Grace Saxena,Marketing Manager,influencer,,,0.0,https://www.linkedin.com/in/grace-saxena
+Nidhihealth,nidhihealth.io,B,Varun Hughes,Head of Product,influencer,,,0.0,https://www.linkedin.com/in/varun-hughes
+Nidhihealth,nidhihealth.io,B,Varun Foster,Finance Manager,influencer,,,0.0,https://www.linkedin.com/in/varun-foster
+Nidhihealth,nidhihealth.io,B,Manish Novak,Engineering Manager,influencer,,,0.0,https://www.linkedin.com/in/manish-novak
+Zestlearn,zestlearn.in,B,Rohan Lim,CEO & Co-founder,decision maker,rohan.lim@zestlearn.in,found on site,1.0,https://www.linkedin.com/in/rohan-lim
+Zestlearn,zestlearn.in,B,Abhinav Brooks,CTO,decision maker,abhinav.brooks@zestlearn.in,found on site,1.0,https://www.linkedin.com/in/abhinav-brooks
+Nidhiworks,nidhiworks.in,B,Kriti Okafor,CTO,decision maker,kokafor@nidhiworks.in,found on site,1.0,https://www.linkedin.com/in/kriti-okafor
+Nidhiworks,nidhiworks.in,B,Abhinav Walker,CEO & Co-founder,decision maker,awalker@nidhiworks.in,derived (pattern),0.75,https://www.linkedin.com/in/abhinav-walker
+Nidhiworks,nidhiworks.in,B,Aisha Kapoor,VP Sales,decision maker,akapoor@nidhiworks.in,derived (pattern),0.75,https://www.linkedin.com/in/aisha-kapoor
+Nidhiworks,nidhiworks.in,B,Varun Walker,Finance Manager,influencer,vwalker@nidhiworks.in,found on site,1.0,https://www.linkedin.com/in/varun-walker
+Yatraly,yatraly.com,B,Arjun Bhatia,CEO & Co-founder,decision maker,abhatia@yatraly.com,derived (pattern),0.75,https://www.linkedin.com/in/arjun-bhatia
+Yatraly,yatraly.com,B,Manish Walker,CTO,decision maker,mwalker@yatraly.com,derived (pattern),0.75,https://www.linkedin.com/in/manish-walker
+Yatraly,yatraly.com,B,Neha Saxena,VP Sales,decision maker,nsaxena@yatraly.com,derived (pattern),0.75,https://www.linkedin.com/in/neha-saxena
+Yatraly,yatraly.com,B,Ritu Ng,RevOps Lead,champion,rng@yatraly.com,derived (pattern),0.75,https://www.linkedin.com/in/ritu-ng
+Yatraly,yatraly.com,B,Tanvi Chopra,Head of Product,influencer,tchopra@yatraly.com,found on site,1.0,https://www.linkedin.com/in/tanvi-chopra
+Yatraly,yatraly.com,B,Leo Fernandes,Finance Manager,influencer,lfernandes@yatraly.com,found on site,1.0,https://www.linkedin.com/in/leo-fernandes
+Hirapay,hirapay.co,B,Varun Varma,Chief Operating Officer,decision maker,varun.varma@hirapay.co,found on site,1.0,https://www.linkedin.com/in/varun-varma
+Hirapay,hirapay.co,B,Siddharth Malhotra,CEO & Co-founder,decision maker,siddharth.malhotra@hirapay.co,derived (pattern),0.5,https://www.linkedin.com/in/siddharth-malhotra
+Hirapay,hirapay.co,B,Manish Malhotra,CTO,decision maker,manish.malhotra@hirapay.co,derived (pattern),0.5,https://www.linkedin.com/in/manish-malhotra
+Hirapay,hirapay.co,B,Kriti Ahmed,VP Sales,decision maker,kriti.ahmed@hirapay.co,derived (pattern),0.5,https://www.linkedin.com/in/kriti-ahmed
+Hirapay,hirapay.co,B,Zara Brooks,Head of Product,influencer,zara.brooks@hirapay.co,derived (pattern),0.5,https://www.linkedin.com/in/zara-brooks
+Hirapay,hirapay.co,B,Aditya Turner,Engineering Manager,influencer,aditya.turner@hirapay.co,derived (pattern),0.5,https://www.linkedin.com/in/aditya-turner
+Mitrapay,mitrapay.in,B,Abhinav Turner,CTO,decision maker,aturner@mitrapay.in,found on site,1.0,https://www.linkedin.com/in/abhinav-turner
+Mitrapay,mitrapay.in,B,Rachel Saxena,Head of Revenue,decision maker,rsaxena@mitrapay.in,found on site,1.0,https://www.linkedin.com/in/rachel-saxena
+Mitrapay,mitrapay.in,B,Leo Novak,CEO & Co-founder,decision maker,lnovak@mitrapay.in,derived (pattern),0.75,https://www.linkedin.com/in/leo-novak
+Mitrapay,mitrapay.in,B,Siddharth Dutta,Sales Manager,champion,sdutta@mitrapay.in,derived (pattern),0.75,https://www.linkedin.com/in/siddharth-dutta
+Mitrapay,mitrapay.in,B,Nikhil Lim,Engineering Manager,influencer,nlim@mitrapay.in,derived (pattern),0.75,https://www.linkedin.com/in/nikhil-lim
+Dhruvai,dhruvai.io,B,Shreya Varma,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/shreya-varma
+Dhruvai,dhruvai.io,B,Nikhil Jain,CTO,decision maker,,,0.0,https://www.linkedin.com/in/nikhil-jain
+Dhruvai,dhruvai.io,B,Siddharth Foster,VP Sales,decision maker,,,0.0,https://www.linkedin.com/in/siddharth-foster
+Dhruvai,dhruvai.io,B,Aisha Chopra,Chief Operating Officer,decision maker,,,0.0,https://www.linkedin.com/in/aisha-chopra
+Dhruvai,dhruvai.io,B,Daniel Thakur,Head of Growth,decision maker,,,0.0,https://www.linkedin.com/in/daniel-thakur
+Dhruvai,dhruvai.io,B,Grace Ahmed,Finance Manager,influencer,,,0.0,https://www.linkedin.com/in/grace-ahmed
+Bodhiai,bodhiai.com,B,Daniel Agarwal,CTO,decision maker,dagarwal@bodhiai.com,found on site,1.0,
+Bodhiai,bodhiai.com,B,Rachel Lim,CEO & Co-founder,decision maker,rlim@bodhiai.com,derived (pattern),0.5,
+Bodhiai,bodhiai.com,B,Grace Walker,VP Sales,decision maker,gwalker@bodhiai.com,derived (pattern),0.5,
+Bodhiai,bodhiai.com,B,Shreya Okafor,Marketing Manager,influencer,sokafor@bodhiai.com,derived (pattern),0.5,
+Mitracart,mitracart.io,B,Aditya Thakur,CEO & Co-founder,decision maker,aditya@mitracart.io,derived (pattern),0.5,
+Mitracart,mitracart.io,B,Hannah Saxena,CTO,decision maker,hannah@mitracart.io,derived (pattern),0.5,
+Mitracart,mitracart.io,B,Ethan Brooks,VP Sales,decision maker,ethan@mitracart.io,derived (pattern),0.5,
+Mitracart,mitracart.io,B,Marcus Chopra,Chief Operating Officer,decision maker,marcus@mitracart.io,derived (pattern),0.5,
+Mitracart,mitracart.io,B,Aisha Novak,Head of Growth,decision maker,aisha@mitracart.io,derived (pattern),0.5,
+Mitracart,mitracart.io,B,Ethan Chopra,Engineering Manager,influencer,ethan@mitracart.io,found on site,1.0,
+Mitracart,mitracart.io,B,Aisha Lim,Marketing Manager,influencer,aisha@mitracart.io,derived (pattern),0.5,
+Bodhipay,bodhipay.com,B,Abhinav Okafor,CEO & Co-founder,decision maker,aokafor@bodhipay.com,derived (pattern),0.5,
+Bodhipay,bodhipay.com,B,Rohan Brooks,VP Sales,decision maker,rbrooks@bodhipay.com,derived (pattern),0.5,
+Bodhipay,bodhipay.com,B,Rachel Bhatia,Head of Revenue,decision maker,rbhatia@bodhipay.com,derived (pattern),0.5,
+Bodhipay,bodhipay.com,B,Chloe Ng,Head of Growth,decision maker,cng@bodhipay.com,derived (pattern),0.5,
+Bodhipay,bodhipay.com,B,Aisha Pillai,RevOps Lead,champion,apillai@bodhipay.com,found on site,1.0,
+Bodhipay,bodhipay.com,B,Grace Mehta,Sales Manager,champion,gmehta@bodhipay.com,derived (pattern),0.5,
+Bodhipay,bodhipay.com,B,Shreya Mehta,Head of Product,influencer,smehta@bodhipay.com,derived (pattern),0.5,
+Cognitai,cognitai.com,B,Nikhil Mehta,CEO & Co-founder,decision maker,nikhil.mehta@cognitai.com,found on site,1.0,https://www.linkedin.com/in/nikhil-mehta
+Cognitai,cognitai.com,B,Hannah Fernandes,CTO,decision maker,hannah.fernandes@cognitai.com,derived (pattern),0.75,https://www.linkedin.com/in/hannah-fernandes
+Cognitai,cognitai.com,B,Ritu Foster,Head of Growth,decision maker,ritu.foster@cognitai.com,derived (pattern),0.75,https://www.linkedin.com/in/ritu-foster
+Cognitai,cognitai.com,B,Kriti Okafor,Sales Manager,champion,kriti.okafor@cognitai.com,derived (pattern),0.75,https://www.linkedin.com/in/kriti-okafor
+Cognitai,cognitai.com,B,Marcus Bhatia,Marketing Manager,influencer,marcus.bhatia@cognitai.com,found on site,1.0,https://www.linkedin.com/in/marcus-bhatia
+Cognitai,cognitai.com,B,Ritu Ghosh,Head of Product,influencer,ritu.ghosh@cognitai.com,derived (pattern),0.75,https://www.linkedin.com/in/ritu-ghosh
+Cognitai,cognitai.com,B,Marcus Agarwal,Engineering Manager,influencer,marcus.agarwal@cognitai.com,derived (pattern),0.75,https://www.linkedin.com/in/marcus-agarwal
+Lekhahq,lekhahq.com,B,Shreya Hughes,CTO,decision maker,shreya@lekhahq.com,found on site,1.0,https://www.linkedin.com/in/shreya-hughes
+Lekhahq,lekhahq.com,B,Rachel Lim,CEO & Co-founder,decision maker,rachel@lekhahq.com,derived (pattern),0.5,https://www.linkedin.com/in/rachel-lim
+Kalpcloud,kalpcloud.io,B,Shreya Lim,VP Sales,decision maker,s.lim@kalpcloud.io,found on site,1.0,https://www.linkedin.com/in/shreya-lim
+Kalpcloud,kalpcloud.io,B,Abhinav Malhotra,Chief Operating Officer,decision maker,abhinav4@kalpcloud.io,found on site,1.0,https://www.linkedin.com/in/abhinav-malhotra
+Kalpcloud,kalpcloud.io,B,Shreya Ghosh,CEO & Co-founder,decision maker,s.ghosh@kalpcloud.io,derived (pattern),0.75,https://www.linkedin.com/in/shreya-ghosh
+Kalpcloud,kalpcloud.io,B,Ethan Ahmed,CTO,decision maker,e.ahmed@kalpcloud.io,derived (pattern),0.75,https://www.linkedin.com/in/ethan-ahmed
+Kalpcloud,kalpcloud.io,B,Rachel Chopra,Head of Revenue,decision maker,r.chopra@kalpcloud.io,derived (pattern),0.75,https://www.linkedin.com/in/rachel-chopra
+Kalpcloud,kalpcloud.io,B,Hannah Ahmed,Sales Manager,champion,h.ahmed@kalpcloud.io,derived (pattern),0.75,https://www.linkedin.com/in/hannah-ahmed
+Kalpcloud,kalpcloud.io,B,Pallavi Okafor,Engineering Manager,influencer,p.okafor@kalpcloud.io,found on site,1.0,https://www.linkedin.com/in/pallavi-okafor
+Kalpcloud,kalpcloud.io,B,Kriti Ng,Head of Product,influencer,k.ng@kalpcloud.io,derived (pattern),0.75,https://www.linkedin.com/in/kriti-ng
+Pranacloud,pranacloud.com,B,Ritu Walker,CEO & Co-founder,decision maker,walker.ritu@pranacloud.com,derived (pattern),0.5,https://www.linkedin.com/in/ritu-walker
+Pranacloud,pranacloud.com,B,Kriti Fernandes,Head of Growth,decision maker,fernandes.kriti@pranacloud.com,derived (pattern),0.5,https://www.linkedin.com/in/kriti-fernandes
+Pranacloud,pranacloud.com,B,Siddharth Lim,Finance Manager,influencer,lim.siddharth@pranacloud.com,found on site,1.0,https://www.linkedin.com/in/siddharth-lim
+Pranacloud,pranacloud.com,B,Gaurav Ahmed,Marketing Manager,influencer,ahmed.gaurav@pranacloud.com,derived (pattern),0.5,https://www.linkedin.com/in/gaurav-ahmed
+Yatraworks,yatraworks.com,B,Gaurav Foster,CEO & Co-founder,decision maker,gauravfoster@yatraworks.com,derived (pattern),0.5,https://www.linkedin.com/in/gaurav-foster
+Yatraworks,yatraworks.com,B,Marcus Okafor,CTO,decision maker,marcusokafor@yatraworks.com,derived (pattern),0.5,https://www.linkedin.com/in/marcus-okafor
+Yatraworks,yatraworks.com,B,Aisha Chopra,VP Sales,decision maker,aishachopra@yatraworks.com,derived (pattern),0.5,https://www.linkedin.com/in/aisha-chopra
+Yatraworks,yatraworks.com,B,Shreya Ng,Head of Revenue,decision maker,shreyang@yatraworks.com,derived (pattern),0.5,https://www.linkedin.com/in/shreya-ng
+Yatraworks,yatraworks.com,B,Hannah Ghosh,RevOps Lead,champion,hannahghosh@yatraworks.com,found on site,1.0,https://www.linkedin.com/in/hannah-ghosh
+Yatraworks,yatraworks.com,B,Zara Dutta,Sales Manager,champion,zaradutta@yatraworks.com,derived (pattern),0.5,https://www.linkedin.com/in/zara-dutta
+Vayulabs,vayulabs.com,B,Marcus Foster,CEO & Co-founder,decision maker,marcusfoster@vayulabs.com,found on site,1.0,
+Vayulabs,vayulabs.com,B,Abhinav Thakur,CTO,decision maker,abhinavthakur@vayulabs.com,derived (pattern),0.75,
+Vayulabs,vayulabs.com,B,Shreya Brooks,RevOps Lead,champion,shreyabrooks@vayulabs.com,derived (pattern),0.75,
+Vayulabs,vayulabs.com,B,Rohan Lim,Engineering Manager,influencer,rohanlim@vayulabs.com,found on site,1.0,
+Vayulabs,vayulabs.com,B,Ritu Foster,Finance Manager,influencer,ritufoster@vayulabs.com,derived (pattern),0.75,
+Indusly,indusly.io,B,Aisha Chopra,VP Sales,decision maker,achopra@indusly.io,found on site,1.0,https://www.linkedin.com/in/aisha-chopra
+Indusly,indusly.io,B,Aisha Varma,CEO & Co-founder,decision maker,avarma@indusly.io,derived (pattern),0.75,https://www.linkedin.com/in/aisha-varma
+Indusly,indusly.io,B,Daniel Kapoor,CTO,decision maker,dkapoor@indusly.io,derived (pattern),0.75,https://www.linkedin.com/in/daniel-kapoor
+Indusly,indusly.io,B,Manish Jain,RevOps Lead,champion,mjain@indusly.io,derived (pattern),0.75,https://www.linkedin.com/in/manish-jain
+Indusly,indusly.io,B,Leo Bhatia,Marketing Manager,influencer,lbhatia@indusly.io,found on site,1.0,https://www.linkedin.com/in/leo-bhatia
+Indusly,indusly.io,B,Leo Malhotra,Head of Product,influencer,lmalhotra@indusly.io,derived (pattern),0.75,https://www.linkedin.com/in/leo-malhotra
+Jivahealth,jivahealth.in,B,Marcus Saxena,CTO,decision maker,marcuss@jivahealth.in,found on site,1.0,https://www.linkedin.com/in/marcus-saxena
+Jivahealth,jivahealth.in,B,Hannah Bhatia,Head of Growth,decision maker,hannahb@jivahealth.in,found on site,1.0,https://www.linkedin.com/in/hannah-bhatia
+Jivahealth,jivahealth.in,B,Rachel Malhotra,CEO & Co-founder,decision maker,rachelm@jivahealth.in,derived (pattern),0.88,https://www.linkedin.com/in/rachel-malhotra
+Jivahealth,jivahealth.in,B,Varun Ghosh,VP Sales,decision maker,varung@jivahealth.in,derived (pattern),0.88,https://www.linkedin.com/in/varun-ghosh
+Jivahealth,jivahealth.in,B,Tanvi Dutta,Chief Operating Officer,decision maker,tanvid@jivahealth.in,derived (pattern),0.88,https://www.linkedin.com/in/tanvi-dutta
+Jivahealth,jivahealth.in,B,Abhinav Thakur,Sales Manager,champion,abhinavt@jivahealth.in,found on site,1.0,https://www.linkedin.com/in/abhinav-thakur
+Jivahealth,jivahealth.in,B,Hannah Mehta,Marketing Manager,influencer,hannahm@jivahealth.in,derived (pattern),0.88,https://www.linkedin.com/in/hannah-mehta
+Jivahealth,jivahealth.in,B,Ritu Bhatia,Head of Product,influencer,ritub@jivahealth.in,derived (pattern),0.88,https://www.linkedin.com/in/ritu-bhatia
+Zestcloud,zestcloud.com,B,Tanvi Jain,CTO,decision maker,tanvi.jain@zestcloud.com,found on site,1.0,https://www.linkedin.com/in/tanvi-jain
+Zestcloud,zestcloud.com,B,Ritu Lim,Chief Operating Officer,decision maker,ritu.lim@zestcloud.com,found on site,1.0,https://www.linkedin.com/in/ritu-lim
+Zestcloud,zestcloud.com,B,Shreya Walker,CEO & Co-founder,decision maker,shreya.walker@zestcloud.com,derived (pattern),0.75,https://www.linkedin.com/in/shreya-walker
+Zestcloud,zestcloud.com,B,Siddharth Novak,Head of Revenue,decision maker,siddharth.novak@zestcloud.com,derived (pattern),0.75,https://www.linkedin.com/in/siddharth-novak
+Zestcloud,zestcloud.com,B,Pallavi Chopra,Marketing Manager,influencer,pallavi.chopra@zestcloud.com,derived (pattern),0.75,https://www.linkedin.com/in/pallavi-chopra
+Ekamcart,ekamcart.in,B,Leo Chopra,CEO & Co-founder,decision maker,leo.chopra@ekamcart.in,derived (pattern),0.75,
+Ekamcart,ekamcart.in,B,Leo Dutta,CTO,decision maker,leo.dutta@ekamcart.in,derived (pattern),0.75,
+Ekamcart,ekamcart.in,B,Leo Thakur,VP Sales,decision maker,leo.thakur@ekamcart.in,derived (pattern),0.75,
+Ekamcart,ekamcart.in,B,Aditya Kapoor,Marketing Manager,influencer,aditya.kapoor@ekamcart.in,found on site,1.0,
+Ekamcart,ekamcart.in,B,Neha Mehta,Finance Manager,influencer,neha.mehta@ekamcart.in,found on site,1.0,
+Ekamcart,ekamcart.in,B,Daniel Hughes,Engineering Manager,influencer,daniel.hughes@ekamcart.in,derived (pattern),0.75,
+Fyndlabs,fyndlabs.in,B,Grace Lim,CEO & Co-founder,decision maker,grace.lim@fyndlabs.in,found on site,1.0,
+Fyndlabs,fyndlabs.in,B,Manish Novak,Head of Growth,decision maker,manish.novak@fyndlabs.in,found on site,1.0,
+Arkacloud,arkacloud.in,B,Gaurav Ahmed,CEO & Co-founder,decision maker,gauravahmed@arkacloud.in,found on site,1.0,https://www.linkedin.com/in/gaurav-ahmed
+Arkacloud,arkacloud.in,B,Ritu Jain,RevOps Lead,champion,ritujain@arkacloud.in,found on site,1.0,https://www.linkedin.com/in/ritu-jain
+Arkacloud,arkacloud.in,B,Chloe Varma,Marketing Manager,influencer,chloevarma@arkacloud.in,derived (pattern),0.75,https://www.linkedin.com/in/chloe-varma
+Arkacloud,arkacloud.in,B,Pallavi Thakur,Head of Product,influencer,pallavithakur@arkacloud.in,derived (pattern),0.75,https://www.linkedin.com/in/pallavi-thakur
+Zesthq,zesthq.com,B,Aditya Walker,CEO & Co-founder,decision maker,aditya.walker@zesthq.com,found on site,1.0,https://www.linkedin.com/in/aditya-walker
+Zesthq,zesthq.com,B,Rachel Lim,Head of Revenue,decision maker,rachel.lim@zesthq.com,found on site,1.0,https://www.linkedin.com/in/rachel-lim
+Zesthq,zesthq.com,B,Siddharth Bhatia,Head of Growth,decision maker,siddharth.bhatia@zesthq.com,found on site,1.0,https://www.linkedin.com/in/siddharth-bhatia
+Zesthq,zesthq.com,B,Jason Kapoor,VP Sales,decision maker,jason.kapoor@zesthq.com,derived (pattern),0.88,https://www.linkedin.com/in/jason-kapoor
+Zesthq,zesthq.com,B,Ritu Agarwal,Sales Manager,champion,ritu.agarwal@zesthq.com,derived (pattern),0.88,https://www.linkedin.com/in/ritu-agarwal
+Setucloud,setucloud.com,B,Tanvi Hughes,CTO,decision maker,hughes.tanvi@setucloud.com,found on site,1.0,https://www.linkedin.com/in/tanvi-hughes
+Setucloud,setucloud.com,B,Kriti Thakur,CEO & Co-founder,decision maker,thakur.kriti@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/kriti-thakur
+Setucloud,setucloud.com,B,Pallavi Thakur,Head of Revenue,decision maker,thakur.pallavi@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-thakur
+Setucloud,setucloud.com,B,Pallavi Okafor,Chief Operating Officer,decision maker,okafor.pallavi@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-okafor
+Setucloud,setucloud.com,B,Siddharth Novak,Head of Growth,decision maker,novak.siddharth@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/siddharth-novak
+Setucloud,setucloud.com,B,Gaurav Novak,Sales Manager,champion,novak.gaurav@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/gaurav-novak
+Setucloud,setucloud.com,B,Neha Walker,RevOps Lead,champion,walker.neha@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/neha-walker
+Setucloud,setucloud.com,B,Aisha Malhotra,Head of Product,influencer,malhotra.aisha@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/aisha-malhotra
+Setucloud,setucloud.com,B,Jason Novak,Engineering Manager,influencer,novak.jason@setucloud.com,derived (pattern),0.5,https://www.linkedin.com/in/jason-novak
+Udaango,udaango.in,B,Varun Bhatia,Head of Revenue,decision maker,v.bhatia@udaango.in,found on site,1.0,https://www.linkedin.com/in/varun-bhatia
+Udaango,udaango.in,B,Aditya Ghosh,Chief Operating Officer,decision maker,a.ghosh@udaango.in,found on site,1.0,https://www.linkedin.com/in/aditya-ghosh
+Udaango,udaango.in,B,Chloe Okafor,CEO & Co-founder,decision maker,c.okafor@udaango.in,derived (pattern),0.88,https://www.linkedin.com/in/chloe-okafor
+Udaango,udaango.in,B,Gaurav Okafor,Head of Growth,decision maker,g.okafor@udaango.in,derived (pattern),0.88,https://www.linkedin.com/in/gaurav-okafor
+Udaango,udaango.in,B,Pallavi Chopra,Sales Manager,champion,p.chopra@udaango.in,derived (pattern),0.88,https://www.linkedin.com/in/pallavi-chopra
+Udaango,udaango.in,B,Ethan Kapoor,RevOps Lead,champion,e.kapoor@udaango.in,derived (pattern),0.88,https://www.linkedin.com/in/ethan-kapoor
+Udaango,udaango.in,B,Rachel Chopra,Engineering Manager,influencer,r.chopra@udaango.in,found on site,1.0,https://www.linkedin.com/in/rachel-chopra
+Udaango,udaango.in,B,Kriti Walker,Marketing Manager,influencer,k.walker@udaango.in,derived (pattern),0.88,https://www.linkedin.com/in/kriti-walker
+Bodhilearn,bodhilearn.co,B,Ethan Mehta,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/ethan-mehta
+Bodhilearn,bodhilearn.co,B,Rachel Agarwal,Head of Revenue,decision maker,,,0.0,https://www.linkedin.com/in/rachel-agarwal
+Bodhilearn,bodhilearn.co,B,Isha Mehta,Chief Operating Officer,decision maker,,,0.0,https://www.linkedin.com/in/isha-mehta
+Bodhilearn,bodhilearn.co,B,Gaurav Fernandes,Finance Manager,influencer,gaurav.f@bodhilearn.co,found on site,1.0,https://www.linkedin.com/in/gaurav-fernandes
+Bodhilearn,bodhilearn.co,B,Siddharth Okafor,Head of Product,influencer,,,0.0,https://www.linkedin.com/in/siddharth-okafor
+Yatraflow,yatraflow.com,B,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Yatraflow,yatraflow.com,B,Aditya Ng,VP Sales,decision maker,,,0.0,https://www.linkedin.com/in/aditya-ng
+Yatraflow,yatraflow.com,B,Marcus Thakur,Chief Operating Officer,decision maker,,,0.0,https://www.linkedin.com/in/marcus-thakur
+Yatraflow,yatraflow.com,B,Kriti Okafor,Sales Manager,champion,,,0.0,https://www.linkedin.com/in/kriti-okafor
+Yatraflow,yatraflow.com,B,Hannah Kapoor,Head of Product,influencer,,,0.0,https://www.linkedin.com/in/hannah-kapoor
+Nidhily,nidhily.com,B,Rohan Foster,Head of Growth,decision maker,rohan.foster@nidhily.com,found on site,1.0,
+Nidhily,nidhily.com,B,Aditya Malhotra,CEO & Co-founder,decision maker,aditya.malhotra@nidhily.com,derived (pattern),0.5,
+Nidhily,nidhily.com,B,Daniel Malhotra,CTO,decision maker,daniel.malhotra@nidhily.com,derived (pattern),0.5,
+Nidhily,nidhily.com,B,Grace Dutta,Chief Operating Officer,decision maker,grace.dutta@nidhily.com,derived (pattern),0.5,
+Nidhily,nidhily.com,B,Nikhil Walker,Marketing Manager,influencer,nikhil.walker@nidhily.com,derived (pattern),0.5,
+Gatilearn,gatilearn.io,B,Shreya Brooks,CTO,decision maker,sbrooks@gatilearn.io,found on site,1.0,https://www.linkedin.com/in/shreya-brooks
+Gatilearn,gatilearn.io,B,Shreya Mehta,Head of Revenue,decision maker,smehta@gatilearn.io,found on site,1.0,https://www.linkedin.com/in/shreya-mehta
+Gatilearn,gatilearn.io,B,Arjun Bhatia,CEO & Co-founder,decision maker,abhatia@gatilearn.io,derived (pattern),0.75,https://www.linkedin.com/in/arjun-bhatia
+Gatilearn,gatilearn.io,B,Gaurav Saxena,Head of Growth,decision maker,gsaxena@gatilearn.io,derived (pattern),0.75,https://www.linkedin.com/in/gaurav-saxena
+Gatilearn,gatilearn.io,B,Abhinav Hughes,RevOps Lead,champion,ahughes@gatilearn.io,derived (pattern),0.75,https://www.linkedin.com/in/abhinav-hughes
+Udaancloud,udaancloud.co,B,Isha Brooks,CTO,decision maker,isha@udaancloud.co,found on site,1.0,
+Udaancloud,udaancloud.co,B,Rachel Ng,CEO & Co-founder,decision maker,rachel@udaancloud.co,derived (pattern),0.5,
+Udaancloud,udaancloud.co,B,Ritu Dutta,VP Sales,decision maker,ritu@udaancloud.co,derived (pattern),0.5,
+Udaancloud,udaancloud.co,B,Rohan Malhotra,Marketing Manager,influencer,rohan@udaancloud.co,derived (pattern),0.5,
+Ekamly,ekamly.com,B,Abhinav Saxena,VP Sales,decision maker,saxena.abhinav@ekamly.com,found on site,1.0,https://www.linkedin.com/in/abhinav-saxena
+Ekamly,ekamly.com,B,Ethan Foster,CEO & Co-founder,decision maker,foster.ethan@ekamly.com,derived (pattern),0.75,https://www.linkedin.com/in/ethan-foster
+Ekamly,ekamly.com,B,Jason Saxena,CTO,decision maker,saxena.jason@ekamly.com,derived (pattern),0.75,https://www.linkedin.com/in/jason-saxena
+Ekamly,ekamly.com,B,Leo Novak,Head of Product,influencer,novak.leo@ekamly.com,found on site,1.0,https://www.linkedin.com/in/leo-novak
+Pranahealth,pranahealth.co,B,Nikhil Saxena,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/nikhil-saxena
+Pranahealth,pranahealth.co,B,Siddharth Mehta,RevOps Lead,champion,,,0.0,https://www.linkedin.com/in/siddharth-mehta
+Pranahealth,pranahealth.co,B,Tanvi Hughes,Head of Product,influencer,tanvi.h@pranahealth.co,found on site,1.0,https://www.linkedin.com/in/tanvi-hughes
+Pranahealth,pranahealth.co,B,Aisha Ng,Finance Manager,influencer,,,0.0,https://www.linkedin.com/in/aisha-ng
+Dhruvflow,dhruvflow.in,B,Aditya Turner,Chief Operating Officer,decision maker,aditya.turner@dhruvflow.in,found on site,1.0,https://www.linkedin.com/in/aditya-turner
+Dhruvflow,dhruvflow.in,B,Daniel Foster,CEO & Co-founder,decision maker,daniel.foster@dhruvflow.in,derived (pattern),0.75,https://www.linkedin.com/in/daniel-foster
+Dhruvflow,dhruvflow.in,B,Zara Saxena,VP Sales,decision maker,zara.saxena@dhruvflow.in,derived (pattern),0.75,https://www.linkedin.com/in/zara-saxena
+Dhruvflow,dhruvflow.in,B,Daniel Walker,Head of Revenue,decision maker,daniel.walker@dhruvflow.in,derived (pattern),0.75,https://www.linkedin.com/in/daniel-walker
+Dhruvflow,dhruvflow.in,B,Ritu Varma,RevOps Lead,champion,ritu.varma@dhruvflow.in,found on site,1.0,https://www.linkedin.com/in/ritu-varma
+Dhruvflow,dhruvflow.in,B,Abhinav Dutta,Sales Manager,champion,abhinav.dutta@dhruvflow.in,derived (pattern),0.75,https://www.linkedin.com/in/abhinav-dutta
+Dhruvflow,dhruvflow.in,B,Marcus Novak,Marketing Manager,influencer,marcus.novak@dhruvflow.in,derived (pattern),0.75,https://www.linkedin.com/in/marcus-novak
+Yatralearn,yatralearn.com,B,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,
+Yatralearn,yatralearn.com,B,Aditya Chopra,Sales Manager,champion,,,0.0,
+Yatralearn,yatralearn.com,B,Shreya Agarwal,Engineering Manager,influencer,,,0.0,
+Kalplabs,kalplabs.in,B,Isha Ahmed,CEO & Co-founder,decision maker,iahmed@kalplabs.in,derived (pattern),0.5,https://www.linkedin.com/in/isha-ahmed
+Kalplabs,kalplabs.in,B,Marcus Foster,Sales Manager,champion,marcus2@kalplabs.in,found on site,1.0,https://www.linkedin.com/in/marcus-foster
+Kalplabs,kalplabs.in,B,Ritu Mehta,Engineering Manager,influencer,rmehta@kalplabs.in,found on site,1.0,https://www.linkedin.com/in/ritu-mehta
+Kalplabs,kalplabs.in,B,Abhinav Jain,Marketing Manager,influencer,ajain@kalplabs.in,derived (pattern),0.5,https://www.linkedin.com/in/abhinav-jain
+Kalplabs,kalplabs.in,B,Chloe Okafor,Head of Product,influencer,cokafor@kalplabs.in,derived (pattern),0.5,https://www.linkedin.com/in/chloe-okafor
+Dhruvhq,dhruvhq.io,B,Tanvi Ahmed,CEO & Co-founder,decision maker,,,0.0,
+Dhruvhq,dhruvhq.io,B,Zara Bhatia,Chief Operating Officer,decision maker,,,0.0,
+Dhruvhq,dhruvhq.io,B,Isha Hughes,Head of Growth,decision maker,,,0.0,
+Dhruvhq,dhruvhq.io,B,Zara Agarwal,Sales Manager,champion,,,0.0,
+Dhruvhq,dhruvhq.io,B,Daniel Jain,Engineering Manager,influencer,,,0.0,
+Yatraai,yatraai.in,B,Varun Mehta,CEO & Co-founder,decision maker,vmehta@yatraai.in,found on site,1.0,
+Yatraai,yatraai.in,B,Varun Varma,Head of Growth,decision maker,vvarma@yatraai.in,derived (pattern),0.75,
+Yatraai,yatraai.in,B,Abhinav Walker,Sales Manager,champion,awalker@yatraai.in,found on site,1.0,
+Yatraai,yatraai.in,B,Chloe Hughes,Finance Manager,influencer,chughes@yatraai.in,derived (pattern),0.75,
+Nidhilearn,nidhilearn.io,B,Jason Ng,CEO & Co-founder,decision maker,jason@nidhilearn.io,found on site,1.0,https://www.linkedin.com/in/jason-ng
+Rasaworks,rasaworks.io,B,Tanvi Hughes,CTO,decision maker,tanvi.hughes@rasaworks.io,found on site,1.0,
+Rasaworks,rasaworks.io,B,Shreya Okafor,Head of Revenue,decision maker,shreya.okafor@rasaworks.io,found on site,1.0,
+Rasaworks,rasaworks.io,B,Neha Chopra,CEO & Co-founder,decision maker,neha.chopra@rasaworks.io,derived (pattern),0.88,
+Rasaworks,rasaworks.io,B,Jason Foster,Chief Operating Officer,decision maker,jason.foster@rasaworks.io,derived (pattern),0.88,
+Rasaworks,rasaworks.io,B,Pallavi Brooks,RevOps Lead,champion,pallavi.brooks@rasaworks.io,found on site,1.0,
+Rasaworks,rasaworks.io,B,Varun Agarwal,Head of Product,influencer,varun.agarwal@rasaworks.io,derived (pattern),0.88,
+Rasaworks,rasaworks.io,B,Isha Ng,Engineering Manager,influencer,isha.ng@rasaworks.io,derived (pattern),0.88,
+Vayuai,vayuai.com,B,Isha Lim,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/isha-lim
+Vayuai,vayuai.com,B,Grace Kapoor,CTO,decision maker,,,0.0,https://www.linkedin.com/in/grace-kapoor
+Vayuai,vayuai.com,B,Marcus Lim,VP Sales,decision maker,,,0.0,https://www.linkedin.com/in/marcus-lim
+Vayuai,vayuai.com,B,Neha Walker,Head of Revenue,decision maker,,,0.0,https://www.linkedin.com/in/neha-walker
+Vayuai,vayuai.com,B,Manish Agarwal,Head of Growth,decision maker,,,0.0,https://www.linkedin.com/in/manish-agarwal
+Vayuai,vayuai.com,B,Nikhil Ahmed,RevOps Lead,champion,,,0.0,https://www.linkedin.com/in/nikhil-ahmed
+Vayuai,vayuai.com,B,Leo Novak,Head of Product,influencer,,,0.0,https://www.linkedin.com/in/leo-novak
+Vayuai,vayuai.com,B,Isha Thakur,Engineering Manager,influencer,,,0.0,https://www.linkedin.com/in/isha-thakur
+Setuly,setuly.co,B,Pallavi Walker,CEO & Co-founder,decision maker,pallavi@setuly.co,found on site,1.0,https://www.linkedin.com/in/pallavi-walker
+Setuly,setuly.co,B,Abhinav Brooks,CTO,decision maker,abhinav@setuly.co,derived (pattern),0.75,https://www.linkedin.com/in/abhinav-brooks
+Setuly,setuly.co,B,Kriti Brooks,Chief Operating Officer,decision maker,kriti@setuly.co,derived (pattern),0.75,https://www.linkedin.com/in/kriti-brooks
+Setuly,setuly.co,B,Nikhil Lim,Sales Manager,champion,nikhil@setuly.co,found on site,1.0,https://www.linkedin.com/in/nikhil-lim
+Setuly,setuly.co,B,Aisha Brooks,Engineering Manager,influencer,aisha@setuly.co,derived (pattern),0.75,https://www.linkedin.com/in/aisha-brooks
+Induspay,induspay.co,B,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Induspay,induspay.co,B,Nikhil Pillai,VP Sales,decision maker,,,0.0,https://www.linkedin.com/in/nikhil-pillai
+Induspay,induspay.co,B,Abhinav Kapoor,Head of Growth,decision maker,,,0.0,https://www.linkedin.com/in/abhinav-kapoor
+Induspay,induspay.co,B,Zara Jain,RevOps Lead,champion,,,0.0,https://www.linkedin.com/in/zara-jain
+Ojaslabs,ojaslabs.co,B,Rohan Thakur,CEO & Co-founder,decision maker,rohanthakur@ojaslabs.co,found on site,1.0,https://www.linkedin.com/in/rohan-thakur
+Ojaslabs,ojaslabs.co,B,Rohan Ghosh,Head of Growth,decision maker,rohanghosh@ojaslabs.co,found on site,1.0,https://www.linkedin.com/in/rohan-ghosh
+Ojaslabs,ojaslabs.co,B,Rohan Dutta,CTO,decision maker,rohandutta@ojaslabs.co,derived (pattern),0.75,https://www.linkedin.com/in/rohan-dutta
+Ojaslabs,ojaslabs.co,B,Aisha Agarwal,VP Sales,decision maker,aishaagarwal@ojaslabs.co,derived (pattern),0.75,https://www.linkedin.com/in/aisha-agarwal
+Ojaslabs,ojaslabs.co,B,Varun Chopra,Finance Manager,influencer,varunchopra@ojaslabs.co,derived (pattern),0.75,https://www.linkedin.com/in/varun-chopra
+Quillhealth,quillhealth.com,B,Pallavi Novak,CTO,decision maker,pal@quillhealth.com,found on site,1.0,https://www.linkedin.com/in/pallavi-novak
+Quillhealth,quillhealth.com,B,Hannah Walker,CEO & Co-founder,decision maker,hannah@quillhealth.com,derived (pattern),0.75,https://www.linkedin.com/in/hannah-walker
+Quillhealth,quillhealth.com,B,Siddharth Pillai,Sales Manager,champion,siddharth@quillhealth.com,found on site,1.0,https://www.linkedin.com/in/siddharth-pillai
+Quillhealth,quillhealth.com,B,Gaurav Thakur,Head of Product,influencer,gaurav@quillhealth.com,found on site,1.0,https://www.linkedin.com/in/gaurav-thakur
+Quillhealth,quillhealth.com,B,Grace Saxena,Engineering Manager,influencer,grace@quillhealth.com,derived (pattern),0.75,https://www.linkedin.com/in/grace-saxena
+Nidhiai,nidhiai.io,B,Aditya Ng,CEO & Co-founder,decision maker,aditya@nidhiai.io,found on site,1.0,https://www.linkedin.com/in/aditya-ng
+Nidhiai,nidhiai.io,B,Tanvi Walker,Head of Revenue,decision maker,tanvi@nidhiai.io,derived (pattern),0.75,https://www.linkedin.com/in/tanvi-walker
+Nidhiai,nidhiai.io,B,Ethan Thakur,Sales Manager,champion,ethan@nidhiai.io,derived (pattern),0.75,https://www.linkedin.com/in/ethan-thakur
+Nidhiai,nidhiai.io,B,Kriti Pillai,RevOps Lead,champion,kriti@nidhiai.io,derived (pattern),0.75,https://www.linkedin.com/in/kriti-pillai
+Nidhiai,nidhiai.io,B,Leo Foster,Marketing Manager,influencer,leo@nidhiai.io,found on site,1.0,https://www.linkedin.com/in/leo-foster
+Nidhiai,nidhiai.io,B,Shreya Pillai,Finance Manager,influencer,shreya@nidhiai.io,derived (pattern),0.75,https://www.linkedin.com/in/shreya-pillai
+Ojaslearn,ojaslearn.in,B,Hannah Ng,VP Sales,decision maker,hannah.ng@ojaslearn.in,found on site,1.0,https://www.linkedin.com/in/hannah-ng
+Ojaslearn,ojaslearn.in,B,Varun Varma,Chief Operating Officer,decision maker,varun.varma@ojaslearn.in,found on site,1.0,https://www.linkedin.com/in/varun-varma
+Ojaslearn,ojaslearn.in,B,Ritu Dutta,CEO & Co-founder,decision maker,ritu.dutta@ojaslearn.in,derived (pattern),0.88,https://www.linkedin.com/in/ritu-dutta
+Ojaslearn,ojaslearn.in,B,Aditya Novak,Head of Growth,decision maker,aditya.novak@ojaslearn.in,derived (pattern),0.88,https://www.linkedin.com/in/aditya-novak
+Ojaslearn,ojaslearn.in,B,Hannah Brooks,Marketing Manager,influencer,hannah.brooks@ojaslearn.in,found on site,1.0,https://www.linkedin.com/in/hannah-brooks
+Induslabs,induslabs.com,C,Aditya Ng,CTO,decision maker,ang@induslabs.com,found on site,1.0,
+Induslabs,induslabs.com,C,Nikhil Walker,CEO & Co-founder,decision maker,nwalker@induslabs.com,derived (pattern),0.5,
+Induslabs,induslabs.com,C,Kriti Okafor,VP Sales,decision maker,kokafor@induslabs.com,derived (pattern),0.5,
+Induslabs,induslabs.com,C,Isha Pillai,Head of Growth,decision maker,ipillai@induslabs.com,derived (pattern),0.5,
+Yatracloud,yatracloud.co,C,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,
+Yatracloud,yatracloud.co,C,Manish Lim,Head of Revenue,decision maker,,,0.0,
+Yatracloud,yatracloud.co,C,Ritu Saxena,Chief Operating Officer,decision maker,,,0.0,
+Yatracloud,yatracloud.co,C,Varun Ng,Marketing Manager,influencer,,,0.0,
+Yatracloud,yatracloud.co,C,Varun Novak,Head of Product,influencer,,,0.0,
+Yatralabs,yatralabs.co,C,Abhinav Novak,CEO & Co-founder,decision maker,,,0.0,
+Yatralabs,yatralabs.co,C,Aisha Jain,Head of Revenue,decision maker,,,0.0,
+Yatralabs,yatralabs.co,C,Isha Saxena,Head of Growth,decision maker,,,0.0,
+Yatralabs,yatralabs.co,C,Neha Dutta,Sales Manager,champion,,,0.0,
+Yatralabs,yatralabs.co,C,Aisha Brooks,Finance Manager,influencer,,,0.0,
+Ekamlabs,ekamlabs.in,C,Grace Pillai,VP Sales,decision maker,gracepillai@ekamlabs.in,found on site,1.0,
+Ekamlabs,ekamlabs.in,C,Aisha Ghosh,CEO & Co-founder,decision maker,aishaghosh@ekamlabs.in,derived (pattern),0.5,
+Ekamlabs,ekamlabs.in,C,Aditya Malhotra,CTO,decision maker,adityamalhotra@ekamlabs.in,derived (pattern),0.5,
+Ekamlabs,ekamlabs.in,C,Zara Lim,Head of Growth,decision maker,zaralim@ekamlabs.in,derived (pattern),0.5,
+Ekamlabs,ekamlabs.in,C,Jason Saxena,Marketing Manager,influencer,jasonsaxena@ekamlabs.in,derived (pattern),0.5,
+Ekamlabs,ekamlabs.in,C,Chloe Saxena,Head of Product,influencer,chloesaxena@ekamlabs.in,derived (pattern),0.5,
+Cognitcart,cognitcart.co,C,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@cognitcart.co,derived (pattern),0.5,
+Cognitcart,cognitcart.co,C,Varun Saxena,Sales Manager,champion,varun.saxena@cognitcart.co,found on site,1.0,
+Zestworks,zestworks.co,C,Varun Walker,Head of Revenue,decision maker,varun.walker@zestworks.co,found on site,1.0,https://www.linkedin.com/in/varun-walker
+Zestworks,zestworks.co,C,Jason Agarwal,Chief Operating Officer,decision maker,jason.agarwal@zestworks.co,found on site,1.0,https://www.linkedin.com/in/jason-agarwal
+Zestworks,zestworks.co,C,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@zestworks.co,derived (pattern),0.75,https://www.linkedin.com/in/arjun-bhatia
+Zestworks,zestworks.co,C,Rohan Dutta,Head of Product,influencer,rohan.dutta@zestworks.co,derived (pattern),0.75,https://www.linkedin.com/in/rohan-dutta
+Gatiai,gatiai.in,C,Hannah Dutta,CEO & Co-founder,decision maker,,,0.0,
+Gatiai,gatiai.in,C,Rohan Novak,VP Sales,decision maker,,,0.0,
+Gatiai,gatiai.in,C,Neha Lim,Head of Revenue,decision maker,,,0.0,
+Gatiai,gatiai.in,C,Gaurav Chopra,Head of Growth,decision maker,,,0.0,
+Gatiai,gatiai.in,C,Varun Saxena,Sales Manager,champion,,,0.0,
+Gatiai,gatiai.in,C,Kriti Okafor,RevOps Lead,champion,,,0.0,
+Jivaly,jivaly.co,C,Shreya Fernandes,Head of Growth,decision maker,shreya.fernandes@jivaly.co,found on site,1.0,https://www.linkedin.com/in/shreya-fernandes
+Jivaly,jivaly.co,C,Daniel Mehta,CEO & Co-founder,decision maker,daniel.mehta@jivaly.co,derived (pattern),0.5,https://www.linkedin.com/in/daniel-mehta
+Jivaly,jivaly.co,C,Grace Hughes,CTO,decision maker,grace.hughes@jivaly.co,derived (pattern),0.5,https://www.linkedin.com/in/grace-hughes
+Jivaly,jivaly.co,C,Daniel Varma,VP Sales,decision maker,daniel.varma@jivaly.co,derived (pattern),0.5,https://www.linkedin.com/in/daniel-varma
+Jivaly,jivaly.co,C,Marcus Pillai,Chief Operating Officer,decision maker,marcus.pillai@jivaly.co,derived (pattern),0.5,https://www.linkedin.com/in/marcus-pillai
+Jivaly,jivaly.co,C,Kriti Chopra,Marketing Manager,influencer,kriti.chopra@jivaly.co,derived (pattern),0.5,https://www.linkedin.com/in/kriti-chopra
+Jivaly,jivaly.co,C,Abhinav Bhatia,Finance Manager,influencer,abhinav.bhatia@jivaly.co,derived (pattern),0.5,https://www.linkedin.com/in/abhinav-bhatia
+Lekhaflow,lekhaflow.com,C,Varun Kapoor,CEO & Co-founder,decision maker,vkapoor@lekhaflow.com,found on site,1.0,https://www.linkedin.com/in/varun-kapoor
+Lekhaflow,lekhaflow.com,C,Jason Foster,Head of Product,influencer,jfoster@lekhaflow.com,found on site,1.0,https://www.linkedin.com/in/jason-foster
+Lekhaflow,lekhaflow.com,C,Hannah Pillai,Engineering Manager,influencer,hpillai@lekhaflow.com,found on site,1.0,https://www.linkedin.com/in/hannah-pillai
+Lekhaflow,lekhaflow.com,C,Grace Walker,Finance Manager,influencer,gwalker@lekhaflow.com,derived (pattern),0.88,https://www.linkedin.com/in/grace-walker
+Vayugo,vayugo.com,C,Arjun Bhatia,CEO & Co-founder,decision maker,arjun@vayugo.com,found on site,1.0,
+Vayugo,vayugo.com,C,Tanvi Ng,CTO,decision maker,tanvi@vayugo.com,found on site,1.0,
+Vayugo,vayugo.com,C,Tanvi Ghosh,Head of Revenue,decision maker,tanvi@vayugo.com,derived (pattern),0.75,
+Vayugo,vayugo.com,C,Isha Chopra,Head of Growth,decision maker,isha@vayugo.com,derived (pattern),0.75,
+Vayugo,vayugo.com,C,Gaurav Fernandes,RevOps Lead,champion,gaurav@vayugo.com,derived (pattern),0.75,
+Vayugo,vayugo.com,C,Neha Novak,Engineering Manager,influencer,neha@vayugo.com,derived (pattern),0.75,
+Cognitlearn,cognitlearn.co,C,Varun Turner,CTO,decision maker,varunturner@cognitlearn.co,found on site,1.0,https://www.linkedin.com/in/varun-turner
+Cognitlearn,cognitlearn.co,C,Grace Agarwal,Head of Growth,decision maker,graceagarwal@cognitlearn.co,found on site,1.0,https://www.linkedin.com/in/grace-agarwal
+Cognitlearn,cognitlearn.co,C,Arjun Bhatia,CEO & Co-founder,decision maker,arjunbhatia@cognitlearn.co,derived (pattern),0.75,https://www.linkedin.com/in/arjun-bhatia
+Cognitlearn,cognitlearn.co,C,Gaurav Ahmed,Marketing Manager,influencer,gauravahmed@cognitlearn.co,derived (pattern),0.75,https://www.linkedin.com/in/gaurav-ahmed
+Cognitlearn,cognitlearn.co,C,Shreya Ng,Finance Manager,influencer,shreyang@cognitlearn.co,derived (pattern),0.75,https://www.linkedin.com/in/shreya-ng
+Tarahealth,tarahealth.in,C,Leo Varma,CEO & Co-founder,decision maker,leov@tarahealth.in,derived (pattern),0.5,https://www.linkedin.com/in/leo-varma
+Tarahealth,tarahealth.in,C,Neha Jain,CTO,decision maker,nehaj@tarahealth.in,derived (pattern),0.5,https://www.linkedin.com/in/neha-jain
+Tarahealth,tarahealth.in,C,Aditya Ghosh,Head of Revenue,decision maker,adityag@tarahealth.in,derived (pattern),0.5,https://www.linkedin.com/in/aditya-ghosh
+Tarahealth,tarahealth.in,C,Daniel Chopra,Sales Manager,champion,danielc@tarahealth.in,found on site,1.0,https://www.linkedin.com/in/daniel-chopra
+Gatipay,gatipay.com,C,Arjun Bhatia,CEO & Co-founder,decision maker,arjun.bhatia@gatipay.com,found on site,1.0,https://www.linkedin.com/in/arjun-bhatia
+Gatipay,gatipay.com,C,Shreya Saxena,CTO,decision maker,shreya.saxena@gatipay.com,derived (pattern),0.5,https://www.linkedin.com/in/shreya-saxena
+Yatrahealth,yatrahealth.com,C,Arjun Bhatia,CEO & Co-founder,decision maker,abhatia@yatrahealth.com,found on site,1.0,
+Yatrahealth,yatrahealth.com,C,Rohan Walker,Marketing Manager,influencer,rwalker@yatrahealth.com,found on site,1.0,
+Taralearn,taralearn.in,C,Arjun Bhatia,CEO & Co-founder,decision maker,abhatia@taralearn.in,derived (pattern),0.75,
+Taralearn,taralearn.in,C,Aisha Ahmed,Sales Manager,champion,aahmed@taralearn.in,found on site,1.0,
+Taralearn,taralearn.in,C,Ritu Jain,Head of Product,influencer,rjain@taralearn.in,found on site,1.0,
+Hiracloud,hiracloud.com,C,Neha Bhatia,CEO & Co-founder,decision maker,neha@hiracloud.com,found on site,1.0,https://www.linkedin.com/in/neha-bhatia
+Hiracloud,hiracloud.com,C,Pallavi Kapoor,VP Sales,decision maker,pallavi@hiracloud.com,found on site,1.0,https://www.linkedin.com/in/pallavi-kapoor
+Hiracloud,hiracloud.com,C,Shreya Okafor,Sales Manager,champion,shreya@hiracloud.com,derived (pattern),0.88,https://www.linkedin.com/in/shreya-okafor
+Hiracloud,hiracloud.com,C,Ritu Bhatia,Finance Manager,influencer,ritu@hiracloud.com,found on site,1.0,https://www.linkedin.com/in/ritu-bhatia
+Hiracloud,hiracloud.com,C,Abhinav Bhatia,Engineering Manager,influencer,abhinav@hiracloud.com,derived (pattern),0.88,https://www.linkedin.com/in/abhinav-bhatia
+Ojasworks,ojasworks.in,C,Nikhil Jain,CEO & Co-founder,decision maker,nikhil@ojasworks.in,derived (pattern),0.5,
+Ojasworks,ojasworks.in,C,Tanvi Novak,CTO,decision maker,tanvi@ojasworks.in,derived (pattern),0.5,
+Ojasworks,ojasworks.in,C,Kriti Thakur,VP Sales,decision maker,kriti@ojasworks.in,derived (pattern),0.5,
+Ojasworks,ojasworks.in,C,Leo Ahmed,Head of Revenue,decision maker,leo@ojasworks.in,derived (pattern),0.5,
+Ojasworks,ojasworks.in,C,Aisha Kapoor,Chief Operating Officer,decision maker,aisha@ojasworks.in,derived (pattern),0.5,
+Ojasworks,ojasworks.in,C,Manish Dutta,Engineering Manager,influencer,manish@ojasworks.in,found on site,1.0,
+Ojasworks,ojasworks.in,C,Varun Brooks,Marketing Manager,influencer,varun@ojasworks.in,derived (pattern),0.5,
+Ojasworks,ojasworks.in,C,Ethan Lim,Head of Product,influencer,ethan@ojasworks.in,derived (pattern),0.5,
+Gatiworks,gatiworks.com,C,Chloe Bhatia,Head of Revenue,decision maker,chloe.bhatia@gatiworks.com,found on site,1.0,https://www.linkedin.com/in/chloe-bhatia
+Gatiworks,gatiworks.com,C,Rohan Pillai,CEO & Co-founder,decision maker,rohan.pillai@gatiworks.com,derived (pattern),0.5,https://www.linkedin.com/in/rohan-pillai
+Gatiworks,gatiworks.com,C,Pallavi Lim,CTO,decision maker,pallavi.lim@gatiworks.com,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-lim
+Gatiworks,gatiworks.com,C,Zara Novak,Head of Growth,decision maker,zara.novak@gatiworks.com,derived (pattern),0.5,https://www.linkedin.com/in/zara-novak
+Gatiworks,gatiworks.com,C,Aisha Malhotra,Sales Manager,champion,aisha.malhotra@gatiworks.com,derived (pattern),0.5,https://www.linkedin.com/in/aisha-malhotra
+Gatiworks,gatiworks.com,C,Leo Novak,Marketing Manager,influencer,leo.novak@gatiworks.com,derived (pattern),0.5,https://www.linkedin.com/in/leo-novak
+Ekamhq,ekamhq.com,C,Siddharth Dutta,CEO & Co-founder,decision maker,sdutta@ekamhq.com,found on site,1.0,
+Ekamhq,ekamhq.com,C,Rachel Jain,CTO,decision maker,rjain@ekamhq.com,found on site,1.0,
+Ekamhq,ekamhq.com,C,Hannah Agarwal,Head of Revenue,decision maker,hagarwal@ekamhq.com,derived (pattern),0.75,
+Ekamhq,ekamhq.com,C,Grace Turner,RevOps Lead,champion,gturner@ekamhq.com,derived (pattern),0.75,
+Ekamhq,ekamhq.com,C,Chloe Malhotra,Head of Product,influencer,cmalhotra@ekamhq.com,derived (pattern),0.75,
+Ekamhq,ekamhq.com,C,Abhinav Lim,Engineering Manager,influencer,alim@ekamhq.com,derived (pattern),0.75,
+Fyndly,fyndly.co,C,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,
+Fyndly,fyndly.co,C,Abhinav Thakur,VP Sales,decision maker,,,0.0,
+Fyndly,fyndly.co,C,Rachel Walker,Sales Manager,champion,,,0.0,
+Fyndly,fyndly.co,C,Isha Foster,Marketing Manager,influencer,,,0.0,
+Fyndly,fyndly.co,C,Aisha Chopra,Head of Product,influencer,,,0.0,
+Ojaspay,ojaspay.in,C,Grace Fernandes,CEO & Co-founder,decision maker,grace.fernandes@ojaspay.in,derived (pattern),0.75,
+Ojaspay,ojaspay.in,C,Neha Varma,VP Sales,decision maker,neha.varma@ojaspay.in,derived (pattern),0.75,
+Ojaspay,ojaspay.in,C,Isha Foster,Finance Manager,influencer,isha.foster@ojaspay.in,found on site,1.0,
+Ojaspay,ojaspay.in,C,Pallavi Agarwal,Engineering Manager,influencer,pallavi.agarwal@ojaspay.in,found on site,1.0,
+Gatigo,gatigo.in,C,Zara Pillai,CEO & Co-founder,decision maker,zpillai@gatigo.in,found on site,1.0,https://www.linkedin.com/in/zara-pillai
+Gatigo,gatigo.in,C,Kriti Hughes,CTO,decision maker,khughes@gatigo.in,derived (pattern),0.75,https://www.linkedin.com/in/kriti-hughes
+Gatigo,gatigo.in,C,Ritu Lim,Sales Manager,champion,rlim@gatigo.in,derived (pattern),0.75,https://www.linkedin.com/in/ritu-lim
+Gatigo,gatigo.in,C,Leo Brooks,Head of Product,influencer,lbrooks@gatigo.in,found on site,1.0,https://www.linkedin.com/in/leo-brooks
+Gatigo,gatigo.in,C,Nikhil Ghosh,Marketing Manager,influencer,nghosh@gatigo.in,derived (pattern),0.75,https://www.linkedin.com/in/nikhil-ghosh
+Gatigo,gatigo.in,C,Manish Agarwal,Engineering Manager,influencer,magarwal@gatigo.in,derived (pattern),0.75,https://www.linkedin.com/in/manish-agarwal
+Induscart,induscart.in,C,Pallavi Okafor,CEO & Co-founder,decision maker,,,0.0,
+Induscart,induscart.in,C,Varun Novak,CTO,decision maker,,,0.0,
+Induscart,induscart.in,C,Neha Mehta,Sales Manager,champion,,,0.0,
+Induscart,induscart.in,C,Tanvi Novak,Engineering Manager,influencer,tan@induscart.in,found on site,1.0,
+Fyndgo,fyndgo.com,C,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Fyndgo,fyndgo.com,C,Gaurav Ng,CTO,decision maker,,,0.0,https://www.linkedin.com/in/gaurav-ng
+Fyndgo,fyndgo.com,C,Ritu Ahmed,Head of Growth,decision maker,,,0.0,https://www.linkedin.com/in/ritu-ahmed
+Fyndgo,fyndgo.com,C,Rachel Dutta,Sales Manager,champion,,,0.0,https://www.linkedin.com/in/rachel-dutta
+Fyndgo,fyndgo.com,C,Marcus Turner,RevOps Lead,champion,,,0.0,https://www.linkedin.com/in/marcus-turner
+Fyndgo,fyndgo.com,C,Rohan Mehta,Head of Product,influencer,,,0.0,https://www.linkedin.com/in/rohan-mehta
+Gaticart,gaticart.in,C,Arjun Bhatia,CEO & Co-founder,decision maker,bhatia.arjun@gaticart.in,found on site,1.0,
+Gaticart,gaticart.in,C,Aditya Pillai,Chief Operating Officer,decision maker,pillai.aditya@gaticart.in,found on site,1.0,
+Gaticart,gaticart.in,C,Tanvi Malhotra,Sales Manager,champion,malhotra.tanvi@gaticart.in,derived (pattern),0.75,
+Gaticart,gaticart.in,C,Marcus Malhotra,Engineering Manager,influencer,malhotra.marcus@gaticart.in,derived (pattern),0.75,
+Lekhago,lekhago.io,C,Aisha Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/aisha-bhatia
+Lekhago,lekhago.io,C,Leo Ghosh,Head of Growth,decision maker,,,0.0,https://www.linkedin.com/in/leo-ghosh
+Kalpworks,kalpworks.co,C,Nikhil Pillai,Head of Revenue,decision maker,npillai@kalpworks.co,found on site,1.0,https://www.linkedin.com/in/nikhil-pillai
+Kalpworks,kalpworks.co,C,Manish Mehta,CEO & Co-founder,decision maker,mmehta@kalpworks.co,derived (pattern),0.5,https://www.linkedin.com/in/manish-mehta
+Kalpworks,kalpworks.co,C,Varun Novak,VP Sales,decision maker,vnovak@kalpworks.co,derived (pattern),0.5,https://www.linkedin.com/in/varun-novak
+Kalpworks,kalpworks.co,C,Manish Ahmed,Chief Operating Officer,decision maker,mahmed@kalpworks.co,derived (pattern),0.5,https://www.linkedin.com/in/manish-ahmed
+Kalpworks,kalpworks.co,C,Rohan Hughes,Head of Growth,decision maker,rhughes@kalpworks.co,derived (pattern),0.5,https://www.linkedin.com/in/rohan-hughes
+Kalpworks,kalpworks.co,C,Grace Dutta,Sales Manager,champion,gdutta@kalpworks.co,derived (pattern),0.5,https://www.linkedin.com/in/grace-dutta
+Kalpworks,kalpworks.co,C,Shreya Hughes,Marketing Manager,influencer,shughes@kalpworks.co,derived (pattern),0.5,https://www.linkedin.com/in/shreya-hughes
+Pranaai,pranaai.com,C,Manish Kapoor,CEO & Co-founder,decision maker,manish.kapoor@pranaai.com,found on site,1.0,
+Pranaai,pranaai.com,C,Leo Agarwal,Head of Revenue,decision maker,leo.agarwal@pranaai.com,found on site,1.0,
+Pranaai,pranaai.com,C,Rohan Lim,CTO,decision maker,rohan.lim@pranaai.com,derived (pattern),0.75,
+Pranaai,pranaai.com,C,Tanvi Jain,VP Sales,decision maker,tanvi.jain@pranaai.com,derived (pattern),0.75,
+Pranaai,pranaai.com,C,Zara Turner,Chief Operating Officer,decision maker,zara.turner@pranaai.com,derived (pattern),0.75,
+Pranaai,pranaai.com,C,Leo Pillai,Engineering Manager,influencer,leo.pillai@pranaai.com,derived (pattern),0.75,
+Setuai,setuai.in,C,Ritu Bhatia,CEO & Co-founder,decision maker,ritub@setuai.in,found on site,1.0,
+Setuai,setuai.in,C,Leo Dutta,Head of Growth,decision maker,leod@setuai.in,found on site,1.0,
+Setuai,setuai.in,C,Leo Varma,Sales Manager,champion,leov@setuai.in,found on site,1.0,
+Setuai,setuai.in,C,Jason Walker,Marketing Manager,influencer,jasonw@setuai.in,derived (pattern),0.88,
+Setulearn,setulearn.com,C,Arjun Bhatia,CEO & Co-founder,decision maker,,,0.0,https://www.linkedin.com/in/arjun-bhatia
+Setulearn,setulearn.com,C,Chloe Brooks,CTO,decision maker,,,0.0,https://www.linkedin.com/in/chloe-brooks
+Setulearn,setulearn.com,C,Chloe Fernandes,VP Sales,decision maker,,,0.0,https://www.linkedin.com/in/chloe-fernandes
+Setulearn,setulearn.com,C,Jason Saxena,Chief Operating Officer,decision maker,,,0.0,https://www.linkedin.com/in/jason-saxena
+Setulearn,setulearn.com,C,Neha Hughes,Head of Product,influencer,,,0.0,https://www.linkedin.com/in/neha-hughes
+Setulearn,setulearn.com,C,Grace Saxena,Engineering Manager,influencer,,,0.0,https://www.linkedin.com/in/grace-saxena
+Fyndhq,fyndhq.io,C,Arjun Bhatia,CEO & Co-founder,decision maker,arjun@fyndhq.io,derived (pattern),0.5,https://www.linkedin.com/in/arjun-bhatia
+Fyndhq,fyndhq.io,C,Jason Ng,VP Sales,decision maker,jason@fyndhq.io,derived (pattern),0.5,https://www.linkedin.com/in/jason-ng
+Fyndhq,fyndhq.io,C,Grace Novak,Head of Revenue,decision maker,grace@fyndhq.io,derived (pattern),0.5,https://www.linkedin.com/in/grace-novak
+Fyndhq,fyndhq.io,C,Aditya Brooks,Marketing Manager,influencer,aditya@fyndhq.io,found on site,1.0,https://www.linkedin.com/in/aditya-brooks
+Nidhicart,nidhicart.io,C,Grace Turner,CTO,decision maker,grace@nidhicart.io,found on site,1.0,https://www.linkedin.com/in/grace-turner
+Nidhicart,nidhicart.io,C,Ritu Walker,CEO & Co-founder,decision maker,ritu@nidhicart.io,derived (pattern),0.75,https://www.linkedin.com/in/ritu-walker
+Nidhicart,nidhicart.io,C,Nikhil Malhotra,Marketing Manager,influencer,nikhil@nidhicart.io,found on site,1.0,https://www.linkedin.com/in/nikhil-malhotra
+Nidhicart,nidhicart.io,C,Nikhil Saxena,Head of Product,influencer,nikhil@nidhicart.io,derived (pattern),0.75,https://www.linkedin.com/in/nikhil-saxena
+Udaanworks,udaanworks.in,C,Arjun Bhatia,CEO & Co-founder,decision maker,arjunbhatia@udaanworks.in,found on site,1.0,
+Udaanworks,udaanworks.in,C,Abhinav Lim,Head of Revenue,decision maker,abhinavlim@udaanworks.in,found on site,1.0,
+Udaanworks,udaanworks.in,C,Zara Thakur,CTO,decision maker,zarathakur@udaanworks.in,derived (pattern),0.75,
+Udaanworks,udaanworks.in,C,Chloe Pillai,Chief Operating Officer,decision maker,chloepillai@udaanworks.in,derived (pattern),0.75,
+Udaanworks,udaanworks.in,C,Grace Brooks,Marketing Manager,influencer,gracebrooks@udaanworks.in,derived (pattern),0.75,
+Udaanworks,udaanworks.in,C,Grace Malhotra,Finance Manager,influencer,gracemalhotra@udaanworks.in,derived (pattern),0.75,
+Bodhiflow,bodhiflow.in,C,Neha Fernandes,Head of Growth,decision maker,neha@bodhiflow.in,found on site,1.0,https://www.linkedin.com/in/neha-fernandes
+Bodhiflow,bodhiflow.in,C,Kriti Bhatia,CEO & Co-founder,decision maker,kriti@bodhiflow.in,derived (pattern),0.5,https://www.linkedin.com/in/kriti-bhatia
+Bodhiflow,bodhiflow.in,C,Pallavi Fernandes,CTO,decision maker,pallavi@bodhiflow.in,derived (pattern),0.5,https://www.linkedin.com/in/pallavi-fernandes
+Bodhiflow,bodhiflow.in,C,Chloe Malhotra,Chief Operating Officer,decision maker,chloe@bodhiflow.in,derived (pattern),0.5,https://www.linkedin.com/in/chloe-malhotra
+Bodhiflow,bodhiflow.in,C,Aisha Malhotra,Sales Manager,champion,aisha@bodhiflow.in,derived (pattern),0.5,https://www.linkedin.com/in/aisha-malhotra
+Bodhiflow,bodhiflow.in,C,Rachel Hughes,Marketing Manager,influencer,rachel@bodhiflow.in,derived (pattern),0.5,https://www.linkedin.com/in/rachel-hughes
+Udaanai,udaanai.com,C,Arjun Bhatia,CEO & Co-founder,decision maker,abhatia@udaanai.com,derived (pattern),0.5,https://www.linkedin.com/in/arjun-bhatia
+Udaanai,udaanai.com,C,Varun Brooks,VP Sales,decision maker,vbrooks@udaanai.com,derived (pattern),0.5,https://www.linkedin.com/in/varun-brooks
+Udaanai,udaanai.com,C,Siddharth Fernandes,Finance Manager,influencer,sfernandes@udaanai.com,found on site,1.0,https://www.linkedin.com/in/siddharth-fernandes
+Udaanai,udaanai.com,C,Aisha Walker,Head of Product,influencer,awalker@udaanai.com,derived (pattern),0.5,https://www.linkedin.com/in/aisha-walker

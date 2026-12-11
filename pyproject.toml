@@ -1,0 +1,10 @@
+[project]
+name = "prospectiq"
+version = "1.0.0"
+description = "B2B lead intelligence: crawl company sites, extract contacts and buying signals, derive emails, score against an ICP"
+authors = [{ name = "Khushal Narsaria" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

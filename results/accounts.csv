@@ -1,0 +1,151 @@
+company,domain,industry,employees,country,score,tier,signals,sales_roles,tech,email_pattern,pattern_confidence
+Rasahq,rasahq.in,SaaS,114,Australia,93,A,funding; expansion; partnership,1,Google Analytics; HubSpot; Salesforce; WordPress,flast,0.88
+Taracart,taracart.in,Fintech,129,Singapore,90,A,funding,2,HubSpot,flast,0.5
+Nidhipay,nidhipay.co,Fintech,118,Germany,90,A,leadership hire; product launch; funding,1,HubSpot; Intercom; Shopify; Stripe,first.last,0.5
+Jivaflow,jivaflow.com,HealthTech,55,India,90,A,leadership hire; funding,1,Google Analytics; HubSpot; Stripe; Zoho CRM,first.last,0.5
+Vayuhealth,vayuhealth.com,Fintech,58,United States,89,A,expansion; partnership,3,Google Analytics; HubSpot; Salesforce; WordPress,first,0.5
+Rasaai,rasaai.co,Fintech,82,United States,89,A,partnership; expansion,1,Shopify; Zoho CRM,first.last,0.75
+Pranapay,pranapay.in,SaaS,91,United States,86,A,leadership hire,3,Google Analytics; HubSpot; Intercom; Stripe,firstlast,0.75
+Hiralabs,hiralabs.io,Logistics,268,India,85,A,leadership hire; funding; partnership,2,Intercom; Shopify; Stripe; WordPress,first.last,0.5
+Setucart,setucart.io,Fintech,693,India,83,A,partnership; funding,2,Intercom; Stripe; Zoho CRM,,0.0
+Vayucart,vayucart.co,Logistics,148,India,82,A,expansion,2,HubSpot,first,0.5
+Cognitpay,cognitpay.io,Logistics,124,United Kingdom,80,A,leadership hire,2,Zoho CRM,first.last,0.75
+Hirahq,hirahq.co,Fintech,1543,India,80,A,funding,3,Razorpay,first,0.88
+Lekhalabs,lekhalabs.io,SaaS,149,India,80,A,,3,Shopify; Zoho CRM,flast,0.75
+Gatihealth,gatihealth.com,SaaS,327,United States,80,A,,2,Google Analytics; Razorpay; Segment; Zoho CRM,first.last,0.75
+Tarahq,tarahq.in,SaaS,109,India,80,A,,2,HubSpot; Salesforce; Zoho CRM,first.last,0.88
+Kalppay,kalppay.io,E-commerce,44,India,80,A,leadership hire; expansion; funding; product launch,2,Segment,last.first,0.75
+Gatiflow,gatiflow.co,SaaS,99,Australia,80,A,funding; expansion,1,WordPress,first_last,0.5
+Jivahq,jivahq.com,E-commerce,77,India,79,A,product launch,1,HubSpot; Segment,first_last,0.75
+Mitraflow,mitraflow.co,SaaS,108,Germany,78,A,expansion,3,HubSpot; Salesforce; Segment,flast,0.5
+Jivaai,jivaai.co,EdTech,323,United States,78,A,expansion,3,HubSpot; Razorpay; Shopify,first,0.5
+Ojascart,ojascart.in,E-commerce,98,United States,77,A,funding,2,Razorpay; WordPress,f.last,0.5
+Arkalearn,arkalearn.io,E-commerce,155,India,77,A,funding,3,Intercom; Salesforce,,0.0
+Yatrago,yatrago.co,EdTech,696,United States,76,A,funding; product launch,2,Segment,f.last,0.88
+Quillcloud,quillcloud.in,E-commerce,1820,India,76,A,leadership hire; partnership; funding,2,Stripe,,0.0
+Cognitly,cognitly.com,E-commerce,241,India,75,A,,3,Google Analytics; Razorpay; Salesforce; Segment,firstl,0.5
+Taraflow,taraflow.io,E-commerce,69,United States,75,A,,2,Segment; Stripe; WordPress; Zoho CRM,first,0.75
+Indusgo,indusgo.com,Fintech,192,India,75,A,funding,0,Salesforce; Segment; WordPress,f.last,0.5
+Vayulearn,vayulearn.com,Fintech,70,Germany,74,A,funding; partnership; leadership hire,0,HubSpot; Razorpay; Zoho CRM,firstlast,0.5
+Hiralearn,hiralearn.co,EdTech,175,United States,74,A,product launch,1,Google Analytics; HubSpot; WordPress,first,0.5
+Indushealth,indushealth.io,SaaS,58,United States,74,A,product launch,2,HubSpot; WordPress,,0.0
+Fyndhealth,fyndhealth.co,Manufacturing,121,India,73,A,leadership hire; partnership; product launch,2,Google Analytics; Intercom; Stripe; Zoho CRM,flast,0.75
+Arkago,arkago.in,SaaS,67,United Kingdom,73,A,expansion,0,HubSpot; Segment; WordPress,,0.0
+Nidhicloud,nidhicloud.in,SaaS,661,India,73,A,partnership,1,Intercom; WordPress,first.last,0.5
+Rasacloud,rasacloud.io,HealthTech,465,Singapore,72,A,,2,Shopify; Zoho CRM,first,0.75
+Lekhacloud,lekhacloud.com,Fintech,112,United States,72,A,product launch,1,Segment; Shopify; Stripe,first_last,0.5
+Quillpay,quillpay.com,HealthTech,163,United States,72,A,leadership hire; product launch,3,Google Analytics; Shopify,first.last,0.75
+Ekamai,ekamai.com,EdTech,1011,India,72,A,funding,3,Razorpay,f.last,0.88
+Cognitflow,cognitflow.io,Manufacturing,164,Singapore,71,A,partnership; expansion,2,HubSpot; Intercom; Salesforce; Stripe,f.last,0.5
+Quillworks,quillworks.co,Manufacturing,133,India,71,A,leadership hire; funding; expansion,0,HubSpot,first.last,0.75
+Mitrahq,mitrahq.in,HealthTech,149,India,71,A,expansion; product launch; funding,0,WordPress,first.last,0.88
+Tarapay,tarapay.in,SaaS,67,UAE,70,A,,3,Razorpay,first.last,0.75
+Pranago,pranago.co,HealthTech,82,India,70,A,product launch; leadership hire; partnership,0,Google Analytics; Intercom; Salesforce; Stripe,f.last,0.75
+Zesthealth,zesthealth.co,Logistics,149,India,70,A,funding; partnership; leadership hire,0,Google Analytics; HubSpot; Stripe,,0.0
+Udaanly,udaanly.co,EdTech,209,Singapore,70,A,,3,HubSpot; Intercom; Segment; Stripe,first,0.5
+Taraworks,taraworks.io,SaaS,370,United States,69,B,leadership hire; expansion,0,Stripe; Zoho CRM,,0.0
+Mitrahealth,mitrahealth.co,Fintech,329,India,69,B,leadership hire,0,HubSpot; Salesforce,first.last,0.75
+Ekampay,ekampay.io,E-commerce,496,India,69,B,product launch,3,Segment; WordPress,flast,0.5
+Udaanhq,udaanhq.com,HealthTech,284,United Kingdom,69,B,funding,0,HubSpot; Razorpay; Shopify,last.first,0.88
+Yatrapay,yatrapay.in,E-commerce,67,United States,69,B,product launch,2,Google Analytics; Intercom; Razorpay; Segment,first,0.5
+Rasalearn,rasalearn.co,E-commerce,526,United States,69,B,product launch,2,Google Analytics; Segment; Stripe,first,0.88
+Ekamgo,ekamgo.io,HealthTech,74,India,68,B,leadership hire,2,Google Analytics; HubSpot; Segment; Zoho CRM,,0.0
+Lekhaai,lekhaai.co,Manufacturing,118,India,68,B,expansion,3,Google Analytics; Intercom; Salesforce; Segment,first.last,0.75
+Indusworks,indusworks.in,SaaS,138,Singapore,68,B,expansion,1,Razorpay,,0.0
+Bodhicart,bodhicart.co,Fintech,431,India,68,B,,3,Shopify,first.last,0.5
+Bodhicloud,bodhicloud.co,Fintech,706,United Kingdom,68,B,partnership; funding,0,Zoho CRM,,0.0
+Taralabs,taralabs.co,SaaS,111,India,67,B,funding,0,HubSpot; Intercom; Razorpay; WordPress,,0.0
+Nidhihealth,nidhihealth.io,E-commerce,175,Australia,67,B,funding,3,HubSpot; Salesforce; Segment; Shopify,,0.0
+Zestlearn,zestlearn.in,EdTech,62,Germany,66,B,leadership hire,2,Salesforce; Zoho CRM,first.last,0.75
+Nidhiworks,nidhiworks.in,HealthTech,57,India,66,B,product launch,3,Intercom,flast,0.75
+Yatraly,yatraly.com,EdTech,48,India,66,B,expansion; partnership,2,Razorpay; Shopify; Stripe; Zoho CRM,flast,0.75
+Hirapay,hirapay.co,E-commerce,36,UAE,66,B,leadership hire; partnership; funding,0,Salesforce,first.last,0.5
+Mitrapay,mitrapay.in,Manufacturing,140,India,66,B,leadership hire,3,Intercom; Salesforce,flast,0.75
+Dhruvai,dhruvai.io,E-commerce,67,United States,65,B,,1,Salesforce; Shopify; WordPress,,0.0
+Bodhiai,bodhiai.com,SaaS,123,India,65,B,,0,Google Analytics; Salesforce; Stripe; WordPress,flast,0.5
+Mitracart,mitracart.io,Manufacturing,277,India,63,B,leadership hire; funding,0,Salesforce; Segment; Shopify,first,0.5
+Bodhipay,bodhipay.com,HealthTech,43,Singapore,63,B,leadership hire,2,Salesforce; Stripe,flast,0.5
+Cognithealth,cognithealth.in,HealthTech,221,United Kingdom,63,B,funding; product launch,0,Intercom; Segment; WordPress; Zoho CRM,,0.0
+Cognitai,cognitai.com,Logistics,211,United States,63,B,product launch,0,HubSpot; Intercom,first.last,0.75
+Lekhahq,lekhahq.com,Fintech,968,United States,63,B,,0,Stripe; WordPress; Zoho CRM,first,0.5
+Kalpcloud,kalpcloud.io,Real Estate,411,Singapore,63,B,leadership hire; funding,0,Google Analytics; HubSpot; Intercom,f.last,0.75
+Pranacloud,pranacloud.com,Media,125,Singapore,62,B,funding,1,Stripe,last.first,0.5
+Yatraworks,yatraworks.com,Manufacturing,333,United States,62,B,funding,2,Google Analytics; Razorpay; Stripe,firstlast,0.5
+Vayulabs,vayulabs.com,Logistics,74,United Kingdom,61,B,funding,0,Razorpay,firstlast,0.75
+Indusly,indusly.io,E-commerce,24,India,60,B,,1,Salesforce,flast,0.75
+Jivahealth,jivahealth.in,Real Estate,76,United States,60,B,leadership hire; product launch,2,Google Analytics,firstl,0.88
+Zestcloud,zestcloud.com,EdTech,72,United States,60,B,,1,Segment,first.last,0.75
+Ekamcart,ekamcart.in,Media,470,United States,60,B,,1,Google Analytics; Salesforce; Shopify,first.last,0.75
+Fyndlabs,fyndlabs.in,Real Estate,259,India,60,B,,2,Intercom; Razorpay; Salesforce,first.last,0.75
+Arkacloud,arkacloud.in,EdTech,99,United Kingdom,59,B,product launch,0,Razorpay; Salesforce; Zoho CRM,firstlast,0.75
+Zesthq,zesthq.com,EdTech,199,India,58,B,partnership,0,HubSpot; Intercom; Shopify,first.last,0.88
+Setucloud,setucloud.com,Real Estate,273,Australia,58,B,expansion,3,Razorpay; Salesforce; Segment; Zoho CRM,last.first,0.5
+Udaango,udaango.in,Manufacturing,243,Australia,58,B,expansion,2,Razorpay; WordPress; Zoho CRM,f.last,0.88
+Bodhilearn,bodhilearn.co,EdTech,197,India,57,B,funding,0,Salesforce,,0.0
+Yatraflow,yatraflow.com,SaaS,136,UAE,57,B,funding,0,Google Analytics; Intercom; Segment,,0.0
+Nidhily,nidhily.com,Real Estate,264,United States,57,B,product launch; expansion,0,Intercom; Salesforce; Shopify; Stripe,first.last,0.5
+Nidhilabs,nidhilabs.in,EdTech,97,India,57,B,funding,0,Google Analytics; Razorpay; Zoho CRM,,0.0
+Tarago,tarago.in,Fintech,74,Germany,56,B,expansion,2,WordPress,,0.0
+Gatilearn,gatilearn.io,SaaS,167,India,55,B,,0,WordPress,flast,0.75
+Udaancloud,udaancloud.co,SaaS,150,United States,55,B,,0,Intercom; Razorpay; Segment; WordPress,first,0.5
+Ekamly,ekamly.com,SaaS,154,United States,55,B,,0,Segment,last.first,0.75
+Pranahealth,pranahealth.co,HealthTech,225,India,55,B,expansion,0,Zoho CRM,,0.0
+Dhruvflow,dhruvflow.in,SaaS,58,India,55,B,,0,Google Analytics,first.last,0.75
+Yatralearn,yatralearn.com,E-commerce,18,India,54,B,product launch,2,Zoho CRM,,0.0
+Kalplabs,kalplabs.in,SaaS,46,India,54,B,product launch,0,Zoho CRM,flast,0.5
+Dhruvhq,dhruvhq.io,EdTech,463,India,53,B,expansion,0,Intercom; Salesforce; Segment,,0.0
+Yatraai,yatraai.in,Real Estate,83,United States,53,B,expansion,0,Razorpay; Salesforce,flast,0.75
+Nidhilearn,nidhilearn.io,Fintech,283,India,53,B,,0,Razorpay,first,0.5
+Rasaworks,rasaworks.io,Fintech,95,India,53,B,,0,Intercom,first.last,0.88
+Fyndworks,fyndworks.in,HealthTech,364,India,52,B,,2,Razorpay; Shopify; Stripe; WordPress,,0.0
+Vayuai,vayuai.com,Real Estate,21,United Kingdom,52,B,partnership; leadership hire; expansion,1,Google Analytics; Salesforce; Shopify; Zoho CRM,,0.0
+Cognithq,cognithq.com,Real Estate,720,United States,51,B,product launch; funding,0,Google Analytics; HubSpot; Stripe; WordPress,,0.0
+Setuly,setuly.co,Logistics,44,India,50,B,funding; product launch,0,Segment; Shopify,first,0.75
+Induspay,induspay.co,E-commerce,80,United Kingdom,50,B,,0,Razorpay; Zoho CRM,,0.0
+Ojaslabs,ojaslabs.co,Real Estate,137,Germany,50,B,,1,Salesforce; Segment,firstlast,0.75
+Quillhealth,quillhealth.com,E-commerce,188,United States,50,B,,0,Intercom; Shopify; Stripe,first,0.75
+Nidhiai,nidhiai.io,Media,196,India,50,B,,2,Google Analytics; Intercom; Razorpay; Stripe,first,0.75
+Ojaslearn,ojaslearn.in,Media,61,Germany,50,B,,2,Razorpay; Segment; Stripe; Zoho CRM,first.last,0.88
+Induslabs,induslabs.com,SaaS,105,Australia,49,C,product launch,0,Google Analytics,flast,0.5
+Yatracloud,yatracloud.co,SaaS,32,India,49,C,product launch,1,Shopify,,0.0
+Zestly,zestly.com,Logistics,1865,Singapore,49,C,,0,Intercom; Salesforce; Segment; Shopify,,0.0
+Yatralabs,yatralabs.co,SaaS,60,Australia,49,C,product launch,0,Salesforce; Zoho CRM,,0.0
+Ekamlabs,ekamlabs.in,Logistics,24,India,48,C,product launch,0,HubSpot; Razorpay; Salesforce; Shopify,firstlast,0.5
+Cognitcart,cognitcart.co,Media,409,United Kingdom,48,C,partnership,0,Intercom; Segment; Shopify; Zoho CRM,first.last,0.5
+Zestworks,zestworks.co,Logistics,42,India,47,C,partnership,0,Salesforce; Stripe; WordPress; Zoho CRM,first.last,0.75
+Gatiai,gatiai.in,Fintech,28,Australia,46,C,partnership,3,HubSpot; Salesforce,,0.0
+Pranalabs,pranalabs.in,Logistics,21,India,46,C,product launch; partnership,3,Google Analytics,,0.0
+Jivaly,jivaly.co,Media,35,India,45,C,,3,Zoho CRM,first.last,0.5
+Lekhaflow,lekhaflow.com,Real Estate,56,India,45,C,,0,Intercom; Salesforce; Shopify; WordPress,flast,0.88
+Vayugo,vayugo.com,Real Estate,160,India,45,C,,0,HubSpot; Segment; Stripe,first,0.75
+Cognitlearn,cognitlearn.co,Manufacturing,106,UAE,45,C,,0,Google Analytics; Razorpay; Salesforce; Zoho CRM,firstlast,0.75
+Tarahealth,tarahealth.in,Media,477,United Kingdom,45,C,,0,Google Analytics; Intercom; Shopify; Zoho CRM,firstl,0.5
+Gatipay,gatipay.com,EdTech,47,UAE,45,C,,2,Intercom,first.last,0.5
+Yatrahealth,yatrahealth.com,Media,168,India,45,C,,0,Segment; Stripe; Zoho CRM,flast,0.75
+Taralearn,taralearn.in,EdTech,110,Singapore,45,C,,0,Intercom; Segment; Shopify,flast,0.75
+Hiracloud,hiracloud.com,EdTech,68,United States,45,C,,0,Razorpay; Stripe,first,0.88
+Ojasworks,ojasworks.in,Manufacturing,276,India,43,C,expansion,0,Google Analytics; WordPress,first,0.5
+Taracloud,taracloud.in,Fintech,87,India,43,C,,0,Google Analytics; Razorpay,,0.0
+Gatiworks,gatiworks.com,Manufacturing,774,Germany,42,C,product launch; partnership,0,HubSpot; Razorpay; Segment,first.last,0.5
+Ekamhq,ekamhq.com,Real Estate,195,India,41,C,leadership hire,0,Stripe,flast,0.75
+Ojashealth,ojashealth.com,SaaS,33,India,40,C,,0,HubSpot; Intercom; Segment; Shopify,,0.0
+Fyndly,fyndly.co,SaaS,23,United States,40,C,,0,HubSpot; Salesforce; Segment; Zoho CRM,,0.0
+Ojaspay,ojaspay.in,E-commerce,56,Germany,40,C,,0,Segment,first.last,0.75
+Gatigo,gatigo.in,Manufacturing,78,Australia,40,C,,3,Google Analytics; Stripe; WordPress,flast,0.75
+Induscart,induscart.in,Real Estate,93,United States,39,C,product launch,0,Google Analytics; HubSpot; Segment; Shopify,,0.0
+Fyndgo,fyndgo.com,Logistics,23,United States,39,C,partnership; funding,0,Intercom,,0.0
+Gaticart,gaticart.in,EdTech,284,Germany,38,C,partnership,0,Razorpay; Shopify; WordPress,last.first,0.75
+Kalpflow,kalpflow.in,Fintech,49,India,38,C,,0,Google Analytics; HubSpot; Razorpay; Salesforce,,0.0
+Lekhago,lekhago.io,HealthTech,13,Germany,37,C,,3,Zoho CRM,,0.0
+Kalpworks,kalpworks.co,Real Estate,173,United States,35,C,,0,Intercom; Segment,flast,0.5
+Quillhq,quillhq.com,EdTech,200,United Kingdom,35,C,,0,Intercom,,0.0
+Pranaai,pranaai.com,Real Estate,69,India,35,C,,0,Intercom,first.last,0.75
+Setuai,setuai.in,Manufacturing,143,India,35,C,,0,Intercom; Razorpay; Segment; WordPress,firstl,0.88
+Setulearn,setulearn.com,HealthTech,48,United States,32,C,,0,Salesforce,,0.0
+Fyndhq,fyndhq.io,Media,45,India,30,C,,0,Google Analytics; Intercom; Razorpay; Zoho CRM,first,0.5
+Arkapay,arkapay.in,Real Estate,120,India,29,C,product launch,0,Google Analytics; Intercom,,0.0
+Fyndpay,fyndpay.io,Media,66,Australia,27,C,funding,0,Intercom; Segment; Stripe,,0.0
+Nidhicart,nidhicart.io,Manufacturing,18,Australia,26,C,leadership hire,0,Intercom; Razorpay; Salesforce,first,0.75
+Udaanworks,udaanworks.in,EdTech,27,Australia,23,C,partnership,0,Stripe,firstlast,0.75
+Bodhiflow,bodhiflow.in,Real Estate,44,India,23,C,partnership,0,Segment; WordPress,first,0.5
+Udaanai,udaanai.com,Manufacturing,12,Germany,10,C,,0,WordPress,flast,0.5

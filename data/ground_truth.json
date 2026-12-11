@@ -1,0 +1,7820 @@
+[
+ {
+  "name": "Setuly",
+  "domain": "setuly.co",
+  "industry": "Logistics",
+  "employees": 44,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Pallavi Walker",
+    "title": "CEO & Co-founder",
+    "email": "pallavi@setuly.co"
+   },
+   {
+    "name": "Abhinav Brooks",
+    "title": "CTO",
+    "email": "abhinav@setuly.co"
+   },
+   {
+    "name": "Kriti Brooks",
+    "title": "Chief Operating Officer",
+    "email": "kriti@setuly.co"
+   },
+   {
+    "name": "Nikhil Lim",
+    "title": "Sales Manager",
+    "email": "nikhil@setuly.co"
+   },
+   {
+    "name": "Aisha Brooks",
+    "title": "Engineering Manager",
+    "email": "aisha@setuly.co"
+   }
+  ],
+  "emails_shown": [
+   "pallavi@setuly.co",
+   "nikhil@setuly.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment",
+   "Shopify"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7059 1773"
+ },
+ {
+  "name": "Cognitflow",
+  "domain": "cognitflow.io",
+  "industry": "Manufacturing",
+  "employees": 164,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Shreya Lim",
+    "title": "CEO & Co-founder",
+    "email": "s.lim@cognitflow.io"
+   },
+   {
+    "name": "Jason Foster",
+    "title": "VP Sales",
+    "email": "jason.f@cognitflow.io"
+   },
+   {
+    "name": "Tanvi Jain",
+    "title": "Sales Manager",
+    "email": "t.jain@cognitflow.io"
+   },
+   {
+    "name": "Varun Foster",
+    "title": "Marketing Manager",
+    "email": "v.foster@cognitflow.io"
+   },
+   {
+    "name": "Siddharth Varma",
+    "title": "Engineering Manager",
+    "email": "s.varma@cognitflow.io"
+   }
+  ],
+  "emails_shown": [
+   "jason.f@cognitflow.io",
+   "s.varma@cognitflow.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Intercom",
+   "Salesforce",
+   "Stripe"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "partnership"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98009 01108"
+ },
+ {
+  "name": "Taraworks",
+  "domain": "taraworks.io",
+  "industry": "SaaS",
+  "employees": 370,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Aditya Okafor",
+    "title": "CEO & Co-founder",
+    "email": "aokafor@taraworks.io"
+   },
+   {
+    "name": "Nikhil Agarwal",
+    "title": "CTO",
+    "email": "nagarwal@taraworks.io"
+   },
+   {
+    "name": "Leo Lim",
+    "title": "Head of Revenue",
+    "email": "llim@taraworks.io"
+   },
+   {
+    "name": "Shreya Ghosh",
+    "title": "Engineering Manager",
+    "email": "sghosh@taraworks.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Stripe",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion",
+   "leadership hire"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 569-5934"
+ },
+ {
+  "name": "Ojasworks",
+  "domain": "ojasworks.in",
+  "industry": "Manufacturing",
+  "employees": 276,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Nikhil Jain",
+    "title": "CEO & Co-founder",
+    "email": "nikhil.j@ojasworks.in"
+   },
+   {
+    "name": "Tanvi Novak",
+    "title": "CTO",
+    "email": "tanvi@ojasworks.in"
+   },
+   {
+    "name": "Kriti Thakur",
+    "title": "VP Sales",
+    "email": "kriti@ojasworks.in"
+   },
+   {
+    "name": "Leo Ahmed",
+    "title": "Head of Revenue",
+    "email": "leo@ojasworks.in"
+   },
+   {
+    "name": "Aisha Kapoor",
+    "title": "Chief Operating Officer",
+    "email": "aisha@ojasworks.in"
+   },
+   {
+    "name": "Varun Brooks",
+    "title": "Marketing Manager",
+    "email": "varun@ojasworks.in"
+   },
+   {
+    "name": "Ethan Lim",
+    "title": "Head of Product",
+    "email": "ethan@ojasworks.in"
+   },
+   {
+    "name": "Manish Dutta",
+    "title": "Engineering Manager",
+    "email": "manish@ojasworks.in"
+   }
+  ],
+  "emails_shown": [
+   "manish@ojasworks.in"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7037 3575"
+ },
+ {
+  "name": "Jivahq",
+  "domain": "jivahq.com",
+  "industry": "E-commerce",
+  "employees": 77,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "first_last",
+  "people": [
+   {
+    "name": "Leo Ng",
+    "title": "CEO & Co-founder",
+    "email": "leo_ng@jivahq.com"
+   },
+   {
+    "name": "Grace Kapoor",
+    "title": "CTO",
+    "email": "grace_kapoor@jivahq.com"
+   },
+   {
+    "name": "Jason Hughes",
+    "title": "VP Sales",
+    "email": "jason_hughes@jivahq.com"
+   },
+   {
+    "name": "Shreya Thakur",
+    "title": "Sales Manager",
+    "email": "shreya_thakur@jivahq.com"
+   },
+   {
+    "name": "Zara Kapoor",
+    "title": "Finance Manager",
+    "email": "zara8@jivahq.com"
+   }
+  ],
+  "emails_shown": [
+   "leo_ng@jivahq.com",
+   "jason_hughes@jivahq.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Segment"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98019 03621"
+ },
+ {
+  "name": "Mitracart",
+  "domain": "mitracart.io",
+  "industry": "Manufacturing",
+  "employees": 277,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Aditya Thakur",
+    "title": "CEO & Co-founder",
+    "email": "aditya@mitracart.io"
+   },
+   {
+    "name": "Hannah Saxena",
+    "title": "CTO",
+    "email": "hannah@mitracart.io"
+   },
+   {
+    "name": "Ethan Brooks",
+    "title": "VP Sales",
+    "email": "ethan.b@mitracart.io"
+   },
+   {
+    "name": "Marcus Chopra",
+    "title": "Chief Operating Officer",
+    "email": "marcus@mitracart.io"
+   },
+   {
+    "name": "Aisha Novak",
+    "title": "Head of Growth",
+    "email": "aisha@mitracart.io"
+   },
+   {
+    "name": "Aisha Lim",
+    "title": "Marketing Manager",
+    "email": "aisha@mitracart.io"
+   },
+   {
+    "name": "Ethan Chopra",
+    "title": "Engineering Manager",
+    "email": "ethan@mitracart.io"
+   }
+  ],
+  "emails_shown": [
+   "ethan@mitracart.io"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Salesforce",
+   "Segment",
+   "Shopify"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7013 7759"
+ },
+ {
+  "name": "Fyndpay",
+  "domain": "fyndpay.io",
+  "industry": "Media",
+  "employees": 66,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "first_last",
+  "people": [
+   {
+    "name": "Daniel Ng",
+    "title": "CEO & Co-founder",
+    "email": "daniel_ng@fyndpay.io"
+   },
+   {
+    "name": "Shreya Brooks",
+    "title": "CTO",
+    "email": "shreya_brooks@fyndpay.io"
+   },
+   {
+    "name": "Marcus Fernandes",
+    "title": "VP Sales",
+    "email": "marcus_fernandes@fyndpay.io"
+   },
+   {
+    "name": "Neha Kapoor",
+    "title": "Sales Manager",
+    "email": "neha_kapoor@fyndpay.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Segment",
+   "Stripe"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7027 2732"
+ },
+ {
+  "name": "Jivaly",
+  "domain": "jivaly.co",
+  "industry": "Media",
+  "employees": 35,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Daniel Mehta",
+    "title": "CEO & Co-founder",
+    "email": "daniel.mehta@jivaly.co"
+   },
+   {
+    "name": "Grace Hughes",
+    "title": "CTO",
+    "email": "grace.hughes@jivaly.co"
+   },
+   {
+    "name": "Daniel Varma",
+    "title": "VP Sales",
+    "email": "daniel.varma@jivaly.co"
+   },
+   {
+    "name": "Marcus Pillai",
+    "title": "Chief Operating Officer",
+    "email": "marcus.pillai@jivaly.co"
+   },
+   {
+    "name": "Shreya Fernandes",
+    "title": "Head of Growth",
+    "email": "shreya.fernandes@jivaly.co"
+   },
+   {
+    "name": "Kriti Chopra",
+    "title": "Marketing Manager",
+    "email": "kriti.chopra@jivaly.co"
+   },
+   {
+    "name": "Abhinav Bhatia",
+    "title": "Finance Manager",
+    "email": "abhinav.bhatia@jivaly.co"
+   }
+  ],
+  "emails_shown": [
+   "shreya.fernandes@jivaly.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market",
+   "Customer Success Manager"
+  ],
+  "phone": "+1 (415) 552-4141"
+ },
+ {
+  "name": "Tarapay",
+  "domain": "tarapay.in",
+  "industry": "SaaS",
+  "employees": 67,
+  "city": "Dubai",
+  "country": "UAE",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Siddharth Chopra",
+    "title": "CEO & Co-founder",
+    "email": "siddharth.chopra@tarapay.in"
+   },
+   {
+    "name": "Grace Ng",
+    "title": "Head of Growth",
+    "email": "grace.ng@tarapay.in"
+   },
+   {
+    "name": "Gaurav Brooks",
+    "title": "Sales Manager",
+    "email": "gaurav.brooks@tarapay.in"
+   },
+   {
+    "name": "Rachel Dutta",
+    "title": "Finance Manager",
+    "email": "rachel.dutta@tarapay.in"
+   },
+   {
+    "name": "Leo Agarwal",
+    "title": "Engineering Manager",
+    "email": "leo.agarwal@tarapay.in"
+   }
+  ],
+  "emails_shown": [
+   "siddharth.chopra@tarapay.in",
+   "grace.ng@tarapay.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Razorpay"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+1 (415) 508-2330"
+ },
+ {
+  "name": "Zestlearn",
+  "domain": "zestlearn.in",
+  "industry": "EdTech",
+  "employees": 62,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Rohan Lim",
+    "title": "CEO & Co-founder",
+    "email": "rohan.lim@zestlearn.in"
+   },
+   {
+    "name": "Abhinav Brooks",
+    "title": "CTO",
+    "email": "abhinav.brooks@zestlearn.in"
+   }
+  ],
+  "emails_shown": [
+   "rohan.lim@zestlearn.in",
+   "abhinav.brooks@zestlearn.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Salesforce",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+44 20 7021 0183"
+ },
+ {
+  "name": "Rasacloud",
+  "domain": "rasacloud.io",
+  "industry": "HealthTech",
+  "employees": 465,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@rasacloud.io"
+   },
+   {
+    "name": "Shreya Malhotra",
+    "title": "CTO",
+    "email": "shreya@rasacloud.io"
+   },
+   {
+    "name": "Pallavi Turner",
+    "title": "VP Sales",
+    "email": "pallavi3@rasacloud.io"
+   },
+   {
+    "name": "Marcus Kapoor",
+    "title": "Chief Operating Officer",
+    "email": "marcus@rasacloud.io"
+   },
+   {
+    "name": "Jason Novak",
+    "title": "Sales Manager",
+    "email": "jason@rasacloud.io"
+   },
+   {
+    "name": "Neha Ahmed",
+    "title": "Marketing Manager",
+    "email": "neha@rasacloud.io"
+   },
+   {
+    "name": "Gaurav Thakur",
+    "title": "Engineering Manager",
+    "email": "gaurav@rasacloud.io"
+   }
+  ],
+  "emails_shown": [
+   "arjun@rasacloud.io",
+   "gaurav@rasacloud.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Shopify",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98014 06245"
+ },
+ {
+  "name": "Gatiworks",
+  "domain": "gatiworks.com",
+  "industry": "Manufacturing",
+  "employees": 774,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Rohan Pillai",
+    "title": "CEO & Co-founder",
+    "email": "rohan.pillai@gatiworks.com"
+   },
+   {
+    "name": "Pallavi Lim",
+    "title": "CTO",
+    "email": "pallavi.lim@gatiworks.com"
+   },
+   {
+    "name": "Chloe Bhatia",
+    "title": "Head of Revenue",
+    "email": "chloe.bhatia@gatiworks.com"
+   },
+   {
+    "name": "Zara Novak",
+    "title": "Head of Growth",
+    "email": "zara.novak@gatiworks.com"
+   },
+   {
+    "name": "Aisha Malhotra",
+    "title": "Sales Manager",
+    "email": "aisha.malhotra@gatiworks.com"
+   },
+   {
+    "name": "Leo Novak",
+    "title": "Marketing Manager",
+    "email": "leo.novak@gatiworks.com"
+   }
+  ],
+  "emails_shown": [
+   "chloe.bhatia@gatiworks.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Razorpay",
+   "Segment"
+  ],
+  "signals": [
+   "funding",
+   "partnership",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98022 08956"
+ },
+ {
+  "name": "Mitrahealth",
+  "domain": "mitrahealth.co",
+  "industry": "Fintech",
+  "employees": 329,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@mitrahealth.co"
+   },
+   {
+    "name": "Aditya Hughes",
+    "title": "VP Sales",
+    "email": "aditya.hughes@mitrahealth.co"
+   },
+   {
+    "name": "Aisha Hughes",
+    "title": "Head of Revenue",
+    "email": "aisha.hughes@mitrahealth.co"
+   },
+   {
+    "name": "Manish Lim",
+    "title": "Marketing Manager",
+    "email": "manish.lim@mitrahealth.co"
+   },
+   {
+    "name": "Abhinav Mehta",
+    "title": "Head of Product",
+    "email": "abhinav.mehta@mitrahealth.co"
+   },
+   {
+    "name": "Chloe Ghosh",
+    "title": "Finance Manager",
+    "email": "chloe.ghosh@mitrahealth.co"
+   }
+  ],
+  "emails_shown": [
+   "aditya.hughes@mitrahealth.co",
+   "manish.lim@mitrahealth.co"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Salesforce"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7094 5573"
+ },
+ {
+  "name": "Gatilearn",
+  "domain": "gatilearn.io",
+  "industry": "SaaS",
+  "employees": 167,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "abhatia@gatilearn.io"
+   },
+   {
+    "name": "Shreya Brooks",
+    "title": "CTO",
+    "email": "sbrooks@gatilearn.io"
+   },
+   {
+    "name": "Shreya Mehta",
+    "title": "Head of Revenue",
+    "email": "smehta@gatilearn.io"
+   },
+   {
+    "name": "Gaurav Saxena",
+    "title": "Head of Growth",
+    "email": "gsaxena@gatilearn.io"
+   },
+   {
+    "name": "Abhinav Hughes",
+    "title": "RevOps Lead",
+    "email": "abhinav5@gatilearn.io"
+   }
+  ],
+  "emails_shown": [
+   "sbrooks@gatilearn.io",
+   "smehta@gatilearn.io",
+   "abhinav5@gatilearn.io"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7082 3732"
+ },
+ {
+  "name": "Nidhiworks",
+  "domain": "nidhiworks.in",
+  "industry": "HealthTech",
+  "employees": 57,
+  "city": "Bengaluru",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Abhinav Walker",
+    "title": "CEO & Co-founder",
+    "email": "awalker@nidhiworks.in"
+   },
+   {
+    "name": "Kriti Okafor",
+    "title": "CTO",
+    "email": "kokafor@nidhiworks.in"
+   },
+   {
+    "name": "Aisha Kapoor",
+    "title": "VP Sales",
+    "email": "akapoor@nidhiworks.in"
+   },
+   {
+    "name": "Varun Walker",
+    "title": "Finance Manager",
+    "email": "vwalker@nidhiworks.in"
+   }
+  ],
+  "emails_shown": [
+   "kokafor@nidhiworks.in",
+   "vwalker@nidhiworks.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98022 00002"
+ },
+ {
+  "name": "Cognitpay",
+  "domain": "cognitpay.io",
+  "industry": "Logistics",
+  "employees": 124,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Ethan Jain",
+    "title": "CEO & Co-founder",
+    "email": "ethan.jain@cognitpay.io"
+   },
+   {
+    "name": "Neha Foster",
+    "title": "VP Sales",
+    "email": "neha.foster@cognitpay.io"
+   },
+   {
+    "name": "Siddharth Mehta",
+    "title": "Chief Operating Officer",
+    "email": "siddharth.mehta@cognitpay.io"
+   },
+   {
+    "name": "Pallavi Saxena",
+    "title": "Head of Product",
+    "email": "pallavi.saxena@cognitpay.io"
+   },
+   {
+    "name": "Ethan Malhotra",
+    "title": "Finance Manager",
+    "email": "ethan.malhotra@cognitpay.io"
+   }
+  ],
+  "emails_shown": [
+   "ethan.jain@cognitpay.io",
+   "siddharth.mehta@cognitpay.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Zoho CRM"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Sales Development Representative"
+  ],
+  "phone": "+1 (415) 597-6955"
+ },
+ {
+  "name": "Yatraly",
+  "domain": "yatraly.com",
+  "industry": "EdTech",
+  "employees": 48,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "abhatia@yatraly.com"
+   },
+   {
+    "name": "Manish Walker",
+    "title": "CTO",
+    "email": "mwalker@yatraly.com"
+   },
+   {
+    "name": "Neha Saxena",
+    "title": "VP Sales",
+    "email": "neh@yatraly.com"
+   },
+   {
+    "name": "Ritu Ng",
+    "title": "RevOps Lead",
+    "email": "rng@yatraly.com"
+   },
+   {
+    "name": "Tanvi Chopra",
+    "title": "Head of Product",
+    "email": "tchopra@yatraly.com"
+   },
+   {
+    "name": "Leo Fernandes",
+    "title": "Finance Manager",
+    "email": "lfernandes@yatraly.com"
+   }
+  ],
+  "emails_shown": [
+   "neh@yatraly.com",
+   "tchopra@yatraly.com",
+   "lfernandes@yatraly.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Shopify",
+   "Stripe",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "partnership"
+  ],
+  "sales_roles": [
+   "Business Development Manager",
+   "Customer Success Manager"
+  ],
+  "phone": "+44 20 7012 1075"
+ },
+ {
+  "name": "Ekampay",
+  "domain": "ekampay.io",
+  "industry": "E-commerce",
+  "employees": 496,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Jason Brooks",
+    "title": "CEO & Co-founder",
+    "email": "jbrooks@ekampay.io"
+   },
+   {
+    "name": "Ritu Varma",
+    "title": "VP Sales",
+    "email": "rvarma@ekampay.io"
+   },
+   {
+    "name": "Isha Saxena",
+    "title": "Head of Revenue",
+    "email": "isaxena@ekampay.io"
+   },
+   {
+    "name": "Neha Foster",
+    "title": "Finance Manager",
+    "email": "neha.f@ekampay.io"
+   }
+  ],
+  "emails_shown": [
+   "jbrooks@ekampay.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment",
+   "WordPress"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+44 20 7088 6785"
+ },
+ {
+  "name": "Ojashealth",
+  "domain": "ojashealth.com",
+  "industry": "SaaS",
+  "employees": 33,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Tanvi Thakur",
+    "title": "CEO & Co-founder",
+    "email": "tthakur@ojashealth.com"
+   },
+   {
+    "name": "Pallavi Ahmed",
+    "title": "CTO",
+    "email": "pahmed@ojashealth.com"
+   },
+   {
+    "name": "Chloe Dutta",
+    "title": "VP Sales",
+    "email": "cdutta@ojashealth.com"
+   },
+   {
+    "name": "Ritu Brooks",
+    "title": "Head of Growth",
+    "email": "rbrooks@ojashealth.com"
+   },
+   {
+    "name": "Rohan Bhatia",
+    "title": "Sales Manager",
+    "email": "rbhatia@ojashealth.com"
+   },
+   {
+    "name": "Jason Ahmed",
+    "title": "Engineering Manager",
+    "email": "jahmed@ojashealth.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Intercom",
+   "Segment",
+   "Shopify"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98076 08137"
+ },
+ {
+  "name": "Arkapay",
+  "domain": "arkapay.in",
+  "industry": "Real Estate",
+  "employees": 120,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Pallavi Mehta",
+    "title": "CEO & Co-founder",
+    "email": "pallavi.mehta@arkapay.in"
+   },
+   {
+    "name": "Zara Ahmed",
+    "title": "Marketing Manager",
+    "email": "zara.ahmed@arkapay.in"
+   },
+   {
+    "name": "Aisha Pillai",
+    "title": "Head of Product",
+    "email": "aisha.pillai@arkapay.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Intercom"
+  ],
+  "signals": [
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98081 04760"
+ },
+ {
+  "name": "Vayulearn",
+  "domain": "vayulearn.com",
+  "industry": "Fintech",
+  "employees": 70,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjunbhatia@vayulearn.com"
+   },
+   {
+    "name": "Abhinav Dutta",
+    "title": "VP Sales",
+    "email": "abhinavdutta@vayulearn.com"
+   },
+   {
+    "name": "Siddharth Walker",
+    "title": "Head of Growth",
+    "email": "siddharthwalker@vayulearn.com"
+   },
+   {
+    "name": "Isha Malhotra",
+    "title": "Sales Manager",
+    "email": "ishamalhotra@vayulearn.com"
+   },
+   {
+    "name": "Nikhil Okafor",
+    "title": "Head of Product",
+    "email": "nikhilokafor@vayulearn.com"
+   }
+  ],
+  "emails_shown": [
+   "ishamalhotra@vayulearn.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Razorpay",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "funding",
+   "leadership hire",
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98013 07784"
+ },
+ {
+  "name": "Gatiai",
+  "domain": "gatiai.in",
+  "industry": "Fintech",
+  "employees": 28,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Hannah Dutta",
+    "title": "CEO & Co-founder",
+    "email": "hannah@gatiai.in"
+   },
+   {
+    "name": "Rohan Novak",
+    "title": "VP Sales",
+    "email": "rohan@gatiai.in"
+   },
+   {
+    "name": "Neha Lim",
+    "title": "Head of Revenue",
+    "email": "neha@gatiai.in"
+   },
+   {
+    "name": "Gaurav Chopra",
+    "title": "Head of Growth",
+    "email": "gaurav@gatiai.in"
+   },
+   {
+    "name": "Varun Saxena",
+    "title": "Sales Manager",
+    "email": "varun@gatiai.in"
+   },
+   {
+    "name": "Kriti Okafor",
+    "title": "RevOps Lead",
+    "email": "kriti@gatiai.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Salesforce"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [
+   "Business Development Manager",
+   "Customer Success Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98091 01804"
+ },
+ {
+  "name": "Induspay",
+  "domain": "induspay.co",
+  "industry": "E-commerce",
+  "employees": 80,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "firstl",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjunb@induspay.co"
+   },
+   {
+    "name": "Nikhil Pillai",
+    "title": "VP Sales",
+    "email": "nikhilp@induspay.co"
+   },
+   {
+    "name": "Abhinav Kapoor",
+    "title": "Head of Growth",
+    "email": "abh@induspay.co"
+   },
+   {
+    "name": "Zara Jain",
+    "title": "RevOps Lead",
+    "email": "zaraj@induspay.co"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7080 1665"
+ },
+ {
+  "name": "Hirahq",
+  "domain": "hirahq.co",
+  "industry": "Fintech",
+  "employees": 1543,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Nikhil Hughes",
+    "title": "CEO & Co-founder",
+    "email": "nikhil@hirahq.co"
+   },
+   {
+    "name": "Aditya Hughes",
+    "title": "CTO",
+    "email": "aditya@hirahq.co"
+   },
+   {
+    "name": "Grace Ghosh",
+    "title": "Head of Revenue",
+    "email": "grace@hirahq.co"
+   },
+   {
+    "name": "Jason Novak",
+    "title": "Sales Manager",
+    "email": "jason@hirahq.co"
+   }
+  ],
+  "emails_shown": [
+   "nikhil@hirahq.co",
+   "aditya@hirahq.co",
+   "jason@hirahq.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay"
+  ],
+  "signals": [
+   "funding"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market",
+   "Business Development Manager"
+  ],
+  "phone": "+1 (415) 586-8501"
+ },
+ {
+  "name": "Ekamgo",
+  "domain": "ekamgo.io",
+  "industry": "HealthTech",
+  "employees": 74,
+  "city": "Bengaluru",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@ekamgo.io"
+   },
+   {
+    "name": "Zara Novak",
+    "title": "CTO",
+    "email": "zara.novak@ekamgo.io"
+   },
+   {
+    "name": "Rohan Hughes",
+    "title": "Head of Growth",
+    "email": "rohan.hughes@ekamgo.io"
+   },
+   {
+    "name": "Abhinav Foster",
+    "title": "Finance Manager",
+    "email": "abhinav.foster@ekamgo.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Segment",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98071 08826"
+ },
+ {
+  "name": "Lekhaflow",
+  "domain": "lekhaflow.com",
+  "industry": "Real Estate",
+  "employees": 56,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Varun Kapoor",
+    "title": "CEO & Co-founder",
+    "email": "vkapoor@lekhaflow.com"
+   },
+   {
+    "name": "Jason Foster",
+    "title": "Head of Product",
+    "email": "jfoster@lekhaflow.com"
+   },
+   {
+    "name": "Grace Walker",
+    "title": "Finance Manager",
+    "email": "gwalker@lekhaflow.com"
+   },
+   {
+    "name": "Hannah Pillai",
+    "title": "Engineering Manager",
+    "email": "hpillai@lekhaflow.com"
+   }
+  ],
+  "emails_shown": [
+   "vkapoor@lekhaflow.com",
+   "jfoster@lekhaflow.com",
+   "hpillai@lekhaflow.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Intercom",
+   "Salesforce",
+   "Shopify",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98050 01822"
+ },
+ {
+  "name": "Bodhipay",
+  "domain": "bodhipay.com",
+  "industry": "HealthTech",
+  "employees": 43,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Abhinav Okafor",
+    "title": "CEO & Co-founder",
+    "email": "abhinav1@bodhipay.com"
+   },
+   {
+    "name": "Rohan Brooks",
+    "title": "VP Sales",
+    "email": "rbrooks@bodhipay.com"
+   },
+   {
+    "name": "Rachel Bhatia",
+    "title": "Head of Revenue",
+    "email": "rbhatia@bodhipay.com"
+   },
+   {
+    "name": "Chloe Ng",
+    "title": "Head of Growth",
+    "email": "cng@bodhipay.com"
+   },
+   {
+    "name": "Grace Mehta",
+    "title": "Sales Manager",
+    "email": "gmehta@bodhipay.com"
+   },
+   {
+    "name": "Aisha Pillai",
+    "title": "RevOps Lead",
+    "email": "apillai@bodhipay.com"
+   },
+   {
+    "name": "Shreya Mehta",
+    "title": "Head of Product",
+    "email": "smehta@bodhipay.com"
+   }
+  ],
+  "emails_shown": [
+   "apillai@bodhipay.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Salesforce",
+   "Stripe"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Sales Development Representative"
+  ],
+  "phone": "+1 (415) 574-1487"
+ },
+ {
+  "name": "Fyndly",
+  "domain": "fyndly.co",
+  "industry": "SaaS",
+  "employees": 23,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "a.bhatia@fyndly.co"
+   },
+   {
+    "name": "Abhinav Thakur",
+    "title": "VP Sales",
+    "email": "a.thakur@fyndly.co"
+   },
+   {
+    "name": "Rachel Walker",
+    "title": "Sales Manager",
+    "email": "r.walker@fyndly.co"
+   },
+   {
+    "name": "Isha Foster",
+    "title": "Marketing Manager",
+    "email": "i.foster@fyndly.co"
+   },
+   {
+    "name": "Aisha Chopra",
+    "title": "Head of Product",
+    "email": "aisha7@fyndly.co"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": false,
+  "tech": [
+   "HubSpot",
+   "Salesforce",
+   "Segment",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98032 03019"
+ },
+ {
+  "name": "Lekhalabs",
+  "domain": "lekhalabs.io",
+  "industry": "SaaS",
+  "employees": 149,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Daniel Thakur",
+    "title": "CEO & Co-founder",
+    "email": "dthakur@lekhalabs.io"
+   },
+   {
+    "name": "Shreya Chopra",
+    "title": "CTO",
+    "email": "schopra@lekhalabs.io"
+   },
+   {
+    "name": "Jason Thakur",
+    "title": "Head of Growth",
+    "email": "jthakur@lekhalabs.io"
+   },
+   {
+    "name": "Aditya Ghosh",
+    "title": "Sales Manager",
+    "email": "aghosh@lekhalabs.io"
+   },
+   {
+    "name": "Manish Foster",
+    "title": "Marketing Manager",
+    "email": "mfoster@lekhalabs.io"
+   }
+  ],
+  "emails_shown": [
+   "dthakur@lekhalabs.io",
+   "schopra@lekhalabs.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Shopify",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+44 20 7026 9297"
+ },
+ {
+  "name": "Udaancloud",
+  "domain": "udaancloud.co",
+  "industry": "SaaS",
+  "employees": 150,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Rachel Ng",
+    "title": "CEO & Co-founder",
+    "email": "rachel@udaancloud.co"
+   },
+   {
+    "name": "Isha Brooks",
+    "title": "CTO",
+    "email": "isha@udaancloud.co"
+   },
+   {
+    "name": "Ritu Dutta",
+    "title": "VP Sales",
+    "email": "ritu@udaancloud.co"
+   },
+   {
+    "name": "Rohan Malhotra",
+    "title": "Marketing Manager",
+    "email": "rohan@udaancloud.co"
+   }
+  ],
+  "emails_shown": [
+   "isha@udaancloud.co"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Razorpay",
+   "Segment",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7056 8897"
+ },
+ {
+  "name": "Cognithq",
+  "domain": "cognithq.com",
+  "industry": "Real Estate",
+  "employees": 720,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Leo Lim",
+    "title": "CEO & Co-founder",
+    "email": "llim@cognithq.com"
+   },
+   {
+    "name": "Zara Chopra",
+    "title": "CTO",
+    "email": "zchopra@cognithq.com"
+   },
+   {
+    "name": "Manish Agarwal",
+    "title": "VP Sales",
+    "email": "magarwal@cognithq.com"
+   },
+   {
+    "name": "Nikhil Bhatia",
+    "title": "Sales Manager",
+    "email": "nbhatia@cognithq.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Stripe",
+   "WordPress"
+  ],
+  "signals": [
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 563-2314"
+ },
+ {
+  "name": "Dhruvhq",
+  "domain": "dhruvhq.io",
+  "industry": "EdTech",
+  "employees": 463,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Tanvi Ahmed",
+    "title": "CEO & Co-founder",
+    "email": "tahmed@dhruvhq.io"
+   },
+   {
+    "name": "Zara Bhatia",
+    "title": "Chief Operating Officer",
+    "email": "zar@dhruvhq.io"
+   },
+   {
+    "name": "Isha Hughes",
+    "title": "Head of Growth",
+    "email": "ihughes@dhruvhq.io"
+   },
+   {
+    "name": "Zara Agarwal",
+    "title": "Sales Manager",
+    "email": "zagarwal@dhruvhq.io"
+   },
+   {
+    "name": "Daniel Jain",
+    "title": "Engineering Manager",
+    "email": "djain@dhruvhq.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Salesforce",
+   "Segment"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98017 01204"
+ },
+ {
+  "name": "Pranapay",
+  "domain": "pranapay.in",
+  "industry": "SaaS",
+  "employees": 91,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Zara Lim",
+    "title": "CEO & Co-founder",
+    "email": "zaralim@pranapay.in"
+   },
+   {
+    "name": "Aditya Brooks",
+    "title": "VP Sales",
+    "email": "adityabrooks@pranapay.in"
+   },
+   {
+    "name": "Tanvi Fernandes",
+    "title": "Finance Manager",
+    "email": "tanvifernandes@pranapay.in"
+   }
+  ],
+  "emails_shown": [
+   "zaralim@pranapay.in",
+   "adityabrooks@pranapay.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Intercom",
+   "Stripe"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market",
+   "Customer Success Manager"
+  ],
+  "phone": "+91 98069 08390"
+ },
+ {
+  "name": "Quillworks",
+  "domain": "quillworks.co",
+  "industry": "Manufacturing",
+  "employees": 133,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Abhinav Ng",
+    "title": "CEO & Co-founder",
+    "email": "abhinav.ng@quillworks.co"
+   },
+   {
+    "name": "Rohan Brooks",
+    "title": "VP Sales",
+    "email": "rohan.brooks@quillworks.co"
+   },
+   {
+    "name": "Daniel Saxena",
+    "title": "RevOps Lead",
+    "email": "daniel.saxena@quillworks.co"
+   }
+  ],
+  "emails_shown": [
+   "abhinav.ng@quillworks.co",
+   "daniel.saxena@quillworks.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "leadership hire"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7069 7567"
+ },
+ {
+  "name": "Hirapay",
+  "domain": "hirapay.co",
+  "industry": "E-commerce",
+  "employees": 36,
+  "city": "Dubai",
+  "country": "UAE",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Siddharth Malhotra",
+    "title": "CEO & Co-founder",
+    "email": "siddharth.malhotra@hirapay.co"
+   },
+   {
+    "name": "Manish Malhotra",
+    "title": "CTO",
+    "email": "manish.malhotra@hirapay.co"
+   },
+   {
+    "name": "Kriti Ahmed",
+    "title": "VP Sales",
+    "email": "kriti.ahmed@hirapay.co"
+   },
+   {
+    "name": "Varun Varma",
+    "title": "Chief Operating Officer",
+    "email": "varun.varma@hirapay.co"
+   },
+   {
+    "name": "Zara Brooks",
+    "title": "Head of Product",
+    "email": "zara.brooks@hirapay.co"
+   },
+   {
+    "name": "Aditya Turner",
+    "title": "Engineering Manager",
+    "email": "aditya.turner@hirapay.co"
+   }
+  ],
+  "emails_shown": [
+   "varun.varma@hirapay.co"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Salesforce"
+  ],
+  "signals": [
+   "leadership hire",
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7086 7404"
+ },
+ {
+  "name": "Vayucart",
+  "domain": "vayucart.co",
+  "industry": "Logistics",
+  "employees": 148,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Kriti Okafor",
+    "title": "CEO & Co-founder",
+    "email": "kriti@vayucart.co"
+   },
+   {
+    "name": "Rachel Ng",
+    "title": "Head of Revenue",
+    "email": "rachel@vayucart.co"
+   },
+   {
+    "name": "Shreya Thakur",
+    "title": "Marketing Manager",
+    "email": "shreya@vayucart.co"
+   },
+   {
+    "name": "Zara Pillai",
+    "title": "Finance Manager",
+    "email": "zara@vayucart.co"
+   }
+  ],
+  "emails_shown": [
+   "kriti@vayucart.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot"
+  ],
+  "signals": [
+   "funding"
+  ],
+  "sales_roles": [
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 510-0285"
+ },
+ {
+  "name": "Vayuhealth",
+  "domain": "vayuhealth.com",
+  "industry": "Fintech",
+  "employees": 58,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Marcus Saxena",
+    "title": "CEO & Co-founder",
+    "email": "marcus@vayuhealth.com"
+   },
+   {
+    "name": "Jason Ahmed",
+    "title": "CTO",
+    "email": "jason@vayuhealth.com"
+   },
+   {
+    "name": "Pallavi Lim",
+    "title": "Sales Manager",
+    "email": "pallavi@vayuhealth.com"
+   },
+   {
+    "name": "Ethan Pillai",
+    "title": "Head of Product",
+    "email": "ethan@vayuhealth.com"
+   },
+   {
+    "name": "Aditya Bhatia",
+    "title": "Finance Manager",
+    "email": "aditya@vayuhealth.com"
+   }
+  ],
+  "emails_shown": [
+   "ethan@vayuhealth.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Salesforce",
+   "WordPress"
+  ],
+  "signals": [
+   "funding",
+   "partnership"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market",
+   "Business Development Manager"
+  ],
+  "phone": "+91 98031 06761"
+ },
+ {
+  "name": "Nidhicart",
+  "domain": "nidhicart.io",
+  "industry": "Manufacturing",
+  "employees": 18,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Ritu Walker",
+    "title": "CEO & Co-founder",
+    "email": "ritu@nidhicart.io"
+   },
+   {
+    "name": "Grace Turner",
+    "title": "CTO",
+    "email": "grace@nidhicart.io"
+   },
+   {
+    "name": "Nikhil Malhotra",
+    "title": "Marketing Manager",
+    "email": "nikhil@nidhicart.io"
+   },
+   {
+    "name": "Nikhil Saxena",
+    "title": "Head of Product",
+    "email": "nikhil@nidhicart.io"
+   }
+  ],
+  "emails_shown": [
+   "grace@nidhicart.io",
+   "nikhil@nidhicart.io"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Razorpay",
+   "Salesforce"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 582-2909"
+ },
+ {
+  "name": "Ojaslabs",
+  "domain": "ojaslabs.co",
+  "industry": "Real Estate",
+  "employees": 137,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Rohan Thakur",
+    "title": "CEO & Co-founder",
+    "email": "rohanthakur@ojaslabs.co"
+   },
+   {
+    "name": "Rohan Dutta",
+    "title": "CTO",
+    "email": "rohandutta@ojaslabs.co"
+   },
+   {
+    "name": "Aisha Agarwal",
+    "title": "VP Sales",
+    "email": "aishaagarwal@ojaslabs.co"
+   },
+   {
+    "name": "Rohan Ghosh",
+    "title": "Head of Growth",
+    "email": "rohanghosh@ojaslabs.co"
+   },
+   {
+    "name": "Varun Chopra",
+    "title": "Finance Manager",
+    "email": "varunchopra@ojaslabs.co"
+   }
+  ],
+  "emails_shown": [
+   "rohanthakur@ojaslabs.co",
+   "rohanghosh@ojaslabs.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Salesforce",
+   "Segment"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager"
+  ],
+  "phone": "+1 (415) 516-2397"
+ },
+ {
+  "name": "Indusly",
+  "domain": "indusly.io",
+  "industry": "E-commerce",
+  "employees": 24,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Aisha Varma",
+    "title": "CEO & Co-founder",
+    "email": "avarma@indusly.io"
+   },
+   {
+    "name": "Daniel Kapoor",
+    "title": "CTO",
+    "email": "dkapoor@indusly.io"
+   },
+   {
+    "name": "Aisha Chopra",
+    "title": "VP Sales",
+    "email": "achopra@indusly.io"
+   },
+   {
+    "name": "Manish Jain",
+    "title": "RevOps Lead",
+    "email": "mjain@indusly.io"
+   },
+   {
+    "name": "Leo Bhatia",
+    "title": "Marketing Manager",
+    "email": "lbhatia@indusly.io"
+   },
+   {
+    "name": "Leo Malhotra",
+    "title": "Head of Product",
+    "email": "lmalhotra@indusly.io"
+   }
+  ],
+  "emails_shown": [
+   "achopra@indusly.io",
+   "lbhatia@indusly.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Salesforce"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager"
+  ],
+  "phone": "+44 20 7004 9107"
+ },
+ {
+  "name": "Gatihealth",
+  "domain": "gatihealth.com",
+  "industry": "SaaS",
+  "employees": 327,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Tanvi Ahmed",
+    "title": "CEO & Co-founder",
+    "email": "tanvi.ahmed@gatihealth.com"
+   },
+   {
+    "name": "Chloe Fernandes",
+    "title": "Head of Revenue",
+    "email": "chloe5@gatihealth.com"
+   },
+   {
+    "name": "Rachel Foster",
+    "title": "Head of Growth",
+    "email": "rachel.foster@gatihealth.com"
+   },
+   {
+    "name": "Shreya Jain",
+    "title": "Head of Product",
+    "email": "shreya.jain@gatihealth.com"
+   },
+   {
+    "name": "Rohan Foster",
+    "title": "Finance Manager",
+    "email": "roh@gatihealth.com"
+   }
+  ],
+  "emails_shown": [
+   "rachel.foster@gatihealth.com",
+   "shreya.jain@gatihealth.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Google Analytics",
+   "Razorpay",
+   "Segment",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 580-0402"
+ },
+ {
+  "name": "Arkacloud",
+  "domain": "arkacloud.in",
+  "industry": "EdTech",
+  "employees": 99,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Gaurav Ahmed",
+    "title": "CEO & Co-founder",
+    "email": "gauravahmed@arkacloud.in"
+   },
+   {
+    "name": "Ritu Jain",
+    "title": "RevOps Lead",
+    "email": "ritujain@arkacloud.in"
+   },
+   {
+    "name": "Chloe Varma",
+    "title": "Marketing Manager",
+    "email": "chloe.v@arkacloud.in"
+   },
+   {
+    "name": "Pallavi Thakur",
+    "title": "Head of Product",
+    "email": "pallavithakur@arkacloud.in"
+   }
+  ],
+  "emails_shown": [
+   "gauravahmed@arkacloud.in",
+   "ritujain@arkacloud.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Salesforce",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 554-2819"
+ },
+ {
+  "name": "Bodhilearn",
+  "domain": "bodhilearn.co",
+  "industry": "EdTech",
+  "employees": 197,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Ethan Mehta",
+    "title": "CEO & Co-founder",
+    "email": "ethan@bodhilearn.co"
+   },
+   {
+    "name": "Rachel Agarwal",
+    "title": "Head of Revenue",
+    "email": "rachel@bodhilearn.co"
+   },
+   {
+    "name": "Isha Mehta",
+    "title": "Chief Operating Officer",
+    "email": "isha@bodhilearn.co"
+   },
+   {
+    "name": "Siddharth Okafor",
+    "title": "Head of Product",
+    "email": "siddharth@bodhilearn.co"
+   },
+   {
+    "name": "Gaurav Fernandes",
+    "title": "Finance Manager",
+    "email": "gaurav.f@bodhilearn.co"
+   }
+  ],
+  "emails_shown": [
+   "gaurav.f@bodhilearn.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Salesforce"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98089 04632"
+ },
+ {
+  "name": "Udaanworks",
+  "domain": "udaanworks.in",
+  "industry": "EdTech",
+  "employees": 27,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjunbhatia@udaanworks.in"
+   },
+   {
+    "name": "Zara Thakur",
+    "title": "CTO",
+    "email": "zarathakur@udaanworks.in"
+   },
+   {
+    "name": "Abhinav Lim",
+    "title": "Head of Revenue",
+    "email": "abhinavlim@udaanworks.in"
+   },
+   {
+    "name": "Chloe Pillai",
+    "title": "Chief Operating Officer",
+    "email": "chloepillai@udaanworks.in"
+   },
+   {
+    "name": "Grace Brooks",
+    "title": "Marketing Manager",
+    "email": "gracebrooks@udaanworks.in"
+   },
+   {
+    "name": "Grace Malhotra",
+    "title": "Finance Manager",
+    "email": "gracemalhotra@udaanworks.in"
+   }
+  ],
+  "emails_shown": [
+   "arjunbhatia@udaanworks.in",
+   "abhinavlim@udaanworks.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Stripe"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7038 2006"
+ },
+ {
+  "name": "Induscart",
+  "domain": "induscart.in",
+  "industry": "Real Estate",
+  "employees": 93,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Pallavi Okafor",
+    "title": "CEO & Co-founder",
+    "email": "pallavi.okafor@induscart.in"
+   },
+   {
+    "name": "Varun Novak",
+    "title": "CTO",
+    "email": "varun.novak@induscart.in"
+   },
+   {
+    "name": "Neha Mehta",
+    "title": "Sales Manager",
+    "email": "neha.mehta@induscart.in"
+   },
+   {
+    "name": "Tanvi Novak",
+    "title": "Engineering Manager",
+    "email": "tan@induscart.in"
+   }
+  ],
+  "emails_shown": [
+   "tan@induscart.in"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Segment",
+   "Shopify"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 580-8655"
+ },
+ {
+  "name": "Mitraflow",
+  "domain": "mitraflow.co",
+  "industry": "SaaS",
+  "employees": 108,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Neha Agarwal",
+    "title": "CEO & Co-founder",
+    "email": "nagarwal@mitraflow.co"
+   },
+   {
+    "name": "Hannah Dutta",
+    "title": "VP Sales",
+    "email": "hdutta@mitraflow.co"
+   },
+   {
+    "name": "Aditya Okafor",
+    "title": "RevOps Lead",
+    "email": "aokafor@mitraflow.co"
+   }
+  ],
+  "emails_shown": [
+   "hdutta@mitraflow.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Salesforce",
+   "Segment"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Customer Success Manager",
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7072 1309"
+ },
+ {
+  "name": "Jivahealth",
+  "domain": "jivahealth.in",
+  "industry": "Real Estate",
+  "employees": 76,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "firstl",
+  "people": [
+   {
+    "name": "Rachel Malhotra",
+    "title": "CEO & Co-founder",
+    "email": "rachelm@jivahealth.in"
+   },
+   {
+    "name": "Marcus Saxena",
+    "title": "CTO",
+    "email": "marcuss@jivahealth.in"
+   },
+   {
+    "name": "Varun Ghosh",
+    "title": "VP Sales",
+    "email": "varung@jivahealth.in"
+   },
+   {
+    "name": "Tanvi Dutta",
+    "title": "Chief Operating Officer",
+    "email": "tanvid@jivahealth.in"
+   },
+   {
+    "name": "Hannah Bhatia",
+    "title": "Head of Growth",
+    "email": "hannahb@jivahealth.in"
+   },
+   {
+    "name": "Abhinav Thakur",
+    "title": "Sales Manager",
+    "email": "abhinavt@jivahealth.in"
+   },
+   {
+    "name": "Hannah Mehta",
+    "title": "Marketing Manager",
+    "email": "hannahm@jivahealth.in"
+   },
+   {
+    "name": "Ritu Bhatia",
+    "title": "Head of Product",
+    "email": "ritub@jivahealth.in"
+   }
+  ],
+  "emails_shown": [
+   "marcuss@jivahealth.in",
+   "hannahb@jivahealth.in",
+   "abhinavt@jivahealth.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics"
+  ],
+  "signals": [
+   "leadership hire",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Business Development Manager",
+   "Customer Success Manager"
+  ],
+  "phone": "+44 20 7092 5371"
+ },
+ {
+  "name": "Zestcloud",
+  "domain": "zestcloud.com",
+  "industry": "EdTech",
+  "employees": 72,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Shreya Walker",
+    "title": "CEO & Co-founder",
+    "email": "shreya5@zestcloud.com"
+   },
+   {
+    "name": "Tanvi Jain",
+    "title": "CTO",
+    "email": "tanvi.jain@zestcloud.com"
+   },
+   {
+    "name": "Siddharth Novak",
+    "title": "Head of Revenue",
+    "email": "siddharth.novak@zestcloud.com"
+   },
+   {
+    "name": "Ritu Lim",
+    "title": "Chief Operating Officer",
+    "email": "ritu.lim@zestcloud.com"
+   },
+   {
+    "name": "Pallavi Chopra",
+    "title": "Marketing Manager",
+    "email": "pallavi.chopra@zestcloud.com"
+   }
+  ],
+  "emails_shown": [
+   "tanvi.jain@zestcloud.com",
+   "ritu.lim@zestcloud.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Business Development Manager"
+  ],
+  "phone": "+1 (415) 531-6645"
+ },
+ {
+  "name": "Yatrago",
+  "domain": "yatrago.co",
+  "industry": "EdTech",
+  "employees": 696,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Pallavi Malhotra",
+    "title": "CEO & Co-founder",
+    "email": "p.malhotra@yatrago.co"
+   },
+   {
+    "name": "Tanvi Thakur",
+    "title": "CTO",
+    "email": "t.thakur@yatrago.co"
+   },
+   {
+    "name": "Marcus Ng",
+    "title": "Marketing Manager",
+    "email": "m.ng@yatrago.co"
+   },
+   {
+    "name": "Ritu Walker",
+    "title": "Finance Manager",
+    "email": "r.walker@yatrago.co"
+   },
+   {
+    "name": "Leo Walker",
+    "title": "Engineering Manager",
+    "email": "l.walker@yatrago.co"
+   }
+  ],
+  "emails_shown": [
+   "p.malhotra@yatrago.co",
+   "t.thakur@yatrago.co",
+   "l.walker@yatrago.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+91 98073 00819"
+ },
+ {
+  "name": "Fyndhealth",
+  "domain": "fyndhealth.co",
+  "industry": "Manufacturing",
+  "employees": 121,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Varun Walker",
+    "title": "CEO & Co-founder",
+    "email": "vwalker@fyndhealth.co"
+   },
+   {
+    "name": "Varun Pillai",
+    "title": "VP Sales",
+    "email": "vpillai@fyndhealth.co"
+   },
+   {
+    "name": "Manish Okafor",
+    "title": "Head of Growth",
+    "email": "mokafor@fyndhealth.co"
+   },
+   {
+    "name": "Zara Hughes",
+    "title": "Sales Manager",
+    "email": "zhughes@fyndhealth.co"
+   }
+  ],
+  "emails_shown": [
+   "vwalker@fyndhealth.co",
+   "vpillai@fyndhealth.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Stripe",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "leadership hire",
+   "partnership",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Business Development Manager"
+  ],
+  "phone": "+91 98065 01468"
+ },
+ {
+  "name": "Kalpworks",
+  "domain": "kalpworks.co",
+  "industry": "Real Estate",
+  "employees": 173,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Manish Mehta",
+    "title": "CEO & Co-founder",
+    "email": "mmehta@kalpworks.co"
+   },
+   {
+    "name": "Varun Novak",
+    "title": "VP Sales",
+    "email": "vnovak@kalpworks.co"
+   },
+   {
+    "name": "Nikhil Pillai",
+    "title": "Head of Revenue",
+    "email": "npillai@kalpworks.co"
+   },
+   {
+    "name": "Manish Ahmed",
+    "title": "Chief Operating Officer",
+    "email": "man@kalpworks.co"
+   },
+   {
+    "name": "Rohan Hughes",
+    "title": "Head of Growth",
+    "email": "rhughes@kalpworks.co"
+   },
+   {
+    "name": "Grace Dutta",
+    "title": "Sales Manager",
+    "email": "grace.d@kalpworks.co"
+   },
+   {
+    "name": "Shreya Hughes",
+    "title": "Marketing Manager",
+    "email": "shreya.h@kalpworks.co"
+   }
+  ],
+  "emails_shown": [
+   "npillai@kalpworks.co"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": false,
+  "tech": [
+   "Intercom",
+   "Segment"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98045 04328"
+ },
+ {
+  "name": "Arkago",
+  "domain": "arkago.in",
+  "industry": "SaaS",
+  "employees": 67,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Siddharth Novak",
+    "title": "CEO & Co-founder",
+    "email": "sid@arkago.in"
+   },
+   {
+    "name": "Abhinav Foster",
+    "title": "Head of Product",
+    "email": "abhinav.f@arkago.in"
+   }
+  ],
+  "emails_shown": [
+   "sid@arkago.in",
+   "abhinav.f@arkago.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Segment",
+   "WordPress"
+  ],
+  "signals": [
+   "funding"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7060 6716"
+ },
+ {
+  "name": "Cognithealth",
+  "domain": "cognithealth.in",
+  "industry": "HealthTech",
+  "employees": 221,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "a.bhatia@cognithealth.in"
+   },
+   {
+    "name": "Zara Varma",
+    "title": "VP Sales",
+    "email": "zara7@cognithealth.in"
+   },
+   {
+    "name": "Manish Chopra",
+    "title": "Head of Growth",
+    "email": "m.chopra@cognithealth.in"
+   },
+   {
+    "name": "Nikhil Turner",
+    "title": "Finance Manager",
+    "email": "n.turner@cognithealth.in"
+   },
+   {
+    "name": "Manish Foster",
+    "title": "Engineering Manager",
+    "email": "m.foster@cognithealth.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Segment",
+   "WordPress",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7032 5023"
+ },
+ {
+  "name": "Cognitai",
+  "domain": "cognitai.com",
+  "industry": "Logistics",
+  "employees": 211,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Nikhil Mehta",
+    "title": "CEO & Co-founder",
+    "email": "nikhil.mehta@cognitai.com"
+   },
+   {
+    "name": "Hannah Fernandes",
+    "title": "CTO",
+    "email": "hannah.fernandes@cognitai.com"
+   },
+   {
+    "name": "Ritu Foster",
+    "title": "Head of Growth",
+    "email": "ritu.foster@cognitai.com"
+   },
+   {
+    "name": "Kriti Okafor",
+    "title": "Sales Manager",
+    "email": "kriti.okafor@cognitai.com"
+   },
+   {
+    "name": "Marcus Bhatia",
+    "title": "Marketing Manager",
+    "email": "marcus.bhatia@cognitai.com"
+   },
+   {
+    "name": "Ritu Ghosh",
+    "title": "Head of Product",
+    "email": "ritu.ghosh@cognitai.com"
+   },
+   {
+    "name": "Marcus Agarwal",
+    "title": "Engineering Manager",
+    "email": "marcus.a@cognitai.com"
+   }
+  ],
+  "emails_shown": [
+   "nikhil.mehta@cognitai.com",
+   "marcus.bhatia@cognitai.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Intercom"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7034 6493"
+ },
+ {
+  "name": "Quillhealth",
+  "domain": "quillhealth.com",
+  "industry": "E-commerce",
+  "employees": 188,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Hannah Walker",
+    "title": "CEO & Co-founder",
+    "email": "hannah@quillhealth.com"
+   },
+   {
+    "name": "Pallavi Novak",
+    "title": "CTO",
+    "email": "pal@quillhealth.com"
+   },
+   {
+    "name": "Siddharth Pillai",
+    "title": "Sales Manager",
+    "email": "siddharth@quillhealth.com"
+   },
+   {
+    "name": "Gaurav Thakur",
+    "title": "Head of Product",
+    "email": "gaurav@quillhealth.com"
+   },
+   {
+    "name": "Grace Saxena",
+    "title": "Engineering Manager",
+    "email": "grace@quillhealth.com"
+   }
+  ],
+  "emails_shown": [
+   "pal@quillhealth.com",
+   "siddharth@quillhealth.com",
+   "gaurav@quillhealth.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": false,
+  "tech": [
+   "Intercom",
+   "Shopify",
+   "Stripe"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7085 1581"
+ },
+ {
+  "name": "Fyndworks",
+  "domain": "fyndworks.in",
+  "industry": "HealthTech",
+  "employees": 364,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Manish Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "mbhatia@fyndworks.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Shopify",
+   "Stripe",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+91 98090 08602"
+ },
+ {
+  "name": "Pranalabs",
+  "domain": "pranalabs.in",
+  "industry": "Logistics",
+  "employees": 21,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Ethan Varma",
+    "title": "CEO & Co-founder",
+    "email": "ethan@pranalabs.in"
+   },
+   {
+    "name": "Nikhil Ghosh",
+    "title": "VP Sales",
+    "email": "nikhil@pranalabs.in"
+   },
+   {
+    "name": "Daniel Dutta",
+    "title": "Chief Operating Officer",
+    "email": "daniel@pranalabs.in"
+   },
+   {
+    "name": "Manish Chopra",
+    "title": "Head of Growth",
+    "email": "manish@pranalabs.in"
+   },
+   {
+    "name": "Nikhil Pillai",
+    "title": "Sales Manager",
+    "email": "nikhil@pranalabs.in"
+   },
+   {
+    "name": "Manish Agarwal",
+    "title": "RevOps Lead",
+    "email": "manish@pranalabs.in"
+   },
+   {
+    "name": "Ritu Saxena",
+    "title": "Marketing Manager",
+    "email": "ritu@pranalabs.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics"
+  ],
+  "signals": [
+   "partnership",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+91 98062 09060"
+ },
+ {
+  "name": "Ekamcart",
+  "domain": "ekamcart.in",
+  "industry": "Media",
+  "employees": 470,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Leo Chopra",
+    "title": "CEO & Co-founder",
+    "email": "leo.chopra@ekamcart.in"
+   },
+   {
+    "name": "Leo Dutta",
+    "title": "CTO",
+    "email": "leo.dutta@ekamcart.in"
+   },
+   {
+    "name": "Leo Thakur",
+    "title": "VP Sales",
+    "email": "leo.thakur@ekamcart.in"
+   },
+   {
+    "name": "Aditya Kapoor",
+    "title": "Marketing Manager",
+    "email": "aditya.kapoor@ekamcart.in"
+   },
+   {
+    "name": "Neha Mehta",
+    "title": "Finance Manager",
+    "email": "neha.mehta@ekamcart.in"
+   },
+   {
+    "name": "Daniel Hughes",
+    "title": "Engineering Manager",
+    "email": "daniel.hughes@ekamcart.in"
+   }
+  ],
+  "emails_shown": [
+   "aditya.kapoor@ekamcart.in",
+   "neha.mehta@ekamcart.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Salesforce",
+   "Shopify"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98013 00266"
+ },
+ {
+  "name": "Udaanai",
+  "domain": "udaanai.com",
+  "industry": "Manufacturing",
+  "employees": 12,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "abhatia@udaanai.com"
+   },
+   {
+    "name": "Varun Brooks",
+    "title": "VP Sales",
+    "email": "varun3@udaanai.com"
+   },
+   {
+    "name": "Aisha Walker",
+    "title": "Head of Product",
+    "email": "awalker@udaanai.com"
+   },
+   {
+    "name": "Siddharth Fernandes",
+    "title": "Finance Manager",
+    "email": "sfernandes@udaanai.com"
+   }
+  ],
+  "emails_shown": [
+   "varun3@udaanai.com",
+   "sfernandes@udaanai.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98019 06166"
+ },
+ {
+  "name": "Ekamlabs",
+  "domain": "ekamlabs.in",
+  "industry": "Logistics",
+  "employees": 24,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Aisha Ghosh",
+    "title": "CEO & Co-founder",
+    "email": "aishaghosh@ekamlabs.in"
+   },
+   {
+    "name": "Aditya Malhotra",
+    "title": "CTO",
+    "email": "adityamalhotra@ekamlabs.in"
+   },
+   {
+    "name": "Grace Pillai",
+    "title": "VP Sales",
+    "email": "gracepillai@ekamlabs.in"
+   },
+   {
+    "name": "Zara Lim",
+    "title": "Head of Growth",
+    "email": "zaralim@ekamlabs.in"
+   },
+   {
+    "name": "Jason Saxena",
+    "title": "Marketing Manager",
+    "email": "jasonsaxena@ekamlabs.in"
+   },
+   {
+    "name": "Chloe Saxena",
+    "title": "Head of Product",
+    "email": "chloesaxena@ekamlabs.in"
+   }
+  ],
+  "emails_shown": [
+   "gracepillai@ekamlabs.in"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Razorpay",
+   "Salesforce",
+   "Shopify"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98027 04279"
+ },
+ {
+  "name": "Lekhahq",
+  "domain": "lekhahq.com",
+  "industry": "Fintech",
+  "employees": 968,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Rachel Lim",
+    "title": "CEO & Co-founder",
+    "email": "rachel@lekhahq.com"
+   },
+   {
+    "name": "Shreya Hughes",
+    "title": "CTO",
+    "email": "shreya@lekhahq.com"
+   }
+  ],
+  "emails_shown": [
+   "shreya@lekhahq.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Stripe",
+   "WordPress",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 593-6751"
+ },
+ {
+  "name": "Vayugo",
+  "domain": "vayugo.com",
+  "industry": "Real Estate",
+  "employees": 160,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@vayugo.com"
+   },
+   {
+    "name": "Tanvi Ng",
+    "title": "CTO",
+    "email": "tanvi@vayugo.com"
+   },
+   {
+    "name": "Tanvi Ghosh",
+    "title": "Head of Revenue",
+    "email": "tanvi@vayugo.com"
+   },
+   {
+    "name": "Isha Chopra",
+    "title": "Head of Growth",
+    "email": "isha@vayugo.com"
+   },
+   {
+    "name": "Gaurav Fernandes",
+    "title": "RevOps Lead",
+    "email": "gaurav@vayugo.com"
+   },
+   {
+    "name": "Neha Novak",
+    "title": "Engineering Manager",
+    "email": "neha@vayugo.com"
+   }
+  ],
+  "emails_shown": [
+   "arjun@vayugo.com",
+   "tanvi@vayugo.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Segment",
+   "Stripe"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 514-2868"
+ },
+ {
+  "name": "Yatralearn",
+  "domain": "yatralearn.com",
+  "industry": "E-commerce",
+  "employees": 18,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@yatralearn.com"
+   },
+   {
+    "name": "Aditya Chopra",
+    "title": "Sales Manager",
+    "email": "aditya.chopra@yatralearn.com"
+   },
+   {
+    "name": "Shreya Agarwal",
+    "title": "Engineering Manager",
+    "email": "shreya.agarwal@yatralearn.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7042 4459"
+ },
+ {
+  "name": "Vayuai",
+  "domain": "vayuai.com",
+  "industry": "Real Estate",
+  "employees": 21,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Isha Lim",
+    "title": "CEO & Co-founder",
+    "email": "isha.lim@vayuai.com"
+   },
+   {
+    "name": "Grace Kapoor",
+    "title": "CTO",
+    "email": "grace.kapoor@vayuai.com"
+   },
+   {
+    "name": "Marcus Lim",
+    "title": "VP Sales",
+    "email": "marcus.lim@vayuai.com"
+   },
+   {
+    "name": "Neha Walker",
+    "title": "Head of Revenue",
+    "email": "neha.walker@vayuai.com"
+   },
+   {
+    "name": "Manish Agarwal",
+    "title": "Head of Growth",
+    "email": "manish.agarwal@vayuai.com"
+   },
+   {
+    "name": "Nikhil Ahmed",
+    "title": "RevOps Lead",
+    "email": "nikhil.ahmed@vayuai.com"
+   },
+   {
+    "name": "Leo Novak",
+    "title": "Head of Product",
+    "email": "leo.novak@vayuai.com"
+   },
+   {
+    "name": "Isha Thakur",
+    "title": "Engineering Manager",
+    "email": "isha.thakur@vayuai.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Salesforce",
+   "Shopify",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion",
+   "leadership hire",
+   "partnership"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98070 05400"
+ },
+ {
+  "name": "Cognitcart",
+  "domain": "cognitcart.co",
+  "industry": "Media",
+  "employees": 409,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@cognitcart.co"
+   },
+   {
+    "name": "Varun Saxena",
+    "title": "Sales Manager",
+    "email": "varun.saxena@cognitcart.co"
+   }
+  ],
+  "emails_shown": [
+   "varun.saxena@cognitcart.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Segment",
+   "Shopify",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "funding",
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7049 3467"
+ },
+ {
+  "name": "Induslabs",
+  "domain": "induslabs.com",
+  "industry": "SaaS",
+  "employees": 105,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Nikhil Walker",
+    "title": "CEO & Co-founder",
+    "email": "nwalker@induslabs.com"
+   },
+   {
+    "name": "Aditya Ng",
+    "title": "CTO",
+    "email": "ang@induslabs.com"
+   },
+   {
+    "name": "Kriti Okafor",
+    "title": "VP Sales",
+    "email": "kokafor@induslabs.com"
+   },
+   {
+    "name": "Isha Pillai",
+    "title": "Head of Growth",
+    "email": "ish@induslabs.com"
+   }
+  ],
+  "emails_shown": [
+   "ang@induslabs.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Google Analytics"
+  ],
+  "signals": [
+   "expansion",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98050 05489"
+ },
+ {
+  "name": "Fyndlabs",
+  "domain": "fyndlabs.in",
+  "industry": "Real Estate",
+  "employees": 259,
+  "city": "Bengaluru",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Grace Lim",
+    "title": "CEO & Co-founder",
+    "email": "grace.lim@fyndlabs.in"
+   },
+   {
+    "name": "Manish Novak",
+    "title": "Head of Growth",
+    "email": "manish.novak@fyndlabs.in"
+   }
+  ],
+  "emails_shown": [
+   "grace.lim@fyndlabs.in",
+   "manish.novak@fyndlabs.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Intercom",
+   "Razorpay",
+   "Salesforce"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7057 9253"
+ },
+ {
+  "name": "Taracart",
+  "domain": "taracart.in",
+  "industry": "Fintech",
+  "employees": 129,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Nikhil Pillai",
+    "title": "CEO & Co-founder",
+    "email": "nik@taracart.in"
+   },
+   {
+    "name": "Leo Jain",
+    "title": "VP Sales",
+    "email": "ljain@taracart.in"
+   },
+   {
+    "name": "Manish Ng",
+    "title": "Head of Growth",
+    "email": "mng@taracart.in"
+   },
+   {
+    "name": "Daniel Bhatia",
+    "title": "Marketing Manager",
+    "email": "dbhatia@taracart.in"
+   }
+  ],
+  "emails_shown": [
+   "mng@taracart.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98043 06538"
+ },
+ {
+  "name": "Yatraflow",
+  "domain": "yatraflow.com",
+  "industry": "SaaS",
+  "employees": 136,
+  "city": "Dubai",
+  "country": "UAE",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@yatraflow.com"
+   },
+   {
+    "name": "Aditya Ng",
+    "title": "VP Sales",
+    "email": "aditya.ng@yatraflow.com"
+   },
+   {
+    "name": "Marcus Thakur",
+    "title": "Chief Operating Officer",
+    "email": "marcus.thakur@yatraflow.com"
+   },
+   {
+    "name": "Kriti Okafor",
+    "title": "Sales Manager",
+    "email": "kriti.okafor@yatraflow.com"
+   },
+   {
+    "name": "Hannah Kapoor",
+    "title": "Head of Product",
+    "email": "hannah.kapoor@yatraflow.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Segment"
+  ],
+  "signals": [
+   "funding"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7069 1087"
+ },
+ {
+  "name": "Pranago",
+  "domain": "pranago.co",
+  "industry": "HealthTech",
+  "employees": 82,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Rohan Dutta",
+    "title": "CEO & Co-founder",
+    "email": "r.dutta@pranago.co"
+   },
+   {
+    "name": "Nikhil Malhotra",
+    "title": "CTO",
+    "email": "n.malhotra@pranago.co"
+   },
+   {
+    "name": "Rohan Novak",
+    "title": "Head of Revenue",
+    "email": "r.novak@pranago.co"
+   },
+   {
+    "name": "Tanvi Hughes",
+    "title": "Sales Manager",
+    "email": "t.hughes@pranago.co"
+   },
+   {
+    "name": "Aditya Fernandes",
+    "title": "Engineering Manager",
+    "email": "a.fernandes@pranago.co"
+   }
+  ],
+  "emails_shown": [
+   "r.novak@pranago.co",
+   "a.fernandes@pranago.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Salesforce",
+   "Stripe"
+  ],
+  "signals": [
+   "leadership hire",
+   "partnership",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 525-4464"
+ },
+ {
+  "name": "Quillcloud",
+  "domain": "quillcloud.in",
+  "industry": "E-commerce",
+  "employees": 1820,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Daniel Hughes",
+    "title": "CEO & Co-founder",
+    "email": "daniel.hughes@quillcloud.in"
+   },
+   {
+    "name": "Zara Pillai",
+    "title": "CTO",
+    "email": "zara.pillai@quillcloud.in"
+   },
+   {
+    "name": "Aisha Agarwal",
+    "title": "Head of Revenue",
+    "email": "aisha.agarwal@quillcloud.in"
+   },
+   {
+    "name": "Daniel Pillai",
+    "title": "Head of Growth",
+    "email": "daniel.pillai@quillcloud.in"
+   },
+   {
+    "name": "Ritu Turner",
+    "title": "Sales Manager",
+    "email": "ritu.turner@quillcloud.in"
+   },
+   {
+    "name": "Chloe Mehta",
+    "title": "RevOps Lead",
+    "email": "chloe.mehta@quillcloud.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Stripe"
+  ],
+  "signals": [
+   "funding",
+   "leadership hire",
+   "partnership"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 546-0529"
+ },
+ {
+  "name": "Zestworks",
+  "domain": "zestworks.co",
+  "industry": "Logistics",
+  "employees": 42,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@zestworks.co"
+   },
+   {
+    "name": "Varun Walker",
+    "title": "Head of Revenue",
+    "email": "varun.walker@zestworks.co"
+   },
+   {
+    "name": "Jason Agarwal",
+    "title": "Chief Operating Officer",
+    "email": "jason.agarwal@zestworks.co"
+   },
+   {
+    "name": "Rohan Dutta",
+    "title": "Head of Product",
+    "email": "rohan.dutta@zestworks.co"
+   }
+  ],
+  "emails_shown": [
+   "varun.walker@zestworks.co",
+   "jason.agarwal@zestworks.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Salesforce",
+   "Stripe",
+   "WordPress",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 500-1761"
+ },
+ {
+  "name": "Nidhiai",
+  "domain": "nidhiai.io",
+  "industry": "Media",
+  "employees": 196,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Aditya Ng",
+    "title": "CEO & Co-founder",
+    "email": "aditya@nidhiai.io"
+   },
+   {
+    "name": "Tanvi Walker",
+    "title": "Head of Revenue",
+    "email": "tanvi1@nidhiai.io"
+   },
+   {
+    "name": "Ethan Thakur",
+    "title": "Sales Manager",
+    "email": "ethan@nidhiai.io"
+   },
+   {
+    "name": "Kriti Pillai",
+    "title": "RevOps Lead",
+    "email": "kriti@nidhiai.io"
+   },
+   {
+    "name": "Leo Foster",
+    "title": "Marketing Manager",
+    "email": "leo@nidhiai.io"
+   },
+   {
+    "name": "Shreya Pillai",
+    "title": "Finance Manager",
+    "email": "shreya@nidhiai.io"
+   }
+  ],
+  "emails_shown": [
+   "aditya@nidhiai.io",
+   "leo@nidhiai.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Razorpay",
+   "Stripe"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Business Development Manager",
+   "Sales Development Representative"
+  ],
+  "phone": "+44 20 7076 0626"
+ },
+ {
+  "name": "Zesthq",
+  "domain": "zesthq.com",
+  "industry": "EdTech",
+  "employees": 199,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Aditya Walker",
+    "title": "CEO & Co-founder",
+    "email": "aditya.walker@zesthq.com"
+   },
+   {
+    "name": "Jason Kapoor",
+    "title": "VP Sales",
+    "email": "jason.kapoor@zesthq.com"
+   },
+   {
+    "name": "Rachel Lim",
+    "title": "Head of Revenue",
+    "email": "rachel.lim@zesthq.com"
+   },
+   {
+    "name": "Siddharth Bhatia",
+    "title": "Head of Growth",
+    "email": "siddharth.bhatia@zesthq.com"
+   },
+   {
+    "name": "Ritu Agarwal",
+    "title": "Sales Manager",
+    "email": "ritu.a@zesthq.com"
+   }
+  ],
+  "emails_shown": [
+   "aditya.walker@zesthq.com",
+   "rachel.lim@zesthq.com",
+   "siddharth.bhatia@zesthq.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Intercom",
+   "Shopify"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98030 02629"
+ },
+ {
+  "name": "Lekhacloud",
+  "domain": "lekhacloud.com",
+  "industry": "Fintech",
+  "employees": 112,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first_last",
+  "people": [
+   {
+    "name": "Marcus Ng",
+    "title": "CEO & Co-founder",
+    "email": "marcus_ng@lekhacloud.com"
+   },
+   {
+    "name": "Pallavi Kapoor",
+    "title": "CTO",
+    "email": "pallavi_kapoor@lekhacloud.com"
+   },
+   {
+    "name": "Isha Ahmed",
+    "title": "Head of Growth",
+    "email": "isha_ahmed@lekhacloud.com"
+   },
+   {
+    "name": "Ethan Fernandes",
+    "title": "Sales Manager",
+    "email": "ethan_fernandes@lekhacloud.com"
+   },
+   {
+    "name": "Nikhil Ghosh",
+    "title": "Marketing Manager",
+    "email": "nikhil_ghosh@lekhacloud.com"
+   },
+   {
+    "name": "Varun Turner",
+    "title": "Head of Product",
+    "email": "varun_turner@lekhacloud.com"
+   },
+   {
+    "name": "Neha Thakur",
+    "title": "Finance Manager",
+    "email": "neha_thakur@lekhacloud.com"
+   }
+  ],
+  "emails_shown": [
+   "ethan_fernandes@lekhacloud.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment",
+   "Shopify",
+   "Stripe"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 508-8125"
+ },
+ {
+  "name": "Yatraai",
+  "domain": "yatraai.in",
+  "industry": "Real Estate",
+  "employees": 83,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Varun Mehta",
+    "title": "CEO & Co-founder",
+    "email": "vmehta@yatraai.in"
+   },
+   {
+    "name": "Varun Varma",
+    "title": "Head of Growth",
+    "email": "vvarma@yatraai.in"
+   },
+   {
+    "name": "Abhinav Walker",
+    "title": "Sales Manager",
+    "email": "awalker@yatraai.in"
+   },
+   {
+    "name": "Chloe Hughes",
+    "title": "Finance Manager",
+    "email": "chughes@yatraai.in"
+   }
+  ],
+  "emails_shown": [
+   "vmehta@yatraai.in",
+   "awalker@yatraai.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Salesforce"
+  ],
+  "signals": [
+   "expansion",
+   "funding"
+  ],
+  "sales_roles": [],
+  "phone": "+1 (415) 568-6004"
+ },
+ {
+  "name": "Dhruvai",
+  "domain": "dhruvai.io",
+  "industry": "E-commerce",
+  "employees": 67,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Shreya Varma",
+    "title": "CEO & Co-founder",
+    "email": "s.varma@dhruvai.io"
+   },
+   {
+    "name": "Nikhil Jain",
+    "title": "CTO",
+    "email": "n.jain@dhruvai.io"
+   },
+   {
+    "name": "Siddharth Foster",
+    "title": "VP Sales",
+    "email": "s.foster@dhruvai.io"
+   },
+   {
+    "name": "Aisha Chopra",
+    "title": "Chief Operating Officer",
+    "email": "a.chopra@dhruvai.io"
+   },
+   {
+    "name": "Daniel Thakur",
+    "title": "Head of Growth",
+    "email": "d.thakur@dhruvai.io"
+   },
+   {
+    "name": "Grace Ahmed",
+    "title": "Finance Manager",
+    "email": "g.ahmed@dhruvai.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Salesforce",
+   "Shopify",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98092 04335"
+ },
+ {
+  "name": "Bodhiflow",
+  "domain": "bodhiflow.in",
+  "industry": "Real Estate",
+  "employees": 44,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Kriti Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "kriti@bodhiflow.in"
+   },
+   {
+    "name": "Pallavi Fernandes",
+    "title": "CTO",
+    "email": "pallavi.f@bodhiflow.in"
+   },
+   {
+    "name": "Chloe Malhotra",
+    "title": "Chief Operating Officer",
+    "email": "chloe@bodhiflow.in"
+   },
+   {
+    "name": "Neha Fernandes",
+    "title": "Head of Growth",
+    "email": "neha@bodhiflow.in"
+   },
+   {
+    "name": "Aisha Malhotra",
+    "title": "Sales Manager",
+    "email": "aisha@bodhiflow.in"
+   },
+   {
+    "name": "Rachel Hughes",
+    "title": "Marketing Manager",
+    "email": "rachel@bodhiflow.in"
+   }
+  ],
+  "emails_shown": [
+   "neha@bodhiflow.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment",
+   "WordPress"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98054 07165"
+ },
+ {
+  "name": "Nidhipay",
+  "domain": "nidhipay.co",
+  "industry": "Fintech",
+  "employees": 118,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Rohan Foster",
+    "title": "CEO & Co-founder",
+    "email": "rohan.foster@nidhipay.co"
+   },
+   {
+    "name": "Siddharth Thakur",
+    "title": "CTO",
+    "email": "siddharth.thakur@nidhipay.co"
+   },
+   {
+    "name": "Neha Chopra",
+    "title": "VP Sales",
+    "email": "neha.chopra@nidhipay.co"
+   },
+   {
+    "name": "Varun Lim",
+    "title": "Finance Manager",
+    "email": "varun.lim@nidhipay.co"
+   },
+   {
+    "name": "Abhinav Pillai",
+    "title": "Engineering Manager",
+    "email": "abhinav.pillai@nidhipay.co"
+   }
+  ],
+  "emails_shown": [
+   "siddharth.thakur@nidhipay.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Intercom",
+   "Shopify",
+   "Stripe"
+  ],
+  "signals": [
+   "leadership hire",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Sales Development Representative"
+  ],
+  "phone": "+1 (415) 511-0975"
+ },
+ {
+  "name": "Lekhago",
+  "domain": "lekhago.io",
+  "industry": "HealthTech",
+  "employees": 13,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Aisha Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "aisha@lekhago.io"
+   },
+   {
+    "name": "Leo Ghosh",
+    "title": "Head of Growth",
+    "email": "leo@lekhago.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Customer Success Manager",
+   "Business Development Manager"
+  ],
+  "phone": "+91 98092 04547"
+ },
+ {
+  "name": "Ekamly",
+  "domain": "ekamly.com",
+  "industry": "SaaS",
+  "employees": 154,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Ethan Foster",
+    "title": "CEO & Co-founder",
+    "email": "foster.ethan@ekamly.com"
+   },
+   {
+    "name": "Jason Saxena",
+    "title": "CTO",
+    "email": "saxena.jason@ekamly.com"
+   },
+   {
+    "name": "Abhinav Saxena",
+    "title": "VP Sales",
+    "email": "saxena.abhinav@ekamly.com"
+   },
+   {
+    "name": "Leo Novak",
+    "title": "Head of Product",
+    "email": "novak.leo@ekamly.com"
+   }
+  ],
+  "emails_shown": [
+   "saxena.abhinav@ekamly.com",
+   "novak.leo@ekamly.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Segment"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 550-8760"
+ },
+ {
+  "name": "Setucloud",
+  "domain": "setucloud.com",
+  "industry": "Real Estate",
+  "employees": 273,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Kriti Thakur",
+    "title": "CEO & Co-founder",
+    "email": "thakur.kriti@setucloud.com"
+   },
+   {
+    "name": "Tanvi Hughes",
+    "title": "CTO",
+    "email": "hughes.tanvi@setucloud.com"
+   },
+   {
+    "name": "Pallavi Thakur",
+    "title": "Head of Revenue",
+    "email": "thakur.pallavi@setucloud.com"
+   },
+   {
+    "name": "Pallavi Okafor",
+    "title": "Chief Operating Officer",
+    "email": "pallavi.o@setucloud.com"
+   },
+   {
+    "name": "Siddharth Novak",
+    "title": "Head of Growth",
+    "email": "novak.siddharth@setucloud.com"
+   },
+   {
+    "name": "Gaurav Novak",
+    "title": "Sales Manager",
+    "email": "novak.gaurav@setucloud.com"
+   },
+   {
+    "name": "Neha Walker",
+    "title": "RevOps Lead",
+    "email": "walker.neha@setucloud.com"
+   },
+   {
+    "name": "Aisha Malhotra",
+    "title": "Head of Product",
+    "email": "malhotra.aisha@setucloud.com"
+   },
+   {
+    "name": "Jason Novak",
+    "title": "Engineering Manager",
+    "email": "novak.jason@setucloud.com"
+   }
+  ],
+  "emails_shown": [
+   "hughes.tanvi@setucloud.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Salesforce",
+   "Segment",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+1 (415) 510-4121"
+ },
+ {
+  "name": "Quillpay",
+  "domain": "quillpay.com",
+  "industry": "HealthTech",
+  "employees": 163,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@quillpay.com"
+   },
+   {
+    "name": "Gaurav Ghosh",
+    "title": "VP Sales",
+    "email": "gaurav.ghosh@quillpay.com"
+   }
+  ],
+  "emails_shown": [
+   "arjun.bhatia@quillpay.com",
+   "gaurav.ghosh@quillpay.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Shopify"
+  ],
+  "signals": [
+   "leadership hire",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Customer Success Manager",
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7028 9439"
+ },
+ {
+  "name": "Ojaspay",
+  "domain": "ojaspay.in",
+  "industry": "E-commerce",
+  "employees": 56,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Grace Fernandes",
+    "title": "CEO & Co-founder",
+    "email": "grace.fernandes@ojaspay.in"
+   },
+   {
+    "name": "Neha Varma",
+    "title": "VP Sales",
+    "email": "neha.varma@ojaspay.in"
+   },
+   {
+    "name": "Isha Foster",
+    "title": "Finance Manager",
+    "email": "isha.foster@ojaspay.in"
+   },
+   {
+    "name": "Pallavi Agarwal",
+    "title": "Engineering Manager",
+    "email": "pallavi.agarwal@ojaspay.in"
+   }
+  ],
+  "emails_shown": [
+   "isha.foster@ojaspay.in",
+   "pallavi.agarwal@ojaspay.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment"
+  ],
+  "signals": [
+   "funding"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98034 09574"
+ },
+ {
+  "name": "Tarahq",
+  "domain": "tarahq.in",
+  "industry": "SaaS",
+  "employees": 109,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Pallavi Okafor",
+    "title": "CEO & Co-founder",
+    "email": "pallavi.okafor@tarahq.in"
+   },
+   {
+    "name": "Aditya Dutta",
+    "title": "VP Sales",
+    "email": "aditya.dutta@tarahq.in"
+   },
+   {
+    "name": "Isha Malhotra",
+    "title": "Head of Growth",
+    "email": "isha.malhotra@tarahq.in"
+   },
+   {
+    "name": "Hannah Fernandes",
+    "title": "Finance Manager",
+    "email": "hannah.fernandes@tarahq.in"
+   }
+  ],
+  "emails_shown": [
+   "pallavi.okafor@tarahq.in",
+   "aditya.dutta@tarahq.in",
+   "hannah.fernandes@tarahq.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Salesforce",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Business Development Manager",
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98043 02587"
+ },
+ {
+  "name": "Lekhaai",
+  "domain": "lekhaai.co",
+  "industry": "Manufacturing",
+  "employees": 118,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Jason Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "jason.bhatia@lekhaai.co"
+   },
+   {
+    "name": "Ethan Hughes",
+    "title": "RevOps Lead",
+    "email": "ethan.hughes@lekhaai.co"
+   },
+   {
+    "name": "Marcus Novak",
+    "title": "Marketing Manager",
+    "email": "marcus.novak@lekhaai.co"
+   }
+  ],
+  "emails_shown": [
+   "jason.bhatia@lekhaai.co",
+   "marcus.novak@lekhaai.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Salesforce",
+   "Segment"
+  ],
+  "signals": [
+   "expansion"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Account Executive - Mid Market",
+   "Sales Development Representative"
+  ],
+  "phone": "+44 20 7073 3495"
+ },
+ {
+  "name": "Setulearn",
+  "domain": "setulearn.com",
+  "industry": "HealthTech",
+  "employees": 48,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@setulearn.com"
+   },
+   {
+    "name": "Chloe Brooks",
+    "title": "CTO",
+    "email": "chloe@setulearn.com"
+   },
+   {
+    "name": "Chloe Fernandes",
+    "title": "VP Sales",
+    "email": "chloe@setulearn.com"
+   },
+   {
+    "name": "Jason Saxena",
+    "title": "Chief Operating Officer",
+    "email": "jason@setulearn.com"
+   },
+   {
+    "name": "Neha Hughes",
+    "title": "Head of Product",
+    "email": "neha@setulearn.com"
+   },
+   {
+    "name": "Grace Saxena",
+    "title": "Engineering Manager",
+    "email": "grace@setulearn.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Salesforce"
+  ],
+  "signals": [
+   "funding"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98037 01231"
+ },
+ {
+  "name": "Pranahealth",
+  "domain": "pranahealth.co",
+  "industry": "HealthTech",
+  "employees": 225,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Nikhil Saxena",
+    "title": "CEO & Co-founder",
+    "email": "nikhil.saxena@pranahealth.co"
+   },
+   {
+    "name": "Siddharth Mehta",
+    "title": "RevOps Lead",
+    "email": "siddharth.mehta@pranahealth.co"
+   },
+   {
+    "name": "Tanvi Hughes",
+    "title": "Head of Product",
+    "email": "tanvi.h@pranahealth.co"
+   },
+   {
+    "name": "Aisha Ng",
+    "title": "Finance Manager",
+    "email": "aisha.ng@pranahealth.co"
+   }
+  ],
+  "emails_shown": [
+   "tanvi.h@pranahealth.co"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 523-7358"
+ },
+ {
+  "name": "Nidhicloud",
+  "domain": "nidhicloud.in",
+  "industry": "SaaS",
+  "employees": 661,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Manish Turner",
+    "title": "CEO & Co-founder",
+    "email": "manish.turner@nidhicloud.in"
+   },
+   {
+    "name": "Manish Novak",
+    "title": "Chief Operating Officer",
+    "email": "manish.novak@nidhicloud.in"
+   },
+   {
+    "name": "Isha Lim",
+    "title": "RevOps Lead",
+    "email": "isha.lim@nidhicloud.in"
+   },
+   {
+    "name": "Chloe Lim",
+    "title": "Head of Product",
+    "email": "chloe.lim@nidhicloud.in"
+   },
+   {
+    "name": "Ritu Dutta",
+    "title": "Finance Manager",
+    "email": "ritu.dutta@nidhicloud.in"
+   }
+  ],
+  "emails_shown": [
+   "manish.turner@nidhicloud.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "WordPress"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+44 20 7051 2152"
+ },
+ {
+  "name": "Setucart",
+  "domain": "setucart.io",
+  "industry": "Fintech",
+  "employees": 693,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@setucart.io"
+   },
+   {
+    "name": "Aisha Novak",
+    "title": "CTO",
+    "email": "aisha@setucart.io"
+   },
+   {
+    "name": "Abhinav Brooks",
+    "title": "VP Sales",
+    "email": "abhinav@setucart.io"
+   },
+   {
+    "name": "Rachel Kapoor",
+    "title": "Marketing Manager",
+    "email": "rachel@setucart.io"
+   },
+   {
+    "name": "Rohan Malhotra",
+    "title": "Finance Manager",
+    "email": "rohan@setucart.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Stripe",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+44 20 7080 1272"
+ },
+ {
+  "name": "Udaanhq",
+  "domain": "udaanhq.com",
+  "industry": "HealthTech",
+  "employees": 284,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "bhatia.arjun@udaanhq.com"
+   },
+   {
+    "name": "Jason Jain",
+    "title": "Chief Operating Officer",
+    "email": "jain.jason@udaanhq.com"
+   },
+   {
+    "name": "Isha Varma",
+    "title": "Sales Manager",
+    "email": "varma.isha@udaanhq.com"
+   }
+  ],
+  "emails_shown": [
+   "bhatia.arjun@udaanhq.com",
+   "jain.jason@udaanhq.com",
+   "varma.isha@udaanhq.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Razorpay",
+   "Shopify"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98070 04797"
+ },
+ {
+  "name": "Cognitlearn",
+  "domain": "cognitlearn.co",
+  "industry": "Manufacturing",
+  "employees": 106,
+  "city": "Dubai",
+  "country": "UAE",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjunbhatia@cognitlearn.co"
+   },
+   {
+    "name": "Varun Turner",
+    "title": "CTO",
+    "email": "varunturner@cognitlearn.co"
+   },
+   {
+    "name": "Grace Agarwal",
+    "title": "Head of Growth",
+    "email": "graceagarwal@cognitlearn.co"
+   },
+   {
+    "name": "Gaurav Ahmed",
+    "title": "Marketing Manager",
+    "email": "gauravahmed@cognitlearn.co"
+   },
+   {
+    "name": "Shreya Ng",
+    "title": "Finance Manager",
+    "email": "shreyang@cognitlearn.co"
+   }
+  ],
+  "emails_shown": [
+   "varunturner@cognitlearn.co",
+   "graceagarwal@cognitlearn.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Razorpay",
+   "Salesforce",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 561-4387"
+ },
+ {
+  "name": "Tarahealth",
+  "domain": "tarahealth.in",
+  "industry": "Media",
+  "employees": 477,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "firstl",
+  "people": [
+   {
+    "name": "Leo Varma",
+    "title": "CEO & Co-founder",
+    "email": "leov@tarahealth.in"
+   },
+   {
+    "name": "Neha Jain",
+    "title": "CTO",
+    "email": "nehaj@tarahealth.in"
+   },
+   {
+    "name": "Aditya Ghosh",
+    "title": "Head of Revenue",
+    "email": "aditya8@tarahealth.in"
+   },
+   {
+    "name": "Daniel Chopra",
+    "title": "Sales Manager",
+    "email": "danielc@tarahealth.in"
+   }
+  ],
+  "emails_shown": [
+   "danielc@tarahealth.in"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": false,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Shopify",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 543-2088"
+ },
+ {
+  "name": "Quillhq",
+  "domain": "quillhq.com",
+  "industry": "EdTech",
+  "employees": 200,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Neha Walker",
+    "title": "CEO & Co-founder",
+    "email": "neha.walker@quillhq.com"
+   },
+   {
+    "name": "Isha Bhatia",
+    "title": "CTO",
+    "email": "isha.bhatia@quillhq.com"
+   },
+   {
+    "name": "Kriti Mehta",
+    "title": "VP Sales",
+    "email": "kriti.mehta@quillhq.com"
+   },
+   {
+    "name": "Pallavi Chopra",
+    "title": "Head of Growth",
+    "email": "pallavi.chopra@quillhq.com"
+   },
+   {
+    "name": "Hannah Ghosh",
+    "title": "Sales Manager",
+    "email": "hannah.ghosh@quillhq.com"
+   },
+   {
+    "name": "Rohan Hughes",
+    "title": "Head of Product",
+    "email": "rohan.hughes@quillhq.com"
+   },
+   {
+    "name": "Hannah Foster",
+    "title": "Engineering Manager",
+    "email": "hannah.foster@quillhq.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7057 8259"
+ },
+ {
+  "name": "Yatracloud",
+  "domain": "yatracloud.co",
+  "industry": "SaaS",
+  "employees": 32,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjunbhatia@yatracloud.co"
+   },
+   {
+    "name": "Manish Lim",
+    "title": "Head of Revenue",
+    "email": "man@yatracloud.co"
+   },
+   {
+    "name": "Ritu Saxena",
+    "title": "Chief Operating Officer",
+    "email": "ritusaxena@yatracloud.co"
+   },
+   {
+    "name": "Varun Ng",
+    "title": "Marketing Manager",
+    "email": "varunng@yatracloud.co"
+   },
+   {
+    "name": "Varun Novak",
+    "title": "Head of Product",
+    "email": "varunnovak@yatracloud.co"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Shopify"
+  ],
+  "signals": [
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 584-9570"
+ },
+ {
+  "name": "Gatipay",
+  "domain": "gatipay.com",
+  "industry": "EdTech",
+  "employees": 47,
+  "city": "Dubai",
+  "country": "UAE",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@gatipay.com"
+   },
+   {
+    "name": "Shreya Saxena",
+    "title": "CTO",
+    "email": "shreya.saxena@gatipay.com"
+   }
+  ],
+  "emails_shown": [
+   "arjun.bhatia@gatipay.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 596-8992"
+ },
+ {
+  "name": "Taracloud",
+  "domain": "taracloud.in",
+  "industry": "Fintech",
+  "employees": 87,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@taracloud.in"
+   },
+   {
+    "name": "Tanvi Chopra",
+    "title": "CTO",
+    "email": "tan@taracloud.in"
+   },
+   {
+    "name": "Pallavi Thakur",
+    "title": "Head of Growth",
+    "email": "pallavi.thakur@taracloud.in"
+   },
+   {
+    "name": "Manish Pillai",
+    "title": "Sales Manager",
+    "email": "manish.pillai@taracloud.in"
+   },
+   {
+    "name": "Hannah Saxena",
+    "title": "Engineering Manager",
+    "email": "hannah.saxena@taracloud.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Razorpay"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7049 7094"
+ },
+ {
+  "name": "Ojascart",
+  "domain": "ojascart.in",
+  "industry": "E-commerce",
+  "employees": 98,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "a.bhatia@ojascart.in"
+   },
+   {
+    "name": "Daniel Jain",
+    "title": "CTO",
+    "email": "d.jain@ojascart.in"
+   },
+   {
+    "name": "Shreya Lim",
+    "title": "VP Sales",
+    "email": "s.lim@ojascart.in"
+   },
+   {
+    "name": "Pallavi Malhotra",
+    "title": "Sales Manager",
+    "email": "p.malhotra@ojascart.in"
+   },
+   {
+    "name": "Marcus Foster",
+    "title": "Marketing Manager",
+    "email": "m.foster@ojascart.in"
+   },
+   {
+    "name": "Marcus Ghosh",
+    "title": "Head of Product",
+    "email": "m.ghosh@ojascart.in"
+   },
+   {
+    "name": "Ritu Lim",
+    "title": "Engineering Manager",
+    "email": "r.lim@ojascart.in"
+   }
+  ],
+  "emails_shown": [
+   "s.lim@ojascart.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "WordPress"
+  ],
+  "signals": [
+   "expansion",
+   "funding"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative"
+  ],
+  "phone": "+1 (415) 526-6274"
+ },
+ {
+  "name": "Cognitly",
+  "domain": "cognitly.com",
+  "industry": "E-commerce",
+  "employees": 241,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "firstl",
+  "people": [
+   {
+    "name": "Isha Hughes",
+    "title": "CEO & Co-founder",
+    "email": "ishah@cognitly.com"
+   },
+   {
+    "name": "Ethan Okafor",
+    "title": "CTO",
+    "email": "ethano@cognitly.com"
+   },
+   {
+    "name": "Chloe Ng",
+    "title": "Head of Revenue",
+    "email": "chloen@cognitly.com"
+   },
+   {
+    "name": "Daniel Saxena",
+    "title": "Head of Growth",
+    "email": "daniels@cognitly.com"
+   },
+   {
+    "name": "Tanvi Brooks",
+    "title": "RevOps Lead",
+    "email": "tanvib@cognitly.com"
+   }
+  ],
+  "emails_shown": [
+   "chloen@cognitly.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Google Analytics",
+   "Razorpay",
+   "Salesforce",
+   "Segment"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 521-2218"
+ },
+ {
+  "name": "Pranaai",
+  "domain": "pranaai.com",
+  "industry": "Real Estate",
+  "employees": 69,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Manish Kapoor",
+    "title": "CEO & Co-founder",
+    "email": "manish.kapoor@pranaai.com"
+   },
+   {
+    "name": "Rohan Lim",
+    "title": "CTO",
+    "email": "rohan.lim@pranaai.com"
+   },
+   {
+    "name": "Tanvi Jain",
+    "title": "VP Sales",
+    "email": "tanvi.jain@pranaai.com"
+   },
+   {
+    "name": "Leo Agarwal",
+    "title": "Head of Revenue",
+    "email": "leo.agarwal@pranaai.com"
+   },
+   {
+    "name": "Zara Turner",
+    "title": "Chief Operating Officer",
+    "email": "zara.turner@pranaai.com"
+   },
+   {
+    "name": "Leo Pillai",
+    "title": "Engineering Manager",
+    "email": "leo.pillai@pranaai.com"
+   }
+  ],
+  "emails_shown": [
+   "manish.kapoor@pranaai.com",
+   "leo.agarwal@pranaai.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7033 0245"
+ },
+ {
+  "name": "Hiralabs",
+  "domain": "hiralabs.io",
+  "industry": "Logistics",
+  "employees": 268,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@hiralabs.io"
+   },
+   {
+    "name": "Pallavi Turner",
+    "title": "Sales Manager",
+    "email": "pallavi.turner@hiralabs.io"
+   },
+   {
+    "name": "Hannah Hughes",
+    "title": "RevOps Lead",
+    "email": "han@hiralabs.io"
+   },
+   {
+    "name": "Chloe Fernandes",
+    "title": "Marketing Manager",
+    "email": "chloe.fernandes@hiralabs.io"
+   }
+  ],
+  "emails_shown": [
+   "arjun.bhatia@hiralabs.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Shopify",
+   "Stripe",
+   "WordPress"
+  ],
+  "signals": [
+   "funding",
+   "leadership hire",
+   "partnership"
+  ],
+  "sales_roles": [
+   "Business Development Manager",
+   "Customer Success Manager"
+  ],
+  "phone": "+1 (415) 542-3649"
+ },
+ {
+  "name": "Pranacloud",
+  "domain": "pranacloud.com",
+  "industry": "Media",
+  "employees": 125,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Ritu Walker",
+    "title": "CEO & Co-founder",
+    "email": "walker.ritu@pranacloud.com"
+   },
+   {
+    "name": "Kriti Fernandes",
+    "title": "Head of Growth",
+    "email": "fernandes.kriti@pranacloud.com"
+   },
+   {
+    "name": "Gaurav Ahmed",
+    "title": "Marketing Manager",
+    "email": "ahmed.gaurav@pranacloud.com"
+   },
+   {
+    "name": "Siddharth Lim",
+    "title": "Finance Manager",
+    "email": "lim.siddharth@pranacloud.com"
+   }
+  ],
+  "emails_shown": [
+   "lim.siddharth@pranacloud.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Stripe"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Sales Development Representative"
+  ],
+  "phone": "+1 (415) 521-1206"
+ },
+ {
+  "name": "Setuai",
+  "domain": "setuai.in",
+  "industry": "Manufacturing",
+  "employees": 143,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "firstl",
+  "people": [
+   {
+    "name": "Ritu Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "ritub@setuai.in"
+   },
+   {
+    "name": "Leo Dutta",
+    "title": "Head of Growth",
+    "email": "leod@setuai.in"
+   },
+   {
+    "name": "Leo Varma",
+    "title": "Sales Manager",
+    "email": "leov@setuai.in"
+   },
+   {
+    "name": "Jason Walker",
+    "title": "Marketing Manager",
+    "email": "jasonw@setuai.in"
+   }
+  ],
+  "emails_shown": [
+   "ritub@setuai.in",
+   "leod@setuai.in",
+   "leov@setuai.in"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": false,
+  "tech": [
+   "Intercom",
+   "Razorpay",
+   "Segment",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7014 4754"
+ },
+ {
+  "name": "Ekamai",
+  "domain": "ekamai.com",
+  "industry": "EdTech",
+  "employees": 1011,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "a.bhatia@ekamai.com"
+   },
+   {
+    "name": "Grace Kapoor",
+    "title": "CTO",
+    "email": "g.kapoor@ekamai.com"
+   },
+   {
+    "name": "Grace Thakur",
+    "title": "Head of Growth",
+    "email": "g.thakur@ekamai.com"
+   },
+   {
+    "name": "Rohan Pillai",
+    "title": "Finance Manager",
+    "email": "r.pillai@ekamai.com"
+   },
+   {
+    "name": "Nikhil Walker",
+    "title": "Engineering Manager",
+    "email": "n.walker@ekamai.com"
+   }
+  ],
+  "emails_shown": [
+   "a.bhatia@ekamai.com",
+   "g.thakur@ekamai.com",
+   "r.pillai@ekamai.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Account Executive - Mid Market",
+   "Sales Development Representative"
+  ],
+  "phone": "+1 (415) 555-5127"
+ },
+ {
+  "name": "Yatraworks",
+  "domain": "yatraworks.com",
+  "industry": "Manufacturing",
+  "employees": 333,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Gaurav Foster",
+    "title": "CEO & Co-founder",
+    "email": "gauravfoster@yatraworks.com"
+   },
+   {
+    "name": "Marcus Okafor",
+    "title": "CTO",
+    "email": "marcusokafor@yatraworks.com"
+   },
+   {
+    "name": "Aisha Chopra",
+    "title": "VP Sales",
+    "email": "aishachopra@yatraworks.com"
+   },
+   {
+    "name": "Shreya Ng",
+    "title": "Head of Revenue",
+    "email": "shreyang@yatraworks.com"
+   },
+   {
+    "name": "Zara Dutta",
+    "title": "Sales Manager",
+    "email": "zaradutta@yatraworks.com"
+   },
+   {
+    "name": "Hannah Ghosh",
+    "title": "RevOps Lead",
+    "email": "hannahghosh@yatraworks.com"
+   }
+  ],
+  "emails_shown": [
+   "hannahghosh@yatraworks.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Razorpay",
+   "Stripe"
+  ],
+  "signals": [
+   "funding"
+  ],
+  "sales_roles": [
+   "Business Development Manager",
+   "Customer Success Manager"
+  ],
+  "phone": "+1 (415) 515-8782"
+ },
+ {
+  "name": "Hiralearn",
+  "domain": "hiralearn.co",
+  "industry": "EdTech",
+  "employees": 175,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@hiralearn.co"
+   },
+   {
+    "name": "Aditya Fernandes",
+    "title": "Sales Manager",
+    "email": "aditya@hiralearn.co"
+   },
+   {
+    "name": "Leo Malhotra",
+    "title": "Marketing Manager",
+    "email": "leo@hiralearn.co"
+   }
+  ],
+  "emails_shown": [
+   "arjun@hiralearn.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "WordPress"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7054 9201"
+ },
+ {
+  "name": "Yatrahealth",
+  "domain": "yatrahealth.com",
+  "industry": "Media",
+  "employees": 168,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "abhatia@yatrahealth.com"
+   },
+   {
+    "name": "Rohan Walker",
+    "title": "Marketing Manager",
+    "email": "rwalker@yatrahealth.com"
+   }
+  ],
+  "emails_shown": [
+   "abhatia@yatrahealth.com",
+   "rwalker@yatrahealth.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": false,
+  "tech": [
+   "Segment",
+   "Stripe",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7076 3101"
+ },
+ {
+  "name": "Jivaflow",
+  "domain": "jivaflow.com",
+  "industry": "HealthTech",
+  "employees": 55,
+  "city": "Gurugram",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Tanvi Agarwal",
+    "title": "CEO & Co-founder",
+    "email": "tanvi.agarwal@jivaflow.com"
+   },
+   {
+    "name": "Hannah Pillai",
+    "title": "CTO",
+    "email": "hannah.pillai@jivaflow.com"
+   },
+   {
+    "name": "Grace Chopra",
+    "title": "VP Sales",
+    "email": "grace.chopra@jivaflow.com"
+   },
+   {
+    "name": "Shreya Kapoor",
+    "title": "Head of Revenue",
+    "email": "shreya.kapoor@jivaflow.com"
+   },
+   {
+    "name": "Hannah Kapoor",
+    "title": "Chief Operating Officer",
+    "email": "hannah.kapoor@jivaflow.com"
+   },
+   {
+    "name": "Ethan Varma",
+    "title": "Head of Growth",
+    "email": "eth@jivaflow.com"
+   },
+   {
+    "name": "Ritu Fernandes",
+    "title": "Head of Product",
+    "email": "ritu.fernandes@jivaflow.com"
+   }
+  ],
+  "emails_shown": [
+   "grace.chopra@jivaflow.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Stripe",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "leadership hire"
+  ],
+  "sales_roles": [
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98000 03427"
+ },
+ {
+  "name": "Kalppay",
+  "domain": "kalppay.io",
+  "industry": "E-commerce",
+  "employees": 44,
+  "city": "Bengaluru",
+  "country": "India",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Ritu Thakur",
+    "title": "CEO & Co-founder",
+    "email": "thakur.ritu@kalppay.io"
+   },
+   {
+    "name": "Aisha Dutta",
+    "title": "VP Sales",
+    "email": "aisha5@kalppay.io"
+   },
+   {
+    "name": "Kriti Fernandes",
+    "title": "Head of Growth",
+    "email": "fernandes.kriti@kalppay.io"
+   },
+   {
+    "name": "Daniel Chopra",
+    "title": "Marketing Manager",
+    "email": "chopra.daniel@kalppay.io"
+   }
+  ],
+  "emails_shown": [
+   "thakur.ritu@kalppay.io",
+   "aisha5@kalppay.io",
+   "chopra.daniel@kalppay.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment"
+  ],
+  "signals": [
+   "funding",
+   "leadership hire",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98006 04698"
+ },
+ {
+  "name": "Gatiflow",
+  "domain": "gatiflow.co",
+  "industry": "SaaS",
+  "employees": 99,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "first_last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun_bhatia@gatiflow.co"
+   },
+   {
+    "name": "Gaurav Dutta",
+    "title": "VP Sales",
+    "email": "gaurav_dutta@gatiflow.co"
+   },
+   {
+    "name": "Aisha Pillai",
+    "title": "Head of Revenue",
+    "email": "aisha_pillai@gatiflow.co"
+   },
+   {
+    "name": "Ritu Walker",
+    "title": "Chief Operating Officer",
+    "email": "ritu_walker@gatiflow.co"
+   },
+   {
+    "name": "Ritu Bhatia",
+    "title": "Sales Manager",
+    "email": "ritu_bhatia@gatiflow.co"
+   },
+   {
+    "name": "Abhinav Ng",
+    "title": "RevOps Lead",
+    "email": "abhinav_ng@gatiflow.co"
+   },
+   {
+    "name": "Ethan Thakur",
+    "title": "Engineering Manager",
+    "email": "ethan_thakur@gatiflow.co"
+   }
+  ],
+  "emails_shown": [
+   "ritu_walker@gatiflow.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "WordPress"
+  ],
+  "signals": [
+   "expansion",
+   "funding"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98031 02487"
+ },
+ {
+  "name": "Rasaai",
+  "domain": "rasaai.co",
+  "industry": "Fintech",
+  "employees": 82,
+  "city": "Austin",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Marcus Pillai",
+    "title": "CEO & Co-founder",
+    "email": "marcus.pillai@rasaai.co"
+   },
+   {
+    "name": "Varun Agarwal",
+    "title": "VP Sales",
+    "email": "varun.agarwal@rasaai.co"
+   },
+   {
+    "name": "Leo Agarwal",
+    "title": "Sales Manager",
+    "email": "leo.agarwal@rasaai.co"
+   },
+   {
+    "name": "Gaurav Varma",
+    "title": "Engineering Manager",
+    "email": "gaurav.varma@rasaai.co"
+   }
+  ],
+  "emails_shown": [
+   "varun.agarwal@rasaai.co",
+   "leo.agarwal@rasaai.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Shopify",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98062 08184"
+ },
+ {
+  "name": "Zestly",
+  "domain": "zestly.com",
+  "industry": "Logistics",
+  "employees": 1865,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Grace Dutta",
+    "title": "CEO & Co-founder",
+    "email": "gra@zestly.com"
+   },
+   {
+    "name": "Neha Hughes",
+    "title": "CTO",
+    "email": "neha.hughes@zestly.com"
+   },
+   {
+    "name": "Aisha Mehta",
+    "title": "VP Sales",
+    "email": "aisha.mehta@zestly.com"
+   },
+   {
+    "name": "Siddharth Fernandes",
+    "title": "Head of Revenue",
+    "email": "siddharth.fernandes@zestly.com"
+   },
+   {
+    "name": "Aisha Turner",
+    "title": "Head of Growth",
+    "email": "aisha.turner@zestly.com"
+   },
+   {
+    "name": "Nikhil Okafor",
+    "title": "Head of Product",
+    "email": "nikhil.okafor@zestly.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Salesforce",
+   "Segment",
+   "Shopify"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7028 6374"
+ },
+ {
+  "name": "Dhruvflow",
+  "domain": "dhruvflow.in",
+  "industry": "SaaS",
+  "employees": 58,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Daniel Foster",
+    "title": "CEO & Co-founder",
+    "email": "daniel.foster@dhruvflow.in"
+   },
+   {
+    "name": "Zara Saxena",
+    "title": "VP Sales",
+    "email": "zara.saxena@dhruvflow.in"
+   },
+   {
+    "name": "Daniel Walker",
+    "title": "Head of Revenue",
+    "email": "daniel.walker@dhruvflow.in"
+   },
+   {
+    "name": "Aditya Turner",
+    "title": "Chief Operating Officer",
+    "email": "aditya.turner@dhruvflow.in"
+   },
+   {
+    "name": "Abhinav Dutta",
+    "title": "Sales Manager",
+    "email": "abhinav.dutta@dhruvflow.in"
+   },
+   {
+    "name": "Ritu Varma",
+    "title": "RevOps Lead",
+    "email": "ritu.varma@dhruvflow.in"
+   },
+   {
+    "name": "Marcus Novak",
+    "title": "Marketing Manager",
+    "email": "marcus.novak@dhruvflow.in"
+   }
+  ],
+  "emails_shown": [
+   "aditya.turner@dhruvflow.in",
+   "ritu.varma@dhruvflow.in"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": false,
+  "tech": [
+   "Google Analytics"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 549-6938"
+ },
+ {
+  "name": "Nidhilearn",
+  "domain": "nidhilearn.io",
+  "industry": "Fintech",
+  "employees": 283,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Jason Ng",
+    "title": "CEO & Co-founder",
+    "email": "jason@nidhilearn.io"
+   }
+  ],
+  "emails_shown": [
+   "jason@nidhilearn.io"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Razorpay"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98000 02925"
+ },
+ {
+  "name": "Jivaai",
+  "domain": "jivaai.co",
+  "industry": "EdTech",
+  "employees": 323,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Shreya Chopra",
+    "title": "CEO & Co-founder",
+    "email": "shreya@jivaai.co"
+   },
+   {
+    "name": "Ethan Fernandes",
+    "title": "Sales Manager",
+    "email": "eth@jivaai.co"
+   },
+   {
+    "name": "Daniel Varma",
+    "title": "Marketing Manager",
+    "email": "daniel@jivaai.co"
+   }
+  ],
+  "emails_shown": [
+   "shreya@jivaai.co",
+   "eth@jivaai.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Razorpay",
+   "Shopify"
+  ],
+  "signals": [
+   "expansion"
+  ],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 588-1749"
+ },
+ {
+  "name": "Ojaslearn",
+  "domain": "ojaslearn.in",
+  "industry": "Media",
+  "employees": 61,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Ritu Dutta",
+    "title": "CEO & Co-founder",
+    "email": "ritu.dutta@ojaslearn.in"
+   },
+   {
+    "name": "Hannah Ng",
+    "title": "VP Sales",
+    "email": "hannah.ng@ojaslearn.in"
+   },
+   {
+    "name": "Varun Varma",
+    "title": "Chief Operating Officer",
+    "email": "varun.varma@ojaslearn.in"
+   },
+   {
+    "name": "Aditya Novak",
+    "title": "Head of Growth",
+    "email": "aditya.novak@ojaslearn.in"
+   },
+   {
+    "name": "Hannah Brooks",
+    "title": "Marketing Manager",
+    "email": "hannah.brooks@ojaslearn.in"
+   }
+  ],
+  "emails_shown": [
+   "hannah.ng@ojaslearn.in",
+   "varun.varma@ojaslearn.in",
+   "hannah.brooks@ojaslearn.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Razorpay",
+   "Segment",
+   "Stripe",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative"
+  ],
+  "phone": "+1 (415) 538-5527"
+ },
+ {
+  "name": "Mitrapay",
+  "domain": "mitrapay.in",
+  "industry": "Manufacturing",
+  "employees": 140,
+  "city": "Bengaluru",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Leo Novak",
+    "title": "CEO & Co-founder",
+    "email": "lnovak@mitrapay.in"
+   },
+   {
+    "name": "Abhinav Turner",
+    "title": "CTO",
+    "email": "aturner@mitrapay.in"
+   },
+   {
+    "name": "Rachel Saxena",
+    "title": "Head of Revenue",
+    "email": "rsaxena@mitrapay.in"
+   },
+   {
+    "name": "Siddharth Dutta",
+    "title": "Sales Manager",
+    "email": "sdutta@mitrapay.in"
+   },
+   {
+    "name": "Nikhil Lim",
+    "title": "Engineering Manager",
+    "email": "nlim@mitrapay.in"
+   }
+  ],
+  "emails_shown": [
+   "aturner@mitrapay.in",
+   "rsaxena@mitrapay.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Salesforce"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98063 07942"
+ },
+ {
+  "name": "Kalplabs",
+  "domain": "kalplabs.in",
+  "industry": "SaaS",
+  "employees": 46,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Isha Ahmed",
+    "title": "CEO & Co-founder",
+    "email": "iahmed@kalplabs.in"
+   },
+   {
+    "name": "Marcus Foster",
+    "title": "Sales Manager",
+    "email": "marcus2@kalplabs.in"
+   },
+   {
+    "name": "Abhinav Jain",
+    "title": "Marketing Manager",
+    "email": "ajain@kalplabs.in"
+   },
+   {
+    "name": "Chloe Okafor",
+    "title": "Head of Product",
+    "email": "cokafor@kalplabs.in"
+   },
+   {
+    "name": "Ritu Mehta",
+    "title": "Engineering Manager",
+    "email": "rmehta@kalplabs.in"
+   }
+  ],
+  "emails_shown": [
+   "marcus2@kalplabs.in",
+   "rmehta@kalplabs.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98060 01567"
+ },
+ {
+  "name": "Taraflow",
+  "domain": "taraflow.io",
+  "industry": "E-commerce",
+  "employees": 69,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Grace Chopra",
+    "title": "CEO & Co-founder",
+    "email": "grace@taraflow.io"
+   },
+   {
+    "name": "Ritu Mehta",
+    "title": "CTO",
+    "email": "ritu@taraflow.io"
+   },
+   {
+    "name": "Aditya Ng",
+    "title": "RevOps Lead",
+    "email": "aditya@taraflow.io"
+   },
+   {
+    "name": "Chloe Ng",
+    "title": "Finance Manager",
+    "email": "chloe@taraflow.io"
+   }
+  ],
+  "emails_shown": [
+   "ritu@taraflow.io",
+   "aditya@taraflow.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Segment",
+   "Stripe",
+   "WordPress",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7030 3899"
+ },
+ {
+  "name": "Gatigo",
+  "domain": "gatigo.in",
+  "industry": "Manufacturing",
+  "employees": 78,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Zara Pillai",
+    "title": "CEO & Co-founder",
+    "email": "zpillai@gatigo.in"
+   },
+   {
+    "name": "Kriti Hughes",
+    "title": "CTO",
+    "email": "khughes@gatigo.in"
+   },
+   {
+    "name": "Ritu Lim",
+    "title": "Sales Manager",
+    "email": "rlim@gatigo.in"
+   },
+   {
+    "name": "Nikhil Ghosh",
+    "title": "Marketing Manager",
+    "email": "nikhil5@gatigo.in"
+   },
+   {
+    "name": "Leo Brooks",
+    "title": "Head of Product",
+    "email": "lbrooks@gatigo.in"
+   },
+   {
+    "name": "Manish Agarwal",
+    "title": "Engineering Manager",
+    "email": "magarwal@gatigo.in"
+   }
+  ],
+  "emails_shown": [
+   "zpillai@gatigo.in",
+   "lbrooks@gatigo.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Google Analytics",
+   "Stripe",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Sales Development Representative",
+   "Customer Success Manager"
+  ],
+  "phone": "+44 20 7087 5428"
+ },
+ {
+  "name": "Zesthealth",
+  "domain": "zesthealth.co",
+  "industry": "Logistics",
+  "employees": 149,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "abhatia@zesthealth.co"
+   },
+   {
+    "name": "Siddharth Foster",
+    "title": "CTO",
+    "email": "sfoster@zesthealth.co"
+   },
+   {
+    "name": "Marcus Thakur",
+    "title": "Head of Revenue",
+    "email": "mthakur@zesthealth.co"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Stripe"
+  ],
+  "signals": [
+   "funding",
+   "leadership hire",
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98020 02468"
+ },
+ {
+  "name": "Mitrahq",
+  "domain": "mitrahq.in",
+  "industry": "HealthTech",
+  "employees": 149,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@mitrahq.in"
+   },
+   {
+    "name": "Chloe Jain",
+    "title": "Sales Manager",
+    "email": "chloe.jain@mitrahq.in"
+   },
+   {
+    "name": "Rachel Foster",
+    "title": "Marketing Manager",
+    "email": "rachel.foster@mitrahq.in"
+   },
+   {
+    "name": "Kriti Fernandes",
+    "title": "Engineering Manager",
+    "email": "kriti.fernandes@mitrahq.in"
+   }
+  ],
+  "emails_shown": [
+   "arjun.bhatia@mitrahq.in",
+   "rachel.foster@mitrahq.in",
+   "kriti.fernandes@mitrahq.in"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "WordPress"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7032 8456"
+ },
+ {
+  "name": "Taralearn",
+  "domain": "taralearn.in",
+  "industry": "EdTech",
+  "employees": 110,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "abhatia@taralearn.in"
+   },
+   {
+    "name": "Aisha Ahmed",
+    "title": "Sales Manager",
+    "email": "aahmed@taralearn.in"
+   },
+   {
+    "name": "Ritu Jain",
+    "title": "Head of Product",
+    "email": "rjain@taralearn.in"
+   }
+  ],
+  "emails_shown": [
+   "aahmed@taralearn.in",
+   "rjain@taralearn.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Segment",
+   "Shopify"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 585-8058"
+ },
+ {
+  "name": "Indushealth",
+  "domain": "indushealth.io",
+  "industry": "SaaS",
+  "employees": 58,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Grace Thakur",
+    "title": "CEO & Co-founder",
+    "email": "grace.thakur@indushealth.io"
+   },
+   {
+    "name": "Jason Turner",
+    "title": "CTO",
+    "email": "jason.turner@indushealth.io"
+   },
+   {
+    "name": "Siddharth Fernandes",
+    "title": "Head of Revenue",
+    "email": "siddharth.fernandes@indushealth.io"
+   },
+   {
+    "name": "Nikhil Agarwal",
+    "title": "Sales Manager",
+    "email": "nikhil.agarwal@indushealth.io"
+   },
+   {
+    "name": "Aisha Dutta",
+    "title": "Marketing Manager",
+    "email": "aisha.dutta@indushealth.io"
+   },
+   {
+    "name": "Tanvi Ng",
+    "title": "Head of Product",
+    "email": "tanvi.ng@indushealth.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "WordPress"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7067 0570"
+ },
+ {
+  "name": "Taralabs",
+  "domain": "taralabs.co",
+  "industry": "SaaS",
+  "employees": 111,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Gaurav Brooks",
+    "title": "CEO & Co-founder",
+    "email": "gaurav.brooks@taralabs.co"
+   },
+   {
+    "name": "Grace Kapoor",
+    "title": "Head of Revenue",
+    "email": "grace.kapoor@taralabs.co"
+   },
+   {
+    "name": "Ethan Okafor",
+    "title": "Head of Growth",
+    "email": "ethan.okafor@taralabs.co"
+   },
+   {
+    "name": "Abhinav Novak",
+    "title": "Finance Manager",
+    "email": "abhinav.novak@taralabs.co"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Intercom",
+   "Razorpay",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7065 5810"
+ },
+ {
+  "name": "Udaanly",
+  "domain": "udaanly.co",
+  "industry": "EdTech",
+  "employees": 209,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@udaanly.co"
+   },
+   {
+    "name": "Zara Hughes",
+    "title": "Head of Revenue",
+    "email": "zara@udaanly.co"
+   },
+   {
+    "name": "Nikhil Foster",
+    "title": "Marketing Manager",
+    "email": "nikhil@udaanly.co"
+   },
+   {
+    "name": "Kriti Foster",
+    "title": "Finance Manager",
+    "email": "kriti7@udaanly.co"
+   }
+  ],
+  "emails_shown": [
+   "zara@udaanly.co",
+   "kriti7@udaanly.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "HubSpot",
+   "Intercom",
+   "Segment",
+   "Stripe"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+44 20 7067 3901"
+ },
+ {
+  "name": "Rasahq",
+  "domain": "rasahq.in",
+  "industry": "SaaS",
+  "employees": 114,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Manish Agarwal",
+    "title": "CEO & Co-founder",
+    "email": "magarwal@rasahq.in"
+   },
+   {
+    "name": "Ethan Foster",
+    "title": "CTO",
+    "email": "efoster@rasahq.in"
+   },
+   {
+    "name": "Abhinav Mehta",
+    "title": "Sales Manager",
+    "email": "amehta@rasahq.in"
+   },
+   {
+    "name": "Manish Hughes",
+    "title": "RevOps Lead",
+    "email": "mhughes@rasahq.in"
+   },
+   {
+    "name": "Chloe Agarwal",
+    "title": "Engineering Manager",
+    "email": "cagarwal@rasahq.in"
+   }
+  ],
+  "emails_shown": [
+   "magarwal@rasahq.in",
+   "efoster@rasahq.in",
+   "mhughes@rasahq.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Salesforce",
+   "WordPress"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "partnership"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+1 (415) 521-4684"
+ },
+ {
+  "name": "Ekamhq",
+  "domain": "ekamhq.com",
+  "industry": "Real Estate",
+  "employees": 195,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Siddharth Dutta",
+    "title": "CEO & Co-founder",
+    "email": "sdutta@ekamhq.com"
+   },
+   {
+    "name": "Rachel Jain",
+    "title": "CTO",
+    "email": "rjain@ekamhq.com"
+   },
+   {
+    "name": "Hannah Agarwal",
+    "title": "Head of Revenue",
+    "email": "hagarwal@ekamhq.com"
+   },
+   {
+    "name": "Grace Turner",
+    "title": "RevOps Lead",
+    "email": "gturner@ekamhq.com"
+   },
+   {
+    "name": "Chloe Malhotra",
+    "title": "Head of Product",
+    "email": "cmalhotra@ekamhq.com"
+   },
+   {
+    "name": "Abhinav Lim",
+    "title": "Engineering Manager",
+    "email": "alim@ekamhq.com"
+   }
+  ],
+  "emails_shown": [
+   "sdutta@ekamhq.com",
+   "rjain@ekamhq.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Stripe"
+  ],
+  "signals": [
+   "leadership hire"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7074 2774"
+ },
+ {
+  "name": "Yatrapay",
+  "domain": "yatrapay.in",
+  "industry": "E-commerce",
+  "employees": 67,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Varun Ahmed",
+    "title": "CEO & Co-founder",
+    "email": "varun@yatrapay.in"
+   },
+   {
+    "name": "Marcus Varma",
+    "title": "VP Sales",
+    "email": "marcus@yatrapay.in"
+   },
+   {
+    "name": "Isha Jain",
+    "title": "Sales Manager",
+    "email": "isha@yatrapay.in"
+   },
+   {
+    "name": "Rohan Ng",
+    "title": "Head of Product",
+    "email": "rohan@yatrapay.in"
+   },
+   {
+    "name": "Manish Novak",
+    "title": "Engineering Manager",
+    "email": "manish.n@yatrapay.in"
+   }
+  ],
+  "emails_shown": [
+   "varun@yatrapay.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Razorpay",
+   "Segment"
+  ],
+  "signals": [
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Business Development Manager"
+  ],
+  "phone": "+44 20 7085 7320"
+ },
+ {
+  "name": "Nidhily",
+  "domain": "nidhily.com",
+  "industry": "Real Estate",
+  "employees": 264,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Aditya Malhotra",
+    "title": "CEO & Co-founder",
+    "email": "aditya.malhotra@nidhily.com"
+   },
+   {
+    "name": "Daniel Malhotra",
+    "title": "CTO",
+    "email": "daniel.malhotra@nidhily.com"
+   },
+   {
+    "name": "Grace Dutta",
+    "title": "Chief Operating Officer",
+    "email": "grace.dutta@nidhily.com"
+   },
+   {
+    "name": "Rohan Foster",
+    "title": "Head of Growth",
+    "email": "rohan.foster@nidhily.com"
+   },
+   {
+    "name": "Nikhil Walker",
+    "title": "Marketing Manager",
+    "email": "nikhil.walker@nidhily.com"
+   }
+  ],
+  "emails_shown": [
+   "rohan.foster@nidhily.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Salesforce",
+   "Shopify",
+   "Stripe"
+  ],
+  "signals": [
+   "funding",
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7036 8543"
+ },
+ {
+  "name": "Yatralabs",
+  "domain": "yatralabs.co",
+  "industry": "SaaS",
+  "employees": 60,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Abhinav Novak",
+    "title": "CEO & Co-founder",
+    "email": "novak.abhinav@yatralabs.co"
+   },
+   {
+    "name": "Aisha Jain",
+    "title": "Head of Revenue",
+    "email": "jain.aisha@yatralabs.co"
+   },
+   {
+    "name": "Isha Saxena",
+    "title": "Head of Growth",
+    "email": "saxena.isha@yatralabs.co"
+   },
+   {
+    "name": "Neha Dutta",
+    "title": "Sales Manager",
+    "email": "dutta.neha@yatralabs.co"
+   },
+   {
+    "name": "Aisha Brooks",
+    "title": "Finance Manager",
+    "email": "brooks.aisha@yatralabs.co"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Salesforce",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7037 3658"
+ },
+ {
+  "name": "Fyndgo",
+  "domain": "fyndgo.com",
+  "industry": "Logistics",
+  "employees": 23,
+  "city": "San Francisco",
+  "country": "United States",
+  "pattern": "first_last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun_bhatia@fyndgo.com"
+   },
+   {
+    "name": "Gaurav Ng",
+    "title": "CTO",
+    "email": "gaurav_ng@fyndgo.com"
+   },
+   {
+    "name": "Ritu Ahmed",
+    "title": "Head of Growth",
+    "email": "ritu_ahmed@fyndgo.com"
+   },
+   {
+    "name": "Rachel Dutta",
+    "title": "Sales Manager",
+    "email": "rachel_dutta@fyndgo.com"
+   },
+   {
+    "name": "Marcus Turner",
+    "title": "RevOps Lead",
+    "email": "marcus_turner@fyndgo.com"
+   },
+   {
+    "name": "Rohan Mehta",
+    "title": "Head of Product",
+    "email": "rohan_mehta@fyndgo.com"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom"
+  ],
+  "signals": [
+   "expansion",
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7070 0061"
+ },
+ {
+  "name": "Bodhiai",
+  "domain": "bodhiai.com",
+  "industry": "SaaS",
+  "employees": 123,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "flast",
+  "people": [
+   {
+    "name": "Rachel Lim",
+    "title": "CEO & Co-founder",
+    "email": "rlim@bodhiai.com"
+   },
+   {
+    "name": "Daniel Agarwal",
+    "title": "CTO",
+    "email": "dagarwal@bodhiai.com"
+   },
+   {
+    "name": "Grace Walker",
+    "title": "VP Sales",
+    "email": "gwalker@bodhiai.com"
+   },
+   {
+    "name": "Shreya Okafor",
+    "title": "Marketing Manager",
+    "email": "sokafor@bodhiai.com"
+   }
+  ],
+  "emails_shown": [
+   "dagarwal@bodhiai.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Google Analytics",
+   "Salesforce",
+   "Stripe",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98042 08971"
+ },
+ {
+  "name": "Kalpcloud",
+  "domain": "kalpcloud.io",
+  "industry": "Real Estate",
+  "employees": 411,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Shreya Ghosh",
+    "title": "CEO & Co-founder",
+    "email": "s.ghosh@kalpcloud.io"
+   },
+   {
+    "name": "Ethan Ahmed",
+    "title": "CTO",
+    "email": "e.ahmed@kalpcloud.io"
+   },
+   {
+    "name": "Shreya Lim",
+    "title": "VP Sales",
+    "email": "s.lim@kalpcloud.io"
+   },
+   {
+    "name": "Rachel Chopra",
+    "title": "Head of Revenue",
+    "email": "r.chopra@kalpcloud.io"
+   },
+   {
+    "name": "Abhinav Malhotra",
+    "title": "Chief Operating Officer",
+    "email": "abhinav4@kalpcloud.io"
+   },
+   {
+    "name": "Hannah Ahmed",
+    "title": "Sales Manager",
+    "email": "h.ahmed@kalpcloud.io"
+   },
+   {
+    "name": "Kriti Ng",
+    "title": "Head of Product",
+    "email": "k.ng@kalpcloud.io"
+   },
+   {
+    "name": "Pallavi Okafor",
+    "title": "Engineering Manager",
+    "email": "p.okafor@kalpcloud.io"
+   }
+  ],
+  "emails_shown": [
+   "s.lim@kalpcloud.io",
+   "abhinav4@kalpcloud.io",
+   "p.okafor@kalpcloud.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Intercom"
+  ],
+  "signals": [
+   "expansion",
+   "funding",
+   "leadership hire"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98061 00085"
+ },
+ {
+  "name": "Udaango",
+  "domain": "udaango.in",
+  "industry": "Manufacturing",
+  "employees": 243,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Chloe Okafor",
+    "title": "CEO & Co-founder",
+    "email": "c.okafor@udaango.in"
+   },
+   {
+    "name": "Varun Bhatia",
+    "title": "Head of Revenue",
+    "email": "v.bhatia@udaango.in"
+   },
+   {
+    "name": "Aditya Ghosh",
+    "title": "Chief Operating Officer",
+    "email": "a.ghosh@udaango.in"
+   },
+   {
+    "name": "Gaurav Okafor",
+    "title": "Head of Growth",
+    "email": "g.okafor@udaango.in"
+   },
+   {
+    "name": "Pallavi Chopra",
+    "title": "Sales Manager",
+    "email": "p.chopra@udaango.in"
+   },
+   {
+    "name": "Ethan Kapoor",
+    "title": "RevOps Lead",
+    "email": "e.kapoor@udaango.in"
+   },
+   {
+    "name": "Kriti Walker",
+    "title": "Marketing Manager",
+    "email": "k.walker@udaango.in"
+   },
+   {
+    "name": "Rachel Chopra",
+    "title": "Engineering Manager",
+    "email": "r.chopra@udaango.in"
+   }
+  ],
+  "emails_shown": [
+   "v.bhatia@udaango.in",
+   "a.ghosh@udaango.in",
+   "r.chopra@udaango.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "WordPress",
+   "Zoho CRM"
+  ],
+  "signals": [
+   "expansion"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+91 98010 02877"
+ },
+ {
+  "name": "Rasaworks",
+  "domain": "rasaworks.io",
+  "industry": "Fintech",
+  "employees": 95,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Neha Chopra",
+    "title": "CEO & Co-founder",
+    "email": "neha.chopra@rasaworks.io"
+   },
+   {
+    "name": "Tanvi Hughes",
+    "title": "CTO",
+    "email": "tanvi.hughes@rasaworks.io"
+   },
+   {
+    "name": "Shreya Okafor",
+    "title": "Head of Revenue",
+    "email": "shreya.okafor@rasaworks.io"
+   },
+   {
+    "name": "Jason Foster",
+    "title": "Chief Operating Officer",
+    "email": "jas@rasaworks.io"
+   },
+   {
+    "name": "Pallavi Brooks",
+    "title": "RevOps Lead",
+    "email": "pallavi.brooks@rasaworks.io"
+   },
+   {
+    "name": "Varun Agarwal",
+    "title": "Head of Product",
+    "email": "varun.agarwal@rasaworks.io"
+   },
+   {
+    "name": "Isha Ng",
+    "title": "Engineering Manager",
+    "email": "isha.ng@rasaworks.io"
+   }
+  ],
+  "emails_shown": [
+   "tanvi.hughes@rasaworks.io",
+   "shreya.okafor@rasaworks.io",
+   "pallavi.brooks@rasaworks.io"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Intercom"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+44 20 7042 6697"
+ },
+ {
+  "name": "Hiracloud",
+  "domain": "hiracloud.com",
+  "industry": "EdTech",
+  "employees": 68,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Neha Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "neha@hiracloud.com"
+   },
+   {
+    "name": "Pallavi Kapoor",
+    "title": "VP Sales",
+    "email": "pallavi@hiracloud.com"
+   },
+   {
+    "name": "Shreya Okafor",
+    "title": "Sales Manager",
+    "email": "shreya@hiracloud.com"
+   },
+   {
+    "name": "Ritu Bhatia",
+    "title": "Finance Manager",
+    "email": "ritu@hiracloud.com"
+   },
+   {
+    "name": "Abhinav Bhatia",
+    "title": "Engineering Manager",
+    "email": "abhinav@hiracloud.com"
+   }
+  ],
+  "emails_shown": [
+   "neha@hiracloud.com",
+   "pallavi@hiracloud.com",
+   "ritu@hiracloud.com"
+  ],
+  "has_team_page": true,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Stripe"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98066 04716"
+ },
+ {
+  "name": "Nidhihealth",
+  "domain": "nidhihealth.io",
+  "industry": "E-commerce",
+  "employees": 175,
+  "city": "Sydney",
+  "country": "Australia",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "bhatia.arjun@nidhihealth.io"
+   },
+   {
+    "name": "Daniel Malhotra",
+    "title": "CTO",
+    "email": "malhotra.daniel@nidhihealth.io"
+   },
+   {
+    "name": "Neha Mehta",
+    "title": "VP Sales",
+    "email": "mehta.neha@nidhihealth.io"
+   },
+   {
+    "name": "Siddharth Hughes",
+    "title": "Head of Revenue",
+    "email": "hughes.siddharth@nidhihealth.io"
+   },
+   {
+    "name": "Varun Ng",
+    "title": "Chief Operating Officer",
+    "email": "ng.varun@nidhihealth.io"
+   },
+   {
+    "name": "Grace Saxena",
+    "title": "Marketing Manager",
+    "email": "saxena.grace@nidhihealth.io"
+   },
+   {
+    "name": "Varun Hughes",
+    "title": "Head of Product",
+    "email": "hughes.varun@nidhihealth.io"
+   },
+   {
+    "name": "Varun Foster",
+    "title": "Finance Manager",
+    "email": "foster.varun@nidhihealth.io"
+   },
+   {
+    "name": "Manish Novak",
+    "title": "Engineering Manager",
+    "email": "novak.manish@nidhihealth.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "HubSpot",
+   "Salesforce",
+   "Segment",
+   "Shopify"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+1 (415) 591-5667"
+ },
+ {
+  "name": "Indusgo",
+  "domain": "indusgo.com",
+  "industry": "Fintech",
+  "employees": 192,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "f.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "a.bhatia@indusgo.com"
+   },
+   {
+    "name": "Chloe Walker",
+    "title": "CTO",
+    "email": "c.walker@indusgo.com"
+   },
+   {
+    "name": "Tanvi Chopra",
+    "title": "VP Sales",
+    "email": "t.chopra@indusgo.com"
+   },
+   {
+    "name": "Pallavi Okafor",
+    "title": "Head of Revenue",
+    "email": "p.okafor@indusgo.com"
+   },
+   {
+    "name": "Marcus Hughes",
+    "title": "Head of Growth",
+    "email": "mar@indusgo.com"
+   },
+   {
+    "name": "Varun Pillai",
+    "title": "Head of Product",
+    "email": "varun4@indusgo.com"
+   },
+   {
+    "name": "Hannah Fernandes",
+    "title": "Finance Manager",
+    "email": "h.fernandes@indusgo.com"
+   },
+   {
+    "name": "Tanvi Agarwal",
+    "title": "Engineering Manager",
+    "email": "t.agarwal@indusgo.com"
+   }
+  ],
+  "emails_shown": [
+   "p.okafor@indusgo.com",
+   "mar@indusgo.com",
+   "varun4@indusgo.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Salesforce",
+   "Segment",
+   "WordPress"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98012 06683"
+ },
+ {
+  "name": "Tarago",
+  "domain": "tarago.in",
+  "industry": "Fintech",
+  "employees": 74,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Isha Saxena",
+    "title": "CEO & Co-founder",
+    "email": "isha8@tarago.in"
+   },
+   {
+    "name": "Manish Kapoor",
+    "title": "CTO",
+    "email": "manish.kapoor@tarago.in"
+   },
+   {
+    "name": "Marcus Dutta",
+    "title": "Head of Growth",
+    "email": "marcus.dutta@tarago.in"
+   },
+   {
+    "name": "Isha Okafor",
+    "title": "Marketing Manager",
+    "email": "isha.okafor@tarago.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "WordPress"
+  ],
+  "signals": [
+   "expansion"
+  ],
+  "sales_roles": [
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+1 (415) 548-4881"
+ },
+ {
+  "name": "Vayulabs",
+  "domain": "vayulabs.com",
+  "industry": "Logistics",
+  "employees": 74,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Marcus Foster",
+    "title": "CEO & Co-founder",
+    "email": "marcusfoster@vayulabs.com"
+   },
+   {
+    "name": "Abhinav Thakur",
+    "title": "CTO",
+    "email": "abhinavthakur@vayulabs.com"
+   },
+   {
+    "name": "Shreya Brooks",
+    "title": "RevOps Lead",
+    "email": "shreyabrooks@vayulabs.com"
+   },
+   {
+    "name": "Ritu Foster",
+    "title": "Finance Manager",
+    "email": "ritufoster@vayulabs.com"
+   },
+   {
+    "name": "Rohan Lim",
+    "title": "Engineering Manager",
+    "email": "rohanlim@vayulabs.com"
+   }
+  ],
+  "emails_shown": [
+   "marcusfoster@vayulabs.com",
+   "rohanlim@vayulabs.com"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 584-6665"
+ },
+ {
+  "name": "Indusworks",
+  "domain": "indusworks.in",
+  "industry": "SaaS",
+  "employees": 138,
+  "city": "Singapore",
+  "country": "Singapore",
+  "pattern": "firstl",
+  "people": [
+   {
+    "name": "Gaurav Brooks",
+    "title": "CEO & Co-founder",
+    "email": "gauravb@indusworks.in"
+   },
+   {
+    "name": "Aditya Pillai",
+    "title": "VP Sales",
+    "email": "adityap@indusworks.in"
+   },
+   {
+    "name": "Tanvi Pillai",
+    "title": "Sales Manager",
+    "email": "tanvip@indusworks.in"
+   },
+   {
+    "name": "Rachel Kapoor",
+    "title": "RevOps Lead",
+    "email": "rachelk@indusworks.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay"
+  ],
+  "signals": [
+   "expansion"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market"
+  ],
+  "phone": "+44 20 7079 2056"
+ },
+ {
+  "name": "Arkalearn",
+  "domain": "arkalearn.io",
+  "industry": "E-commerce",
+  "employees": 155,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@arkalearn.io"
+   },
+   {
+    "name": "Nikhil Jain",
+    "title": "CTO",
+    "email": "nikhil@arkalearn.io"
+   },
+   {
+    "name": "Abhinav Saxena",
+    "title": "VP Sales",
+    "email": "abhinav@arkalearn.io"
+   },
+   {
+    "name": "Shreya Saxena",
+    "title": "Chief Operating Officer",
+    "email": "shreya@arkalearn.io"
+   },
+   {
+    "name": "Kriti Ghosh",
+    "title": "Engineering Manager",
+    "email": "kriti@arkalearn.io"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Intercom",
+   "Salesforce"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Customer Success Manager",
+   "Sales Development Representative",
+   "Business Development Manager"
+  ],
+  "phone": "+1 (415) 594-8193"
+ },
+ {
+  "name": "Rasalearn",
+  "domain": "rasalearn.co",
+  "industry": "E-commerce",
+  "employees": 526,
+  "city": "New York",
+  "country": "United States",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Aditya Brooks",
+    "title": "CEO & Co-founder",
+    "email": "aditya@rasalearn.co"
+   },
+   {
+    "name": "Ethan Foster",
+    "title": "CTO",
+    "email": "ethan@rasalearn.co"
+   },
+   {
+    "name": "Isha Varma",
+    "title": "VP Sales",
+    "email": "isha@rasalearn.co"
+   },
+   {
+    "name": "Hannah Ghosh",
+    "title": "Head of Revenue",
+    "email": "hannah@rasalearn.co"
+   },
+   {
+    "name": "Jason Okafor",
+    "title": "Chief Operating Officer",
+    "email": "jason@rasalearn.co"
+   },
+   {
+    "name": "Aisha Agarwal",
+    "title": "Head of Growth",
+    "email": "aisha@rasalearn.co"
+   },
+   {
+    "name": "Daniel Jain",
+    "title": "Finance Manager",
+    "email": "daniel@rasalearn.co"
+   },
+   {
+    "name": "Gaurav Novak",
+    "title": "Engineering Manager",
+    "email": "gaurav@rasalearn.co"
+   }
+  ],
+  "emails_shown": [
+   "aditya@rasalearn.co",
+   "hannah@rasalearn.co",
+   "gaurav@rasalearn.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Segment",
+   "Stripe"
+  ],
+  "signals": [
+   "product launch"
+  ],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Customer Success Manager"
+  ],
+  "phone": "+44 20 7062 9690"
+ },
+ {
+  "name": "Fyndhq",
+  "domain": "fyndhq.io",
+  "industry": "Media",
+  "employees": 45,
+  "city": "Pune",
+  "country": "India",
+  "pattern": "first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun@fyndhq.io"
+   },
+   {
+    "name": "Jason Ng",
+    "title": "VP Sales",
+    "email": "jason@fyndhq.io"
+   },
+   {
+    "name": "Grace Novak",
+    "title": "Head of Revenue",
+    "email": "grace@fyndhq.io"
+   },
+   {
+    "name": "Aditya Brooks",
+    "title": "Marketing Manager",
+    "email": "aditya@fyndhq.io"
+   }
+  ],
+  "emails_shown": [
+   "aditya@fyndhq.io"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": false,
+  "tech": [
+   "Google Analytics",
+   "Intercom",
+   "Razorpay",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98058 05348"
+ },
+ {
+  "name": "Bodhicart",
+  "domain": "bodhicart.co",
+  "industry": "Fintech",
+  "employees": 431,
+  "city": "Hyderabad",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@bodhicart.co"
+   },
+   {
+    "name": "Pallavi Bhatia",
+    "title": "Head of Revenue",
+    "email": "pallavi.bhatia@bodhicart.co"
+   },
+   {
+    "name": "Varun Lim",
+    "title": "Chief Operating Officer",
+    "email": "varun.lim@bodhicart.co"
+   },
+   {
+    "name": "Hannah Walker",
+    "title": "Marketing Manager",
+    "email": "hannah.walker@bodhicart.co"
+   }
+  ],
+  "emails_shown": [
+   "arjun.bhatia@bodhicart.co"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Shopify"
+  ],
+  "signals": [],
+  "sales_roles": [
+   "Account Executive - Mid Market",
+   "Customer Success Manager",
+   "Sales Development Representative"
+  ],
+  "phone": "+91 98056 02535"
+ },
+ {
+  "name": "Gaticart",
+  "domain": "gaticart.in",
+  "industry": "EdTech",
+  "employees": 284,
+  "city": "Berlin",
+  "country": "Germany",
+  "pattern": "last.first",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "bhatia.arjun@gaticart.in"
+   },
+   {
+    "name": "Aditya Pillai",
+    "title": "Chief Operating Officer",
+    "email": "pillai.aditya@gaticart.in"
+   },
+   {
+    "name": "Tanvi Malhotra",
+    "title": "Sales Manager",
+    "email": "malhotra.tanvi@gaticart.in"
+   },
+   {
+    "name": "Marcus Malhotra",
+    "title": "Engineering Manager",
+    "email": "malhotra.marcus@gaticart.in"
+   }
+  ],
+  "emails_shown": [
+   "bhatia.arjun@gaticart.in",
+   "pillai.aditya@gaticart.in"
+  ],
+  "has_team_page": true,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Razorpay",
+   "Shopify",
+   "WordPress"
+  ],
+  "signals": [
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+91 98029 02904"
+ },
+ {
+  "name": "Bodhicloud",
+  "domain": "bodhicloud.co",
+  "industry": "Fintech",
+  "employees": 706,
+  "city": "London",
+  "country": "United Kingdom",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Marcus Pillai",
+    "title": "CEO & Co-founder",
+    "email": "marcus.pillai@bodhicloud.co"
+   },
+   {
+    "name": "Jason Malhotra",
+    "title": "CTO",
+    "email": "jason.malhotra@bodhicloud.co"
+   },
+   {
+    "name": "Grace Agarwal",
+    "title": "VP Sales",
+    "email": "grace.agarwal@bodhicloud.co"
+   },
+   {
+    "name": "Siddharth Mehta",
+    "title": "Marketing Manager",
+    "email": "siddharth.mehta@bodhicloud.co"
+   },
+   {
+    "name": "Ethan Mehta",
+    "title": "Head of Product",
+    "email": "ethan.mehta@bodhicloud.co"
+   },
+   {
+    "name": "Grace Lim",
+    "title": "Finance Manager",
+    "email": "grace.lim@bodhicloud.co"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Zoho CRM"
+  ],
+  "signals": [
+   "funding",
+   "partnership"
+  ],
+  "sales_roles": [],
+  "phone": "+44 20 7073 7858"
+ },
+ {
+  "name": "Kalpflow",
+  "domain": "kalpflow.in",
+  "industry": "Fintech",
+  "employees": 49,
+  "city": "Chennai",
+  "country": "India",
+  "pattern": "firstlast",
+  "people": [
+   {
+    "name": "Leo Ahmed",
+    "title": "CEO & Co-founder",
+    "email": "leoahmed@kalpflow.in"
+   },
+   {
+    "name": "Abhinav Kapoor",
+    "title": "CTO",
+    "email": "abhinavkapoor@kalpflow.in"
+   },
+   {
+    "name": "Neha Kapoor",
+    "title": "VP Sales",
+    "email": "neha5@kalpflow.in"
+   },
+   {
+    "name": "Aisha Ahmed",
+    "title": "Head of Revenue",
+    "email": "aishaahmed@kalpflow.in"
+   },
+   {
+    "name": "Ritu Fernandes",
+    "title": "Engineering Manager",
+    "email": "ritufernandes@kalpflow.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": false,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "HubSpot",
+   "Razorpay",
+   "Salesforce"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+1 (415) 572-2952"
+ },
+ {
+  "name": "Nidhilabs",
+  "domain": "nidhilabs.in",
+  "industry": "EdTech",
+  "employees": 97,
+  "city": "Mumbai",
+  "country": "India",
+  "pattern": "first.last",
+  "people": [
+   {
+    "name": "Arjun Bhatia",
+    "title": "CEO & Co-founder",
+    "email": "arjun.bhatia@nidhilabs.in"
+   },
+   {
+    "name": "Shreya Fernandes",
+    "title": "CTO",
+    "email": "shreya7@nidhilabs.in"
+   },
+   {
+    "name": "Kriti Chopra",
+    "title": "Sales Manager",
+    "email": "kriti.chopra@nidhilabs.in"
+   },
+   {
+    "name": "Rohan Dutta",
+    "title": "Marketing Manager",
+    "email": "rohan.dutta@nidhilabs.in"
+   },
+   {
+    "name": "Gaurav Brooks",
+    "title": "Head of Product",
+    "email": "gaurav.brooks@nidhilabs.in"
+   },
+   {
+    "name": "Varun Dutta",
+    "title": "Finance Manager",
+    "email": "varun.dutta@nidhilabs.in"
+   }
+  ],
+  "emails_shown": [],
+  "has_team_page": false,
+  "has_careers": true,
+  "has_news": true,
+  "tech": [
+   "Google Analytics",
+   "Razorpay",
+   "Zoho CRM"
+  ],
+  "signals": [],
+  "sales_roles": [],
+  "phone": "+91 98068 05526"
+ }
+]

@@ -1,0 +1,73 @@
+{
+  "companies": 150,
+  "pages_crawled": 827,
+  "people_found": 653,
+  "emails_found_on_site": 203,
+  "emails_derived": 337,
+  "contacts_with_email": 540,
+  "extraction": {
+    "people": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "emails_on_site": {
+      "precision": 1.0,
+      "recall": 0.985,
+      "f1": 0.993
+    },
+    "buying_signals": {
+      "precision": 0.801,
+      "recall": 0.836,
+      "f1": 0.818
+    },
+    "tech_stack": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "sales_hiring": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "pattern_detected_for": 109,
+  "pattern_accuracy": 1.0,
+  "derived_email_accuracy": 0.914,
+  "tiers": {
+    "B": 63,
+    "A": 44,
+    "C": 43
+  },
+  "signals": {
+    "funding": 37,
+    "product launch": 32,
+    "partnership": 26,
+    "expansion": 25,
+    "leadership hire": 26
+  },
+  "patterns": {
+    "first": 23,
+    "f.last": 8,
+    "none found": 41,
+    "first_last": 3,
+    "first.last": 33,
+    "flast": 23,
+    "firstlast": 9,
+    "firstl": 4,
+    "last.first": 6
+  },
+  "tech": {
+    "Segment": 42,
+    "Shopify": 31,
+    "HubSpot": 36,
+    "Intercom": 43,
+    "Salesforce": 41,
+    "Stripe": 35,
+    "Zoho CRM": 38,
+    "Google Analytics": 37,
+    "WordPress": 32,
+    "Razorpay": 37
+  }
+}
