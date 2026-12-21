@@ -1,14 +1,16 @@
-# B2B Lead Intelligence & Prospect Research System
+# B2B account research
+
+[**Browse accounts ↗**](https://khushal-narsaria.github.io/prospect-research.html) · [Run it](#run-it) · [Pipeline](#pipeline) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Open a research brief, then check the extracted fields against the evaluation results. All 150 company sites in this demo were generated for testing.
 
 ![tests](https://github.com/Khushal-Narsaria/B2B-Lead-Intelligence-Prospect-Research/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-Prospect research that an SDR would otherwise do by hand for 20 minutes per account. Give it a list of company domains; it crawls each website, pulls out the team, emails, phone numbers, tech stack, open sales roles and news-based buying signals, works out the company's email naming convention so it can derive addresses for decision makers it found by name, scores the account against an ideal customer profile, and writes a one-screen research brief with a why-now, an angle and an opening line.
+The pipeline extracts roles, public contact fields, technology and hiring signals from company websites. It scores accounts against an ideal customer profile and produces a short research brief. Inferred email addresses are estimates.
 
-**Live dashboard:** https://khushal-narsaria.github.io/B2B-Lead-Intelligence-Prospect-Research/
-
-![Dashboard](docs/img/dashboard.png)
+[![B2B account research dashboard](docs/img/dashboard.png)](https://khushal-narsaria.github.io/prospect-research.html)
 
 ## Pipeline
 
